@@ -1,5 +1,5 @@
 ---
-title: "LDN 1228 e LBN 552: Cirri Galattici"
+title: "LDN 1228 e LBN 552: cirri galattici"
 date: 2025-08-31T15:55:00Z
 categories: ["Nebulose"]
 equipment: ["Takahashi FSQ85-EDX", "ASI2600MM Pro", "NEQ6 Pro", "Baader LRGB 36mm filters"]

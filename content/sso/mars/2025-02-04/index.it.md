@@ -1,5 +1,5 @@
 ---
-title: "Marte: I Dettagli si Ammorbidiscono Dopo l'Opposizione"
+title: "Marte: i dettagli si ammorbidiscono dopo l'opposizione"
 date: 2025-02-04T23:40:00Z
 categories: ["Marte"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -29,8 +29,8 @@ filters:
     subs: "1 video"
     integration: "~3 min totali (derotati)"
 ---
-Tre settimane dopo l'opposizione, Marte è visibilmente più piccolo e più morbido rispetto al suo picco. Una foschia blu-bianca persiste ancora sul cappuccio polare, mentre tenui marcature scure si estendono lungo il limbo meridionale del disco.
+Quasi tre settimane dopo l'opposizione, Marte è visibilmente più piccolo e più morbido rispetto al suo picco. Una foschia blu-bianca persiste ancora sul cappuccio polare, mentre tenui marcature scure si estendono lungo il limbo meridionale del disco.
 
 Il video qui sopra è la ripresa grezza della stessa sessione attraverso un filtro IR-pass, mostrata così come catturata: la luce infrarossa attraversa la foschia atmosferica con cui la ripresa in luce visibile fatica, offrendo uno sguardo più pulito sulle marcature superficiali anche mentre il disco si riduce. Il composito LRGB finito è mostrato più in basso nella pagina.
 
-Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

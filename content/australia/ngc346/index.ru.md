@@ -1,5 +1,5 @@
 ---
-title: "NGC 346: туманность звездообразования в Малом Магеллановом Облаке"
+title: "NGC 346: область звездообразования в Малом Магеллановом Облаке"
 date: 2026-10-22T10:00:00Z
 categories: ["Туманности"]
 equipment: ["RCOS 16", "ASI2600MM Pro", "Paramount ME", "Astrodon LRGBSHO 2 filters"]

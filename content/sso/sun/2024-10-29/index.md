@@ -17,4 +17,4 @@ filters:
 ---
 A large arch of prominence material rises from the limb. Distance rings at 50,000 km steps and a small Earth drawn to the same scale show how vast it is.
 
-Captured as video panels, each stacked in AutoStakkert!3, sharpened in ImPPG and stitched into a mosaic.
+Captured as video panels, each stacked in AutoStakkert!4, sharpened in ImPPG and stitched into a mosaic.

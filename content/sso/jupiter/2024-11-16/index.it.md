@@ -1,5 +1,5 @@
 ---
-title: "Giove: Dettagli Fini nelle Fasce Equatoriali"
+title: "Giove: dettagli fini nelle fasce equatoriali"
 date: 2024-11-16T02:02:00Z
 categories: ["Giove"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -27,4 +27,4 @@ filters:
 ---
 Questa ripresa risolve le fasce di Giove in dettaglio fine: un bordo intrecciato e ondulato corre lungo la Fascia Equatoriale Nord, diversi piccoli ovali bianchi si trovano nelle latitudini temperate, e una tenue barra scura attraversa la Fascia Equatoriale Sud. Diverse riprese distribuite su circa tre minuti sono state derotate in WinJUPOS per contrastare la rapida rotazione di Giove prima della somma, preservando i dettagli nitidi nonostante l'integrazione totale più lunga.
 
-Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

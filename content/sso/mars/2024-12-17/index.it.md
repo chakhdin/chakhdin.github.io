@@ -1,5 +1,5 @@
 ---
-title: "Marte: I Dettagli della Superficie si Affinano"
+title: "Marte: i dettagli della superficie si affinano"
 date: 2024-12-17T03:50:00Z
 categories: ["Marte"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -27,4 +27,4 @@ filters:
 ---
 Cinque notti dopo la ripresa precedente, Marte presenta un disco notevolmente più grande con dettagli più nitidi: una marcatura scura netta attraversa gran parte dell'emisfero visibile, e un piccolo cappuccio polare dalla tonalità blu si trova al limbo settentrionale.
 
-Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

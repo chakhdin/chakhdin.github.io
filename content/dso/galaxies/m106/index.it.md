@@ -1,5 +1,5 @@
 ---
-title: "M106: Galassia a Spirale nei Cani da Caccia"
+title: "M106: galassia a spirale nei Cani da Caccia"
 date: 2025-04-26T12:52:00Z
 categories: ["Galassie"]
 equipment: ["Meade 8 ACF", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]

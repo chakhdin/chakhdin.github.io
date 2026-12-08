@@ -18,4 +18,4 @@ filters:
 ---
 Mare Crisium, a roughly 550-kilometer lava plain isolated from the Moon's other major maria, sits along the terminator in this capture, its smooth floor contrasting sharply with the dense, ancient cratering of the surrounding highlands.
 
-Captured as a two-pane mosaic through an IR-pass filter, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as a two-pane mosaic through an IR-pass filter, stacked in AutoStakkert!4, and processed in PixInsight.

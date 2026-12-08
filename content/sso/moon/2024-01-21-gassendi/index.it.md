@@ -18,4 +18,4 @@ filters:
 ---
 Gassendi, un cratere di 110 chilometri situato sul bordo settentrionale del Mare Humorum, mostra il suo fondo complesso e fratturato in questa ripresa: una rete di sottili rime attraversa l'interno del cratere attorno a un gruppo di picchi centrali, risultato della lava risalita che ha incrinato il fondo dopo l'impatto.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

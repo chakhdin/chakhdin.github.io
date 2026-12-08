@@ -27,4 +27,4 @@ filters:
 ---
 Five nights after the previous capture, Mars presents a noticeably larger disk with crisper detail: a sharp, dark marking spans much of the visible hemisphere, and a small blue-tinted polar hood sits at the northern limb.
 
-Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

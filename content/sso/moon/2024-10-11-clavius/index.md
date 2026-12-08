@@ -18,4 +18,4 @@ filters:
 ---
 This capture looks toward the Moon's southern limb, where the enormous crater Clavius and its chain of smaller interior craterlets sit alongside dramatic shadow relief along the terminator.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.

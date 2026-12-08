@@ -1,5 +1,5 @@
 ---
-title: "IC 5146: La Nebulosa Bozzolo"
+title: "IC 5146: la Nebulosa Bozzolo"
 date: 2024-08-11T15:10:00Z
 categories: ["Nebulose"]
 equipment: ["Meade 8 ACF", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]

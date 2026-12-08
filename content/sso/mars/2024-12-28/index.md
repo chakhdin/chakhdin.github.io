@@ -27,4 +27,4 @@ filters:
 ---
 The north polar hood dominates this capture, a bright blue-white band curving over the pole while the rest of the warm orange disk carries only a faint, diffuse dark patch. Mars was now less than three weeks from opposition.
 
-Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

@@ -18,4 +18,4 @@ filters:
 ---
 La pianura cinta di mura Platone, di 101 chilometri, si trova in alto a sinistra in questa ripresa, il suo fondo una distesa liscia di basalto scuro in contrasto con il bordo accidentato e terrazzato. Sotto di essa, la catena dei Montes Alpes si eleva bruscamente dalla sponda del Mare Imbrium, le sue creste frastagliate scolpite dallo stesso impatto che formò il bacino dell'Imbrium.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

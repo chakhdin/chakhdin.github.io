@@ -1,5 +1,5 @@
 ---
-title: "M16: La Nebulosa Aquila e i Pilastri della Creazione"
+title: "M16: la Nebulosa Aquila e i Pilastri della Creazione"
 date: 2024-08-11T13:37:00Z
 categories: ["Nebulose"]
 equipment: ["Meade 8 ACF", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]

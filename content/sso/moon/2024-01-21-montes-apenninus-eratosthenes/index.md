@@ -18,4 +18,4 @@ filters:
 ---
 Montes Apenninus, a roughly 600-kilometer arc marking part of the Imbrium basin's rim, stretches across the upper part of this capture, its peaks catching the low sun while the lowlands below remain in shadow. At its western foot sits Eratosthenes, a 58-kilometer crater with terraced walls and no ray system of its own, its rays long since eroded away by billions of years of micrometeorite impacts.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.

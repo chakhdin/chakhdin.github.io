@@ -1,5 +1,5 @@
 ---
-title: "Marte: Un Disco che si Restringe"
+title: "Marte: un disco che si restringe"
 date: 2025-02-20T22:53:00Z
 categories: ["Marte"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -27,4 +27,4 @@ filters:
 ---
 A più di un mese dall'opposizione, le dimensioni apparenti di Marte si sono notevolmente ridotte mentre la Terra lo supera nella sua orbita più veloce. Una distinta foschia blu avvolge il limbo, e marcature scure rimangono visibili al centro del disco su uno sfondo pulito e a basso rumore.
 
-Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

@@ -16,6 +16,6 @@ filters:
     subs: "1 video"
     integration: "single capture"
 ---
-Sinus Iridum, the roughly 236-kilometer "Bay of Rainbows," opens onto Mare Imbrium in the lower left of this capture, its arcing rim the remnant of an ancient impact basin later flooded by mare lava. To the upper right, the 101-kilometer walled plain Plato sits with its smooth, dark floor, both features rendered in fine detail by steady seeing.
+Sinus Iridum, the roughly 250-kilometer "Bay of Rainbows," opens onto Mare Imbrium in the lower left of this capture, its arcing rim the remnant of an ancient impact basin later flooded by mare lava. To the upper right, the 101-kilometer walled plain Plato sits with its smooth, dark floor, both features rendered in fine detail by steady seeing.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.

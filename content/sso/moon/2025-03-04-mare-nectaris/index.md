@@ -18,4 +18,4 @@ filters:
 ---
 Mare Nectaris, one of the Moon's older lava-filled impact basins, sits along the terminator in this capture, its relatively smooth floor bordered by a dense ring of ancient, heavily degraded craters.
 
-Captured as a two-pane mosaic through an IR-pass filter, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as a two-pane mosaic through an IR-pass filter, stacked in AutoStakkert!4, and processed in PixInsight.

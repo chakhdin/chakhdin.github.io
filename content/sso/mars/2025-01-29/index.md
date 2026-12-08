@@ -27,4 +27,4 @@ filters:
 ---
 Less than two weeks past opposition, the disk has only just begun to shrink. The north polar cap stands out here in vivid blue-white contrast against the orange disk, with a compact dark marking still sharply resolved nearby.
 
-Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

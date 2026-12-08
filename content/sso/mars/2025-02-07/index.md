@@ -27,4 +27,4 @@ filters:
 ---
 A wide, diffuse dark region covers much of the lower half of the disk in this capture, contrasting against the pale orange upper latitudes and a small bright cap at the northern limb.
 
-Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

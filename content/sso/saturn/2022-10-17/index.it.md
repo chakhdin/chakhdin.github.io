@@ -1,5 +1,5 @@
 ---
-title: "Saturno: Anelli e Globo in Colori Nitidi"
+title: "Saturno: anelli e globo in colori nitidi"
 date: 2022-10-17T18:42:00Z
 categories: ["Saturno"]
 equipment: ["Meade Maksutov 127/1900", "Televue Barlow 2x", "ASI224MC", "NEQ6 Pro"]

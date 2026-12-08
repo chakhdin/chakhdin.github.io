@@ -18,4 +18,4 @@ filters:
 ---
 I Montes Apenninus, un arco di circa 600 chilometri che segna parte del bordo del bacino dell'Imbrium, si estendono nella parte superiore di questa ripresa, le loro vette illuminate dal basso sole mentre le pianure sottostanti restano in ombra. Ai loro piedi occidentali si trova Eratostene, un cratere di 58 chilometri con bordo terrazzato e privo di un proprio sistema di raggi, ormai eroso da miliardi di anni di impatti di micrometeoriti.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

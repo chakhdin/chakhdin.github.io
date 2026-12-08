@@ -1,5 +1,5 @@
 ---
-title: "IC 1848: La Nebulosa Anima"
+title: "IC 1848: la Nebulosa Anima"
 date: 2025-09-22T15:35:00Z
 categories: ["Nebulose"]
 equipment: ["Takahashi FSQ85-EDX", "ASI2600MM Pro", "NEQ6 Pro", "Baader Ha 7nm 36mm filter", "Baader LRGB 36mm filters"]

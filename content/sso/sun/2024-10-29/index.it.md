@@ -17,4 +17,4 @@ filters:
 ---
 Un grande arco di materiale di protuberanza si leva dal bordo. Gli anelli di distanza a intervalli di 50.000 km e una piccola Terra disegnata alla stessa scala ne mostrano le enormi dimensioni.
 
-Ripreso in pannelli video, ciascuno sommato in AutoStakkert!3, affinato in ImPPG e unito in un mosaico.
+Ripreso in pannelli video, ciascuno sommato in AutoStakkert!4, affinato in ImPPG e unito in un mosaico.

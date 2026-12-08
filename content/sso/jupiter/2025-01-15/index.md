@@ -24,4 +24,4 @@ filters:
 ---
 The Great Red Spot sits almost exactly on Jupiter's central meridian in this capture, compact and sharply defined against the surrounding cream-and-rust equatorial belts. Fine structure is visible throughout the cloud bands despite the planet's modest apparent size this late in the apparition.
 
-Captured as RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

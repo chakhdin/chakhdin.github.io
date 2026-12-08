@@ -1,5 +1,5 @@
 ---
-title: "La Regione Polare della Luna"
+title: "La regione polare della Luna"
 date: 2024-10-11T20:13:00Z
 categories: ["Luna"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -18,4 +18,4 @@ filters:
 ---
 Questa ripresa guarda verso una delle regioni polari della Luna, dove crateri antichi e fortemente sovrapposti creano un terreno accidentato ben diverso dalle regioni dei mari più lisce altrove sulla faccia visibile.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

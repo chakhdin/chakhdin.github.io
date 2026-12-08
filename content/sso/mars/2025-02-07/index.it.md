@@ -1,5 +1,5 @@
 ---
-title: "Marte: Un'Ampia Regione Scura"
+title: "Marte: un'ampia regione scura"
 date: 2025-02-07T01:15:00Z
 categories: ["Marte"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -27,4 +27,4 @@ filters:
 ---
 Un'ampia e diffusa regione scura copre gran parte della metà inferiore del disco in questa ripresa, in contrasto con le pallide latitudini superiori arancioni e una piccola calotta luminosa al limbo settentrionale.
 
-Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

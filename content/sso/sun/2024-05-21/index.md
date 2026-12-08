@@ -17,4 +17,4 @@ filters:
 ---
 In H-alpha the sunspots of this active region sit within bright plage and a web of curving fibrils that trace the local magnetic field.
 
-Captured as video panels, each stacked in AutoStakkert!3, sharpened in ImPPG and stitched into a mosaic.
+Captured as video panels, each stacked in AutoStakkert!4, sharpened in ImPPG and stitched into a mosaic.

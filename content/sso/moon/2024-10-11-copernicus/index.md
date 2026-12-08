@@ -18,4 +18,4 @@ filters:
 ---
 Copernicus, a roughly 93-kilometer crater with a complex terraced rim and central peaks, sits in deep shadow near the terminator in this capture, its full depth thrown into relief by the low sun angle.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.

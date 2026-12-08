@@ -1,5 +1,5 @@
 ---
-title: "NGC 1499: La Nebulosa California"
+title: "NGC 1499: la Nebulosa California"
 date: 2026-12-08T12:45:00Z
 categories: ["Nebulose"]
 equipment: ["Takahashi FSQ85-EDX", "Takahashi Reducer QB 0.73x", "ASI2600MM Pro", "NEQ6 Pro", "Antlia Pro 3nm SHO 36mm filters", "Antlia LRGB-V Pro 36mm filters"]

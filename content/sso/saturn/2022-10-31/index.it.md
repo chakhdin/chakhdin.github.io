@@ -1,5 +1,5 @@
 ---
-title: "Saturno: La Ripresa Più Nitida del 2022"
+title: "Saturno: la ripresa più nitida del 2022"
 date: 2022-10-31T18:02:00Z
 categories: ["Saturno"]
 equipment: ["Meade Maksutov 127/1900", "Televue Barlow 2x", "ASI224MC", "NEQ6 Pro"]

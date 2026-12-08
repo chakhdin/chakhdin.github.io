@@ -18,4 +18,4 @@ filters:
 ---
 Questo primo piano risolve la Muraglia Diritta — Rupes Recta — una scarpata di faglia lunga circa 110 chilometri che appare come una linea scura vicino al terminatore, insieme a un denso campo di crateri circostanti in dettaglio fine.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

@@ -1,5 +1,5 @@
 ---
-title: "NGC 1851: Ammasso Globulare nella Colomba"
+title: "NGC 1851: ammasso globulare nella Colomba"
 date: 2026-10-22T10:10:00Z
 categories: ["Ammassi"]
 equipment: ["RCOS 16", "ASI2600MM Pro", "Paramount ME", "Astrodon LRGBSHO 2 filters"]

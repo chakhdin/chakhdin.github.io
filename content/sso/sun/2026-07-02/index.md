@@ -17,4 +17,4 @@ filters:
 ---
 The whole solar disk in white light, where sunspot groups stand out as dark marks against the granulated photosphere. The brightness fades subtly toward the edge, because at the rim we look through higher, cooler layers.
 
-Captured as video panels, each stacked in AutoStakkert!3, sharpened in ImPPG and stitched into a mosaic.
+Captured as video panels, each stacked in AutoStakkert!4, sharpened in ImPPG and stitched into a mosaic.

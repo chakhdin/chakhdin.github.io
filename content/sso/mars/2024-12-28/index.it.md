@@ -1,5 +1,5 @@
 ---
-title: "Marte con un Luminoso Cappuccio Polare"
+title: "Marte con un luminoso cappuccio polare"
 date: 2024-12-28T03:28:00Z
 categories: ["Marte"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -27,4 +27,4 @@ filters:
 ---
 Il cappuccio polare nord domina questa ripresa, una banda blu-bianca luminosa che si incurva sopra il polo mentre il resto del caldo disco arancione porta solo una tenue e diffusa macchia scura. Marte era ormai a meno di tre settimane dall'opposizione.
 
-Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

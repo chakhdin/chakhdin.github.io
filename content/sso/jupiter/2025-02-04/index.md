@@ -24,4 +24,4 @@ filters:
 ---
 Here the Great Red Spot has rotated close to Jupiter's western limb, still showing clear turbulent structure in the surrounding South Equatorial Belt. The planet's characteristic banding remains sharply resolved, with a low-noise background typical of a steady night of seeing.
 
-Captured as RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

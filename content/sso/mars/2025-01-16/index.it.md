@@ -1,5 +1,5 @@
 ---
-title: "Marte Vicino all'Opposizione"
+title: "Marte vicino all'opposizione"
 date: 2025-01-16T00:51:00Z
 categories: ["Marte"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -27,4 +27,4 @@ filters:
 ---
 Ripreso proprio attorno all'opposizione di Marte del gennaio 2025, quando la Terra è passata tra Marte e il Sole e il pianeta ha raggiunto la sua massima dimensione apparente e luminosità di picco per questa apparizione. Un'ampia marcatura scura attraversa il disco, bordata da un delicato cappuccio polare: il miglior compromesso tra dimensione e dettaglio dell'intera sequenza.
 
-Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

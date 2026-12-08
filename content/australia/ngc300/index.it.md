@@ -1,5 +1,5 @@
 ---
-title: "NGC 300: Galassia a Spirale nello Scultore"
+title: "NGC 300: galassia a spirale nello Scultore"
 date: 2026-11-14T00:00:00+01:00
 categories: ["Galassie"]
 equipment: ["RCOS 16", "ASI2600MM Pro", "Paramount ME", "Astrodon LRGBSHO 2 filters"]

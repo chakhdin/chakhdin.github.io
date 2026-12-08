@@ -1,5 +1,5 @@
 ---
-title: "NGC 6744: Galassia a Spirale nel Pavone"
+title: "NGC 6744: galassia a spirale nel Pavone"
 date: 2026-11-03T10:00:00Z
 categories: ["Galassie"]
 equipment: ["RCOS 16", "ASI2600MM Pro", "Paramount ME", "Astrodon LRGBSHO 2 filters"]

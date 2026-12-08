@@ -1,5 +1,5 @@
 ---
-title: "LDN 1295: La Nebulosa Giraffa"
+title: "LDN 1295: la Nebulosa Giraffa"
 date: 2026-09-18T23:18:00Z
 categories: ["Nebulose"]
 equipment: ["Takahashi FSQ85-EDX", "Takahashi Reducer QB 0.73x", "ASI2600MM Pro", "NEQ6 Pro", "Antlia LRGB-V Pro 36mm filters"]

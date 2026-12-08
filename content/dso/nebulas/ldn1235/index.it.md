@@ -1,5 +1,5 @@
 ---
-title: "LDN 1235: La Nebulosa Squalo"
+title: "LDN 1235: la Nebulosa Squalo"
 date: 2024-11-02T17:28:00Z
 categories: ["Nebulose"]
 equipment: ["Takahashi FSQ85-EDX", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]

@@ -17,4 +17,4 @@ filters:
 ---
 The limb in H-alpha, with prominence material hovering above the finely mottled texture of the chromosphere.
 
-Captured as video panels, each stacked in AutoStakkert!3, sharpened in ImPPG and stitched into a mosaic.
+Captured as video panels, each stacked in AutoStakkert!4, sharpened in ImPPG and stitched into a mosaic.

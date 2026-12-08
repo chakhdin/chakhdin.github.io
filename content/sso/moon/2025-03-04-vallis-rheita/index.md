@@ -16,6 +16,6 @@ filters:
     subs: "1 video"
     integration: "single capture"
 ---
-Vallis Rheita, a roughly 500-kilometer chain of overlapping craters thought to be secondary impacts from the Mare Nectaris basin-forming event, cuts diagonally across this densely cratered stretch of the southeastern highlands.
+Vallis Rheita, a roughly 445-kilometer chain of overlapping craters thought to be secondary impacts from the Mare Nectaris basin-forming event, cuts diagonally across this densely cratered stretch of the southeastern highlands.
 
-Captured as a single video through an IR-pass filter, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as a single video through an IR-pass filter, stacked in AutoStakkert!4, and processed in PixInsight.

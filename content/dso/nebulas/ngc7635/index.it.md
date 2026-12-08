@@ -1,5 +1,5 @@
 ---
-title: "NGC 7635: La Nebulosa Bolla"
+title: "NGC 7635: la Nebulosa Bolla"
 date: 2025-08-06T08:15:00Z
 categories: ["Nebulose"]
 equipment: ["Meade 8 ACF", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]

@@ -16,6 +16,6 @@ filters:
     subs: "1 video"
     integration: "single capture"
 ---
-A closer view of Sinus Iridum, the roughly 236-kilometer bay left by an ancient impact basin later flooded by Mare Imbrium's lava. Its arcing rim, anchored by the promontories of Heraclides and Laplace at either end, is thrown into sharp relief by the low sun, while the smooth mare floor within contrasts against the rugged terrain to the south.
+A closer view of Sinus Iridum, the roughly 250-kilometer bay left by an ancient impact basin later flooded by Mare Imbrium's lava. Its arcing rim, anchored by the promontories of Heraclides and Laplace at either end, is thrown into sharp relief by the low sun, while the smooth mare floor within contrasts against the rugged terrain to the south.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.

@@ -1,5 +1,5 @@
 ---
-title: "La Regione del Polo Sud della Luna"
+title: "La regione del polo sud della Luna"
 date: 2025-03-04T18:35:00Z
 categories: ["Luna"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -18,4 +18,4 @@ filters:
 ---
 La luce solare radente estrema lungo il limbo meridionale della Luna proietta questo accidentato terreno polare in drammatico rilievo, con innumerevoli bordi craterici sovrapposti che catturano la luce in un paesaggio di ombra quasi costante — una regione di particolare interesse per i suoi crateri permanentemente in ombra ritenuti contenere ghiaccio d'acqua.
 
-Ripreso come singolo video attraverso un filtro IR-pass, sommato in AutoStakkert!3, ed elaborato in PixInsight.
+Ripreso come singolo video attraverso un filtro IR-pass, sommato in AutoStakkert!4 ed elaborato in PixInsight.

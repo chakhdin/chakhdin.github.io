@@ -17,4 +17,4 @@ filters:
 ---
 Un lungo filamento a forma di S curva sulla cromosfera vicino al bordo. I filamenti sono protuberanze viste contro il disco, dense nastri di gas sostenuti dai campi magnetici.
 
-Ripreso in pannelli video, ciascuno sommato in AutoStakkert!3, affinato in ImPPG e unito in un mosaico.
+Ripreso in pannelli video, ciascuno sommato in AutoStakkert!4, affinato in ImPPG e unito in un mosaico.

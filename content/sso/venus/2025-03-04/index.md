@@ -24,4 +24,4 @@ filters:
 ---
 As Venus swings between Earth and the Sun ahead of its March 2025 inferior conjunction, its illuminated crescent thins dramatically while its apparent disk grows larger. Only a sliver of the dayside remains lit in this capture.
 
-Captured as RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

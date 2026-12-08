@@ -18,4 +18,4 @@ filters:
 ---
 By November 2024, Saturn's rings have thinned considerably further, with a distinct dark shadow band visible where the rings cross in front of the globe. This is one of the last captures before the site's planetary imaging setup changed to the current Meade 8" ACF rig.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.

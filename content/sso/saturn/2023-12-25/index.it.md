@@ -1,5 +1,5 @@
 ---
-title: "Saturno: Un'Inclinazione degli Anelli Più Stretta"
+title: "Saturno: un'inclinazione degli anelli più stretta"
 date: 2023-12-25T17:27:00Z
 categories: ["Saturno"]
 equipment: ["Meade Maksutov 127/1900", "Televue Barlow 2x", "ASI224MC", "NEQ6 Pro"]
@@ -18,4 +18,4 @@ filters:
 ---
 Alla fine del 2023, gli anelli di Saturno si sono visibilmente ristretti rispetto alle viste ben aperte del 2022, parte della progressione pluriennale verso la vista di taglio del 23 marzo 2025, che cadde troppo vicino alla congiunzione con il Sole per essere osservata. Questa ripresa è nitida e ben esposta, con un buon equilibrio tonale tra anelli e globo.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

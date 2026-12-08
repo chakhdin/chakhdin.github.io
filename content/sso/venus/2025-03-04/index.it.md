@@ -1,5 +1,5 @@
 ---
-title: "Venere: Una Sottile Falce"
+title: "Venere: una sottile falce"
 date: 2025-03-04T17:52:00Z
 categories: ["Venere"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -24,4 +24,4 @@ filters:
 ---
 Mentre Venere oscilla tra la Terra e il Sole in vista della sua congiunzione inferiore di marzo 2025, la sua falce illuminata si assottiglia drasticamente mentre il suo disco apparente cresce. In questa ripresa rimane illuminato solo un sottile spicchio del lato diurno.
 
-Ripreso come sequenze video RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

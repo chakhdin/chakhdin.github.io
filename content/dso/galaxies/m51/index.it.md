@@ -1,5 +1,5 @@
 ---
-title: "M51: La Galassia Vortice"
+title: "M51: la Galassia Vortice"
 date: 2025-05-24T12:32:00Z
 categories: ["Galassie"]
 equipment: ["Meade 8 ACF", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]

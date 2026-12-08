@@ -8,7 +8,7 @@ weight: 2
 # No date on purpose: undated pages stay out of Latest and the og:image fallback.
 ---
 
-Il setup a campo stretto monta sul [Meade 8" ACF](/it/equipment/meade-8-acf/) lo stesso treno ottico del setup a grande campo.
+Il setup a campo stretto monta sul [Meade 8" ACF](/it/equipment/meade-8-acf/) lo stesso treno ottico del setup a largo campo.
 
 - **Telescopio:** Meade 8" ACF, 203 mm, circa 2000 mm a f/10
 - **Camera:** [ASI2600MM Pro](/it/equipment/asi2600mm-pro/), monocromatica APS-C raffreddata

@@ -18,4 +18,4 @@ filters:
 ---
 Gassendi, a 110-kilometer crater sitting on the northern rim of Mare Humorum, shows off its complex, fractured floor in this capture: a network of fine rilles cuts across the crater interior around a cluster of central peaks, the result of lava welling up and cracking the floor after the impact.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.

@@ -17,4 +17,4 @@ filters:
 ---
 A sunspot sits beside a field of bright plage, surrounded by the dense web of fibrils that follow the magnetic field lines.
 
-Captured as video panels, each stacked in AutoStakkert!3, sharpened in ImPPG and stitched into a mosaic.
+Captured as video panels, each stacked in AutoStakkert!4, sharpened in ImPPG and stitched into a mosaic.

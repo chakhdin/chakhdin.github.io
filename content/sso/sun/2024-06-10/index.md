@@ -17,4 +17,4 @@ filters:
 ---
 A wide panorama along the limb in H-alpha, taking in active regions, bright plage and dark filaments on the disk.
 
-Captured as video panels, each stacked in AutoStakkert!3, sharpened in ImPPG and stitched into a mosaic.
+Captured as video panels, each stacked in AutoStakkert!4, sharpened in ImPPG and stitched into a mosaic.

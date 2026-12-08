@@ -1,5 +1,5 @@
 ---
-title: "M13: Il Grande Ammasso Globulare di Ercole"
+title: "M13: il Grande Ammasso Globulare di Ercole"
 date: 2023-12-29T16:45:00Z
 categories: ["Ammassi"]
 equipment: ["Skywatcher 150PDS", "ASI294MC Pro", "NEQ6 Pro", "Optolong L-Pro 2 filter"]

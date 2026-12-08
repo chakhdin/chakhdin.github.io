@@ -20,4 +20,4 @@ filters:
 ---
 Una protuberanza si leva sul bordo in H-alfa colorato, con la cromosfera finemente a chiazze che riempie la parte bassa dell'inquadratura. In movimento, la struttura della protuberanza cambia lentamente ma in modo visibile.
 
-I fotogrammi sono stati ripresi in video, ciascuno sommato in AutoStakkert!3 e affinato in ImPPG, quindi allineati e assemblati nel time-lapse.
+I fotogrammi sono stati ripresi in video, ciascuno sommato in AutoStakkert!4 e affinato in ImPPG, quindi allineati e assemblati nel time-lapse.

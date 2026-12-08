@@ -1,5 +1,5 @@
 ---
-title: "La Luna: Un Terminatore Craterizzato"
+title: "La Luna: un terminatore craterizzato"
 date: 2024-10-11T20:08:00Z
 categories: ["Luna"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -18,4 +18,4 @@ filters:
 ---
 Il basso angolo solare lungo il terminatore proietta lunghe ombre su questo denso ammasso di crateri, esagerandone la profondità e rivelando dettagli fini nelle loro pareti e nei loro fondi.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

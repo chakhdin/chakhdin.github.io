@@ -1,5 +1,5 @@
 ---
-title: "Marte: Primo Avvicinamento all'Opposizione"
+title: "Marte: primo avvicinamento all'opposizione"
 date: 2024-12-12T04:01:00Z
 categories: ["Marte"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -27,4 +27,4 @@ filters:
 ---
 Ripreso circa cinque settimane prima che Marte raggiungesse l'opposizione nel gennaio 2025, questa immagine mostra un disco ancora modesto con un'ampia marcatura scura superficiale e un luminoso cappuccio blu-bianco sopra il polo nord. La prima di una serie che segue Marte mentre cresceva in dimensioni e luminosità avvicinandosi al punto di massima vicinanza alla Terra.
 
-Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

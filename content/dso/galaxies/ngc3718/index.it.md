@@ -1,5 +1,5 @@
 ---
-title: "NGC 3718: Galassia a Spirale Peculiare"
+title: "NGC 3718: galassia a spirale peculiare"
 date: 2025-04-26T12:11:00Z
 categories: ["Galassie"]
 equipment: ["Meade 8 ACF", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]

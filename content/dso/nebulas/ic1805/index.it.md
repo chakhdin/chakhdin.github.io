@@ -1,5 +1,5 @@
 ---
-title: "IC 1805: La Nebulosa Cuore in SHO"
+title: "IC 1805: la Nebulosa Cuore in SHO"
 date: 2025-11-23T18:07:00Z
 categories: ["Nebulose"]
 equipment: ["Takahashi FSQ85-EDX", "ASI2600MM Pro", "NEQ6 Pro", "Baader LRGB 36mm filters", "Baader Ha 7nm 36mm filter", "Antlia Pro 3nm SHO 36mm filters"]

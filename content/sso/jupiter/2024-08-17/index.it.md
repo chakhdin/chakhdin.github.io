@@ -1,5 +1,5 @@
 ---
-title: "Giove: La Scia Turbolenta della Grande Macchia Rossa"
+title: "Giove: la scia turbolenta della Grande Macchia Rossa"
 date: 2024-08-17T03:49:00Z
 categories: ["Giove"]
 equipment: ["Meade Maksutov 127/1900", "ASI224MC", "NEQ6 Pro"]
@@ -18,4 +18,4 @@ filters:
 ---
 La Grande Macchia Rossa appare qui seguita da una scia luminosa e turbolenta di ovali bianchi e strutture nuvolose vorticose nella Fascia Equatoriale Sud, una scena comune dove la rotazione dell'anticiclone disturba la corrente a getto circostante. I colori delle fasce sono resi con un forte contrasto tra le bande bruno-ruggine e le zone chiare.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

@@ -16,6 +16,6 @@ filters:
     subs: "1 video"
     integration: "~3 min total (derotated)"
 ---
-Nearly seven weeks past opposition, Mars has shrunk to the smallest disk of the sequence, and a faint gibbous phase softens its eastern edge. Despite the reduced size, the bright polar cap and a subtle dark marking are still resolved, bookending the site's coverage of the 2025 apparition.
+Just over seven weeks past opposition, Mars has shrunk to the smallest disk of the sequence, and a faint gibbous phase softens its eastern edge. Despite the reduced size, the bright polar cap and a subtle dark marking are still resolved, bookending the site's coverage of the 2025 apparition.
 
-Captured as a luminance video sequence, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as a luminance video sequence, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

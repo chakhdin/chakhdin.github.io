@@ -24,4 +24,4 @@ This capture shows Jupiter's cloud bands in a particularly turbulent mood: fine,
 
 The video above shows the raw derotated capture from the same night, before final stacking and color balancing — a rare look at the process behind the finished image, which appears further down the page.
 
-Captured as a luminance video sequence, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as a luminance video sequence, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

@@ -17,4 +17,4 @@ filters:
 ---
 Dark sunspots and bright plage are wrapped in swirling fibrils, a close look at the magnetic structure of an active region in the chromosphere.
 
-Captured as video, stacked in AutoStakkert!3 and sharpened in ImPPG.
+Captured as video, stacked in AutoStakkert!4 and sharpened in ImPPG.

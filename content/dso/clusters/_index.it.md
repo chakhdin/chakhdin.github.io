@@ -1,5 +1,5 @@
 ﻿---
-title: "Ammassi Stellari"
+title: "Ammassi stellari"
 description: "Densi sciami di stelle legati dalla gravità, dai giovani ammassi aperti agli antichi ammassi globulari."
 featured_image: "cluster-cover.jpg"
 weight: 30

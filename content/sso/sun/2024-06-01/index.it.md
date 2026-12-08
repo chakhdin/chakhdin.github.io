@@ -20,4 +20,4 @@ filters:
 ---
 La regione attiva AR3697 in H-alfa: un gruppo di macchie solari, facole luminose e fibrille a spirale, con un lungo filamento scuro e curvo che attraversa la parte bassa dell'inquadratura. La sequenza mostra quanto sia irrequieta la cromosfera, anche nell'arco di pochi minuti.
 
-I fotogrammi sono stati ripresi in video, ciascuno sommato in AutoStakkert!3 e affinato in ImPPG, quindi allineati e assemblati nel time-lapse.
+I fotogrammi sono stati ripresi in video, ciascuno sommato in AutoStakkert!4 e affinato in ImPPG, quindi allineati e assemblati nel time-lapse.

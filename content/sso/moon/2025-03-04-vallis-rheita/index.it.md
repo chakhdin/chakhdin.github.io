@@ -16,6 +16,6 @@ filters:
     subs: "1 video"
     integration: "singola cattura"
 ---
-La Vallis Rheita, una catena di circa 500 chilometri di crateri sovrapposti ritenuti impatti secondari dell'evento di formazione del bacino del Mare Nectaris, taglia diagonalmente questo tratto densamente craterizzato degli altopiani sudorientali.
+La Vallis Rheita, una catena di circa 445 chilometri di crateri sovrapposti ritenuti impatti secondari dell'evento di formazione del bacino del Mare Nectaris, taglia diagonalmente questo tratto densamente craterizzato degli altopiani sudorientali.
 
-Ripreso come singolo video attraverso un filtro IR-pass, sommato in AutoStakkert!3, ed elaborato in PixInsight.
+Ripreso come singolo video attraverso un filtro IR-pass, sommato in AutoStakkert!4 ed elaborato in PixInsight.

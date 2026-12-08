@@ -18,4 +18,4 @@ filters:
 ---
 Il Mare Crisium, una pianura lavica di circa 550 chilometri isolata dagli altri mari principali della Luna, si trova lungo il terminatore in questa ripresa, il suo fondo liscio in netto contrasto con la densa e antica craterizzazione degli altopiani circostanti.
 
-Ripreso come mosaico a due pannelli attraverso un filtro IR-pass, sommato in AutoStakkert!3, ed elaborato in PixInsight.
+Ripreso come mosaico a due pannelli attraverso un filtro IR-pass, sommato in AutoStakkert!4 ed elaborato in PixInsight.

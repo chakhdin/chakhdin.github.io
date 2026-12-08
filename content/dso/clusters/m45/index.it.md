@@ -1,5 +1,5 @@
 ---
-title: "M45: Le Pleiadi"
+title: "M45: le Pleiadi"
 date: 2022-11-30T17:14:00Z
 categories: ["Ammassi"]
 equipment: ["Skywatcher 150PDS", "ASI294MC Pro", "NEQ6 Pro", "Optolong L-Pro 2 filter"]

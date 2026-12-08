@@ -16,6 +16,6 @@ filters:
     subs: "1 video"
     integration: "singola cattura"
 ---
-Una vista più ravvicinata di Sinus Iridum, la baia di circa 236 chilometri lasciata da un antico bacino da impatto poi inondato dalla lava del Mare Imbrium. Il suo bordo arcuato, ancorato dai promontori di Heraclides e Laplace alle due estremità, è messo in forte rilievo dal basso sole, mentre il liscio fondo del mare al suo interno contrasta con il terreno accidentato a sud.
+Una vista più ravvicinata di Sinus Iridum, la baia di circa 250 chilometri lasciata da un antico bacino da impatto poi inondato dalla lava del Mare Imbrium. Il suo bordo arcuato, ancorato dai promontori di Heraclides e Laplace alle due estremità, è messo in forte rilievo dal basso sole, mentre il liscio fondo del mare al suo interno contrasta con il terreno accidentato a sud.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

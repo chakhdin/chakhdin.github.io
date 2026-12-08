@@ -1,5 +1,5 @@
 ---
-title: "Sh2-114: La Nebulosa Drago Volante"
+title: "Sh2-114: la Nebulosa Drago Volante"
 date: 2025-08-05T09:12:00Z
 categories: ["Nebulose"]
 equipment: ["Takahashi FSQ85-EDX", "ASI2600MM Pro", "NEQ6 Pro", "Baader Ha 7nm 36mm filter", "Baader LRGB 36mm filters"]

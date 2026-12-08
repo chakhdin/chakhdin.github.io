@@ -1,5 +1,5 @@
 ---
-title: "Giove: Dettagli di Fine Apparizione"
+title: "Giove: dettagli di fine apparizione"
 date: 2025-03-18T21:05:00Z
 categories: ["Giove"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -24,4 +24,4 @@ filters:
 ---
 Ripresa verso la fine dell'apparizione 2024-2025 di Giove, mentre il pianeta si abbassa sull'orizzonte e si riduce nelle dimensioni apparenti, questa immagine risolve ancora una fine struttura turbolenta nelle fasce equatoriali, insieme a un paio di piccole macchie scure polari. La Grande Macchia Rossa non è in vista in questa rotazione.
 
-Ripreso come sequenze video RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

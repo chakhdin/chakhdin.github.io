@@ -17,4 +17,4 @@ filters:
 ---
 Una macchia solare accanto a un campo di facole luminose, circondata dalla fitta rete di fibrille che seguono le linee del campo magnetico.
 
-Ripreso in pannelli video, ciascuno sommato in AutoStakkert!3, affinato in ImPPG e unito in un mosaico.
+Ripreso in pannelli video, ciascuno sommato in AutoStakkert!4, affinato in ImPPG e unito in un mosaico.

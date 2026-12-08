@@ -27,4 +27,4 @@ filters:
 ---
 Two days after the previous capture, Mars had turned almost exactly twice: with a rotation period of about 24.6 hours, only slightly longer than Earth's, the same hemisphere faced Earth again, its central meridian only about 4° away from the earlier one. A distinct dark feature sits near the center of the disk, with a pale polar hood above.
 
-Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

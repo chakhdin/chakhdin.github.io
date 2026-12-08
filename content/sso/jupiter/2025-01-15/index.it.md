@@ -1,5 +1,5 @@
 ---
-title: "Giove: La Grande Macchia Rossa al Meridiano Centrale"
+title: "Giove: la Grande Macchia Rossa al meridiano centrale"
 date: 2025-01-15T23:31:00Z
 categories: ["Giove"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -24,4 +24,4 @@ filters:
 ---
 La Grande Macchia Rossa si trova quasi esattamente sul meridiano centrale di Giove in questa ripresa, compatta e nitidamente definita contro le circostanti fasce equatoriali color crema e ruggine. Una struttura fine è visibile in tutte le fasce nuvolose nonostante le modeste dimensioni apparenti del pianeta in questa fase tardiva dell'apparizione.
 
-Ripreso come sequenze video RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

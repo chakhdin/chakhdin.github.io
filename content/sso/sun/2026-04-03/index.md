@@ -17,4 +17,4 @@ filters:
 ---
 A winding dark filament runs through the field, with a sunspot and a region of bright plage below it.
 
-Captured as video panels, each stacked in AutoStakkert!3, sharpened in ImPPG and stitched into a mosaic.
+Captured as video panels, each stacked in AutoStakkert!4, sharpened in ImPPG and stitched into a mosaic.

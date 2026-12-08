@@ -1,5 +1,5 @@
 ---
-title: "LDN 1217 e PK 111+11.1: Regione della Grotta del Lupo"
+title: "LDN 1217 e PK 111+11.1: regione della Grotta del Lupo"
 date: 2024-12-01T12:25:00Z
 categories: ["Nebulose"]
 equipment: ["Takahashi FSQ85-EDX", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter", "Optolong L-eXtreme 2 filter"]

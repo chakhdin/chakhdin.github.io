@@ -17,4 +17,4 @@ filters:
 ---
 In H-alfa le macchie di questa regione attiva sono immerse in facole luminose e in una trama di fibrille curve che seguono il campo magnetico locale.
 
-Ripreso in pannelli video, ciascuno sommato in AutoStakkert!3, affinato in ImPPG e unito in un mosaico.
+Ripreso in pannelli video, ciascuno sommato in AutoStakkert!4, affinato in ImPPG e unito in un mosaico.

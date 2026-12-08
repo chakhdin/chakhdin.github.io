@@ -18,4 +18,4 @@ filters:
 ---
 The Great Red Spot appears here trailed by a bright, turbulent wake of white ovals and swirling cloud structure in the South Equatorial Belt, a common sight where the anticyclone's rotation disturbs the surrounding jet stream. Belt colors are rendered with strong contrast between the rusty brown bands and pale zones.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.

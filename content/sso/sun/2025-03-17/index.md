@@ -17,4 +17,4 @@ filters:
 ---
 Near the peak of Solar Cycle 25 the disk is busy: several sunspot groups, including long trailing chains of small spots, cross the photosphere in this white-light mosaic.
 
-Captured as video panels, each stacked in AutoStakkert!3, sharpened in ImPPG and stitched into a mosaic.
+Captured as video panels, each stacked in AutoStakkert!4, sharpened in ImPPG and stitched into a mosaic.

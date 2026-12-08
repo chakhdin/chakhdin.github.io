@@ -17,4 +17,4 @@ filters:
 ---
 In prossimità del picco del Ciclo Solare 25 il disco è affollato: diversi gruppi di macchie, comprese lunghe catene di piccole macchie, attraversano la fotosfera in questo mosaico in luce bianca.
 
-Ripreso in pannelli video, ciascuno sommato in AutoStakkert!3, affinato in ImPPG e unito in un mosaico.
+Ripreso in pannelli video, ciascuno sommato in AutoStakkert!4, affinato in ImPPG e unito in un mosaico.

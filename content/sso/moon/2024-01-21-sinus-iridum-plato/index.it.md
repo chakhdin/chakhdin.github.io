@@ -16,6 +16,6 @@ filters:
     subs: "1 video"
     integration: "singola cattura"
 ---
-Il Sinus Iridum, la "Baia degli Iridi" di circa 236 chilometri, si apre sul Mare Imbrium in basso a sinistra in questa ripresa, il suo bordo arcuato residuo di un antico bacino da impatto poi inondato dalla lava del mare. In alto a destra, la pianura cinta di mura Platone, di 101 chilometri, mostra il suo fondo scuro e liscio, entrambe le formazioni rese con grande dettaglio da un seeing stabile.
+Il Sinus Iridum, la "Baia degli Iridi" di circa 250 chilometri, si apre sul Mare Imbrium in basso a sinistra in questa ripresa, il suo bordo arcuato residuo di un antico bacino da impatto poi inondato dalla lava del mare. In alto a destra, la pianura cinta di mura Platone, di 101 chilometri, mostra il suo fondo scuro e liscio, entrambe le formazioni rese con grande dettaglio da un seeing stabile.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

@@ -17,4 +17,4 @@ filters:
 ---
 Un ampio panorama lungo il bordo in H-alfa, che comprende regioni attive, facole luminose e filamenti scuri sul disco.
 
-Ripreso in pannelli video, ciascuno sommato in AutoStakkert!3, affinato in ImPPG e unito in un mosaico.
+Ripreso in pannelli video, ciascuno sommato in AutoStakkert!4, affinato in ImPPG e unito in un mosaico.

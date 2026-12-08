@@ -17,4 +17,4 @@ filters:
 ---
 Un filamento scuro e sinuoso attraversa il campo, con una macchia solare e una regione di facole luminose sotto di esso.
 
-Ripreso in pannelli video, ciascuno sommato in AutoStakkert!3, affinato in ImPPG e unito in un mosaico.
+Ripreso in pannelli video, ciascuno sommato in AutoStakkert!4, affinato in ImPPG e unito in un mosaico.

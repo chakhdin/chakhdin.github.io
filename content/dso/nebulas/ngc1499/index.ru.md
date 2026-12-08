@@ -1,5 +1,5 @@
 ---
-title: "NGC 1499: Туманность Калифорния"
+title: "NGC 1499: туманность Калифорния"
 date: 2026-12-08T12:45:00Z
 categories: ["Туманности"]
 equipment: ["Takahashi FSQ85-EDX", "Takahashi Reducer QB 0.73x", "ASI2600MM Pro", "NEQ6 Pro", "Antlia Pro 3nm SHO 36mm filters", "Antlia LRGB-V Pro 36mm filters"]

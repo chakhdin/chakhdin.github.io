@@ -1,5 +1,5 @@
 ---
-title: "LDN 1355, 1357 e 1358: La Nebulosa Helping Hand"
+title: "LDN 1355, 1357 e 1358: la Nebulosa Helping Hand"
 date: 2024-09-29T21:19:00Z
 categories: ["Nebulose"]
 equipment: ["Takahashi FSQ85-EDX", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]

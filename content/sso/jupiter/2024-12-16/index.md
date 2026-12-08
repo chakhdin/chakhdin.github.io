@@ -27,4 +27,4 @@ filters:
 ---
 Jupiter's cloud bands take on a strongly scalloped, wave-like form in this capture, especially along the boundary between the South Equatorial Belt and the Equatorial Zone. Rich rust and cream coloring contrasts against the pale polar regions, with no major storms in view this rotation.
 
-Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

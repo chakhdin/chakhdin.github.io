@@ -4,7 +4,7 @@ date: 2025-12-08T12:10:00Z
 categories: ["Солнце"]
 equipment: ["Bresser 127L", "Daystar Quark Chromosphere", "Lunt LS35THa B600", "ASI174MM", "NEQ6 Pro"]
 description: "Монохромный вид группы пятен в H-альфа, окружённой яркими флоккулами и закрученными фибриллами."
-total_exposure: "Одиночная видеосъемка"
+total_exposure: "Одиночная видеосъёмка"
 locations:
   - name: "Сан-Джулиано-Миланезе, Ломбардия, Италия"
     bortle: "Класс 7"
@@ -13,8 +13,8 @@ featured_image: "2025-12-08-1210-sun-twisted-fibrils.png"
 filters:
   - name: "H-alpha"
     subs: "1 видео"
-    integration: "одиночная съемка"
+    integration: "одиночная съёмка"
 ---
 Тёмные пятна и яркие флоккулы окутаны завихрениями фибрилл — крупный план магнитной структуры активной области в хромосфере.
 
-Снято на видео, сложено в AutoStakkert!3 и повышена резкость в ImPPG.
+Снято на видео, сложено в AutoStakkert!4 и повышена резкость в ImPPG.

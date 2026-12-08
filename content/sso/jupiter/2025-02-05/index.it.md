@@ -1,5 +1,5 @@
 ---
-title: "Giove: Festoni Turbolenti e un Ovale Luminoso"
+title: "Giove: festoni turbolenti e un ovale luminoso"
 date: 2025-02-05T20:56:00Z
 categories: ["Giove"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -24,4 +24,4 @@ Questa ripresa mostra le fasce nuvolose di Giove in un momento particolarmente t
 
 Il video qui sopra mostra la ripresa grezza derotata della stessa nottata, prima della somma finale e del bilanciamento del colore: uno sguardo raro al processo dietro l'immagine finita, mostrata più in basso nella pagina.
 
-Ripreso come sequenza video in luminanza, derotata in WinJUPOS, sommata in AutoStakkert!3 ed elaborata in PixInsight.
+Ripreso come sequenza video in luminanza, derotata in WinJUPOS, sommata in AutoStakkert!4 ed elaborata in PixInsight.

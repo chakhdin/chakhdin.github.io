@@ -18,4 +18,4 @@ filters:
 ---
 Low sun angle along the terminator throws long shadows across this dense cluster of craters, exaggerating their depth and revealing fine detail in their walls and floors.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.

@@ -18,4 +18,4 @@ filters:
 ---
 Copernico, un cratere di circa 93 chilometri con un bordo terrazzato complesso e picchi centrali, si trova in profonda ombra vicino al terminatore in questa ripresa, la sua piena profondità messa in rilievo dal basso angolo solare.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

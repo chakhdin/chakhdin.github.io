@@ -18,4 +18,4 @@ filters:
 ---
 This capture marks the start of a new apparition for Venus, following its 2024 superior conjunction on the far side of the Sun. The disk is small and gibbous, around three-quarters illuminated, with much growth ahead as Venus approaches Earth again over the following months.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.

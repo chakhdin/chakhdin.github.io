@@ -17,4 +17,4 @@ filters:
 ---
 A large sunspot with a broad, filamentary penumbra sits among smaller companion spots, all surrounded by the fine grain of solar granulation.
 
-Captured as video, stacked in AutoStakkert!3 and sharpened in ImPPG.
+Captured as video, stacked in AutoStakkert!4 and sharpened in ImPPG.

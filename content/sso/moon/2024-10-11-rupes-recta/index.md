@@ -18,4 +18,4 @@ filters:
 ---
 This close-up resolves the Straight Wall — Rupes Recta — a roughly 110-kilometer fault scarp that appears as a dark line near the terminator, along with a dense field of surrounding craters in fine detail.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.

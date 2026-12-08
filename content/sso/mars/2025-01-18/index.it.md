@@ -1,5 +1,5 @@
 ---
-title: "Marte: Lo Stesso Volto Due Giorni Dopo"
+title: "Marte: lo stesso volto due giorni dopo"
 date: 2025-01-18T01:47:00Z
 categories: ["Marte"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -27,4 +27,4 @@ filters:
 ---
 Due giorni dopo la ripresa precedente, Marte aveva compiuto quasi esattamente due rotazioni: con un periodo di circa 24,6 ore, solo leggermente più lungo di quello terrestre, verso la Terra era rivolto di nuovo lo stesso emisfero, con il meridiano centrale spostato di appena 4° circa. Vicino al centro del disco spicca una marcatura scura, con un pallido cappuccio polare sopra.
 
-Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

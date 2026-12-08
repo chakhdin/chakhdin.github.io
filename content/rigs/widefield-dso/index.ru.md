@@ -17,6 +17,6 @@ weight: 1
 - **Фильтры:** колесо фильтров ZWO EFW 7 × 36 мм с [Antlia LRGB-V Pro](/ru/equipment/antlia-lrgb-v-pro-36mm-filters/) и [Antlia 3 nm Pro SHO](/ru/equipment/antlia-pro-3nm-sho-36mm-filters/)
 - **Гидирование:** внеосевой гид ZWO с камерой ZWO ASI290MM Mini
 - **Питание и USB:** Pegasus Astro Pocket Powerbox Advance Gen2
-- **Монтировка:** [NEQ6 Pro](/ru/equipment/neq6-pro/) с ременной модификацией Rowan
+- **Монтировка:** [NEQ6 Pro](/ru/equipment/neq6-pro/) с ремённой модификацией Rowan
 
 С ASI2600MM Pro поле составляет около 2,96° × 1,98° при 1,70″ на пиксель с выравнивателем и около 4,08° × 2,73° при 2,35″ на пиксель с редуктором.

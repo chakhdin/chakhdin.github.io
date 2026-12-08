@@ -18,4 +18,4 @@ filters:
 ---
 Questa ripresa guarda verso il limbo meridionale della Luna, dove l'enorme cratere Clavius e la sua catena di crateri interni più piccoli si trovano accanto a un drammatico rilievo d'ombra lungo il terminatore.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

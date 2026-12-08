@@ -1,5 +1,5 @@
 ---
-title: "M5: Ammasso Globulare nel Serpente"
+title: "M5: ammasso globulare nel Serpente"
 date: 2024-05-26T18:19:00Z
 categories: ["Ammassi"]
 equipment: ["Meade 8 ACF", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter", "Takahashi FSQ85-EDX", "ASI2600MM Pro", "Antlia LRGB-V Pro 36mm filters"]
@@ -23,7 +23,7 @@ versions:
     label: "Meade 8\" ACF · 2000mm"
     image: "M5_4.jpg"
     note: |
-      Questa vista ravvicinata è stata ripresa con un telescopio Meade 8" ACF a 2000mm, una focale più di quattro volte più lunga di quella della versione a grande campo. La maggiore focale riempie l'inquadratura con l'ammasso stesso, risolvendo le singole stelle fin quasi al denso nucleo e rendendo molto più evidenti le differenze di colore tra le fredde giganti rosse arancioni e le stelle bianco-azzurre più calde.
+      Questa vista ravvicinata è stata ripresa con un telescopio Meade 8" ACF a 2000mm, una focale più di quattro volte più lunga di quella della versione a largo campo. La maggiore focale riempie l'inquadratura con l'ammasso stesso, risolvendo le singole stelle fin quasi al denso nucleo e rendendo molto più evidenti le differenze di colore tra le fredde giganti rosse arancioni e le stelle bianco-azzurre più calde.
     equipment: ["Meade 8 ACF", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]
     total_exposure: "2h 40m"
     focal_length: "2000mm"
@@ -39,7 +39,7 @@ versions:
     label: "Takahashi FSQ85 · 455mm"
     image: "M5_1.crop.jpg"
     note: |
-      Questa vista più ampia, ripresa con un rifrattore Takahashi FSQ85 a 455mm, colloca M5 nel suo campo stellare circostante. A questa scala l'ammasso appare come una compatta sfera luminosa di stelle, e le sue antiche giganti rosse si distinguono ancora come caldi punti arancioni attorno al nucleo brillante. La stella brillante in basso a sinistra è 5 Serpentis, una vicina stella in primo piano priva di qualsiasi legame fisico con l'ammasso, migliaia di volte più vicina a noi.
+      Questa vista più ampia, ripresa con un rifrattore Takahashi FSQ85 a 455mm, colloca M5 nel suo campo stellare circostante. A questa scala l'ammasso appare come una compatta sfera luminosa di stelle, e le sue antiche giganti rosse si distinguono ancora come caldi punti arancioni attorno al nucleo brillante. La stella brillante in basso a sinistra è 5 Serpentis, una stella in primo piano distante solo circa 80 anni luce, circa 300 volte più vicina a noi dell'ammasso e priva di qualsiasi legame fisico con esso.
     equipment: ["Takahashi FSQ85-EDX", "ASI2600MM Pro", "NEQ6 Pro", "Antlia LRGB-V Pro 36mm filters"]
     total_exposure: "8h 45m"
     focal_length: "455mm"

@@ -27,4 +27,4 @@ filters:
 ---
 Captured about five weeks before Mars reached opposition in January 2025, this image shows a still-modest disk with a broad dark surface marking and a bright blue-white hood over the north pole. The first of a series tracking Mars as it grew larger and brighter approaching its closest point to Earth.
 
-Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

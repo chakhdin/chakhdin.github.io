@@ -39,7 +39,7 @@ versions:
     label: "Takahashi FSQ85 · 455mm"
     image: "M5_1.crop.jpg"
     note: |
-      This wider view, captured with a Takahashi FSQ85 refractor at 455mm, places M5 within its surrounding star field. At this scale the cluster appears as a compact, glowing ball of stars, and its ancient red giants still show as warm orange points around the bright core. The brilliant star to the lower left is 5 Serpentis, a nearby foreground star with no physical connection to the cluster, lying thousands of times closer to us.
+      This wider view, captured with a Takahashi FSQ85 refractor at 455mm, places M5 within its surrounding star field. At this scale the cluster appears as a compact, glowing ball of stars, and its ancient red giants still show as warm orange points around the bright core. The brilliant star to the lower left is 5 Serpentis, a foreground star only about 80 light-years away, roughly 300 times closer to us than the cluster and with no physical connection to it.
     equipment: ["Takahashi FSQ85-EDX", "ASI2600MM Pro", "NEQ6 Pro", "Antlia LRGB-V Pro 36mm filters"]
     total_exposure: "8h 45m"
     focal_length: "455mm"

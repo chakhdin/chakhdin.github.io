@@ -1,6 +1,6 @@
 ---
 title: "M31: Andromeda Galaxy"
-date: 2025-09-30T15:24:00Z
+date: 2025-10-05T23:00:00Z
 categories: ["Galaxy"]
 equipment: ["Takahashi FSQ85-EDX", "ASI2600MM Pro", "NEQ6 Pro", "Baader Ha 7nm 36mm filter", "Baader LRGB 36mm filters"]
 description: "Our nearest galactic neighbor, revealing dense dust lanes and satellite galaxies."

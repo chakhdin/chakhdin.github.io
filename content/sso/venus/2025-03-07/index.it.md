@@ -1,5 +1,5 @@
 ---
-title: "Venere: Una Falce Sottilissima"
+title: "Venere: una falce sottilissima"
 date: 2025-03-07T18:00:00Z
 categories: ["Venere"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -18,4 +18,4 @@ filters:
 ---
 Appena tre giorni dopo e ancora più vicina alla congiunzione inferiore, Venere si è assottigliata in una falce nitidissima, alla dimensione apparente più grande di questa serie, circa 53 secondi d'arco; il disco continuò a crescere fino alla congiunzione inferiore del 23 marzo. Le cuspidi si estendono per più di metà della circonferenza del disco, una geometria suggestiva propria dei pianeti inferiori.
 
-Ripreso come sequenza video in luminanza, derotata in WinJUPOS, sommata in AutoStakkert!3 ed elaborata in PixInsight.
+Ripreso come sequenza video in luminanza, derotata in WinJUPOS, sommata in AutoStakkert!4 ed elaborata in PixInsight.

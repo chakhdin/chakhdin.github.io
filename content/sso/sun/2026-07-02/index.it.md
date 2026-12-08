@@ -17,4 +17,4 @@ filters:
 ---
 L'intero disco solare in luce bianca, dove i gruppi di macchie solari risaltano come segni scuri sulla fotosfera granulare. La luminosità sfuma dolcemente verso il bordo, perché ai margini si guardano strati più alti e più freddi.
 
-Ripreso in pannelli video, ciascuno sommato in AutoStakkert!3, affinato in ImPPG e unito in un mosaico.
+Ripreso in pannelli video, ciascuno sommato in AutoStakkert!4, affinato in ImPPG e unito in un mosaico.

@@ -18,4 +18,4 @@ filters:
 ---
 The 101-kilometer walled plain Plato sits at upper left in this capture, its floor a smooth expanse of dark basalt in contrast to its rugged, terraced rim. Below it, the Montes Alpes range rises sharply from the shore of Mare Imbrium, its jagged peaks and ridgelines carved by the same impact that formed the Imbrium basin.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.

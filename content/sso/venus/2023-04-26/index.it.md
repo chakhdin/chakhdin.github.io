@@ -1,5 +1,5 @@
 ---
-title: "Venere Verso la Dicotomia"
+title: "Venere verso la dicotomia"
 date: 2023-04-26T18:34:00Z
 categories: ["Venere"]
 equipment: ["Meade Maksutov 127/1900", "Televue Barlow 2x", "ASI224MC", "NEQ6 Pro"]

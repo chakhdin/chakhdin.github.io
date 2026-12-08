@@ -24,4 +24,4 @@ filters:
 ---
 This is one of the sharpest Jupiter captures in the collection: the Great Red Spot appears in vivid orange with a turbulent, churning structure trailing behind it, set against finely detailed, braided cloud bands. Three of the Galilean moons are visible in the same frame as small points near the disk.
 
-Captured as RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

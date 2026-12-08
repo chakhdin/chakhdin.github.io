@@ -1,5 +1,5 @@
 ---
-title: "NGC 6946: La Galassia Fuochi d'Artificio"
+title: "NGC 6946: la Galassia Fuochi d'Artificio"
 date: 2024-08-02T12:32:00Z
 categories: ["Galassie"]
 equipment: ["Meade 8 ACF", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]

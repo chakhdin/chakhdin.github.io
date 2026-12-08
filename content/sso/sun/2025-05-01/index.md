@@ -17,4 +17,4 @@ filters:
 ---
 A long, S-shaped filament curves across the chromosphere near the limb. Filaments are prominences seen against the disk, dense ribbons of gas held up by magnetic fields.
 
-Captured as video panels, each stacked in AutoStakkert!3, sharpened in ImPPG and stitched into a mosaic.
+Captured as video panels, each stacked in AutoStakkert!4, sharpened in ImPPG and stitched into a mosaic.

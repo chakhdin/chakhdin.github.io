@@ -1,5 +1,5 @@
 ---
-title: "NGC 253: La Galassia dello Scultore"
+title: "NGC 253: la Galassia dello Scultore"
 date: 2026-10-22T10:30:00Z
 categories: ["Galassie"]
 equipment: ["RCOS 16", "ASI2600MM Pro", "Paramount ME", "Astrodon LRGBSHO 2 filters"]
@@ -30,6 +30,6 @@ filters:
 ---
 NGC 253, la Galassia dello Scultore, è nota anche come Moneta d'Argento ed è catalogata come Caldwell 65. È la galassia più luminosa del Gruppo dello Scultore, a circa 11 milioni di anni luce, con un diametro di circa 120.000 anni luce misurato all'isofota D27. Fu scoperta da Caroline Herschel nel 1783 durante una ricerca di comete. La vediamo fortemente inclinata, e per questo le sue bande di polvere risaltano contro il disco luminoso.
 
-È una galassia starburst, in un periodo di intensa formazione stellare che ha prodotto diversi ammassi super stellari. Le sue dimensioni apparenti sono circa 27,5 per 6,8 primi d'arco e la magnitudine apparente è circa 8, abbastanza luminosa da essere vista con un binocolo. In questa immagine si distinguono la polvere a chiazze, le regioni rosate di formazione stellare e la barra centrale giallastra, mentre i dati in H-alfa aggiungono dettaglio alle regioni di formazione stellare.
+È una galassia starburst, in un periodo di intensa formazione stellare che ha prodotto diversi super ammassi stellari. Le sue dimensioni apparenti sono circa 27,5 per 6,8 primi d'arco e la magnitudine apparente è circa 8, abbastanza luminosa da essere vista con un binocolo. In questa immagine si distinguono la polvere a chiazze, le regioni rosate di formazione stellare e la barra centrale giallastra, mentre i dati in H-alfa aggiungono dettaglio alle regioni di formazione stellare.
 
 I dati sono stati ripresi in remoto da Swan Reach, Australia Meridionale, nell'arco di cinque notti, in collaborazione con Paride Gabini, Rino Morra, Federico Palaia e Alessio Carmine Scipione, con un telescopio gestito tramite NINA presso Swan Reach Imaging (https://swanreachimaging.com.au). Le pose sono state raccolte congiuntamente dal gruppo che condivide il telescopio. Sommato ed elaborato in PixInsight.

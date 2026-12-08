@@ -16,6 +16,6 @@ filters:
     subs: "1 video"
     integration: "singola cattura, senza derotazione"
 ---
-A circa 4,3 miliardi di chilometri di distanza, Nettuno appare in questa ripresa come poco più di un debole punto blu-verde pallido: il pianeta più lontano del sistema solare e di gran lunga il bersaglio più piccolo e debole di questa galleria. La sua luna maggiore, Tritone, non è stata risolta in questa esposizione.
+A circa 4,3 miliardi di chilometri di distanza, Nettuno appare in questa ripresa come poco più di un debole punto blu-verde pallido: il pianeta più lontano del sistema solare e il pianeta più piccolo di questa galleria. La sua luna maggiore, Tritone, non è stata risolta in questa esposizione.
 
 Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.

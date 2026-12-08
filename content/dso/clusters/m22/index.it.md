@@ -1,5 +1,5 @@
 ---
-title: "M22: Il Grande Ammasso del Sagittario"
+title: "M22: il Grande Ammasso del Sagittario"
 date: 2023-10-12T15:14:00Z
 categories: ["Ammassi"]
 equipment: ["Skywatcher 150PDS", "ASI533MC Pro", "NEQ6 Pro", "Optolong L-Pro 2 filter"]

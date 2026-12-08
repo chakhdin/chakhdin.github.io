@@ -1,5 +1,5 @@
 ---
-title: "Giove: La Grande Macchia Rossa Vicino al Limbo"
+title: "Giove: la Grande Macchia Rossa vicino al limbo"
 date: 2025-02-04T21:29:00Z
 categories: ["Giove"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -22,6 +22,6 @@ filters:
     subs: "1 video"
     integration: "~3 min totali (derotati)"
 ---
-Qui la Grande Macchia Rossa è ruotata vicino al limbo occidentale di Giove, mostrando ancora una chiara struttura turbolenta nella circostante Fascia Equatoriale Sud. La caratteristica banding del pianeta rimane nitidamente risolta, con uno sfondo a basso rumore tipico di una nottata di seeing stabile.
+Qui la Grande Macchia Rossa è ruotata vicino al limbo occidentale di Giove, mostrando ancora una chiara struttura turbolenta nella circostante Fascia Equatoriale Sud. La caratteristica struttura a fasce del pianeta rimane nitidamente risolta, con uno sfondo a basso rumore tipico di una nottata di seeing stabile.
 
-Ripreso come sequenze video RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

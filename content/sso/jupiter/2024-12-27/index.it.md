@@ -1,5 +1,5 @@
 ---
-title: "Giove: La Grande Macchia Rossa in Dettaglio Nitido"
+title: "Giove: la Grande Macchia Rossa in dettaglio nitido"
 date: 2024-12-27T23:28:00Z
 categories: ["Giove"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -24,4 +24,4 @@ filters:
 ---
 Questa è una delle riprese di Giove più nitide della collezione: la Grande Macchia Rossa appare in un vivido arancione con una struttura turbolenta e vorticosa che la segue, su uno sfondo di fasce nuvolose intrecciate e finemente dettagliate. Tre delle lune galileiane sono visibili nella stessa inquadratura come piccoli punti vicino al disco.
 
-Ripreso come sequenze video RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

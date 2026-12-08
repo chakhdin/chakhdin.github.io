@@ -1,5 +1,5 @@
 ---
-title: "Venere: Una Sottile Falce Mattutina"
+title: "Venere: una sottile falce mattutina"
 date: 2023-09-11T03:55:00Z
 categories: ["Venere"]
 equipment: ["Meade Maksutov 127/1900", "Televue Barlow 2x", "ASI224MC", "NEQ6 Pro"]

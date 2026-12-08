@@ -18,4 +18,4 @@ filters:
 ---
 La catena montuosa degli Appennini (Montes Apenninus), un arco di circa 600 chilometri che segna parte del bordo del bacino da impatto dell'Imbrium, proietta drammatiche ombre in questa ripresa, con un cratere prominente visibile al margine della catena.
 
-Ripreso come singolo video e sommato in AutoStakkert!3, quindi elaborato in PixInsight.
+Ripreso come singolo video e sommato in AutoStakkert!4, quindi elaborato in PixInsight.

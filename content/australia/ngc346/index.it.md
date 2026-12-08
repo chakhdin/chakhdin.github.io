@@ -1,5 +1,5 @@
 ---
-title: "NGC 346: Nebulosa di Formazione Stellare nella Piccola Nube di Magellano"
+title: "NGC 346: regione di formazione stellare nella Piccola Nube di Magellano"
 date: 2026-10-22T10:00:00Z
 categories: ["Nebulose"]
 equipment: ["RCOS 16", "ASI2600MM Pro", "Paramount ME", "Astrodon LRGBSHO 2 filters"]

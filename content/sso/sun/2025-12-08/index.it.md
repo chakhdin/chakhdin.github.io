@@ -17,4 +17,4 @@ filters:
 ---
 Macchie scure e facole luminose sono avvolte da fibrille a spirale: uno sguardo ravvicinato alla struttura magnetica di una regione attiva nella cromosfera.
 
-Ripreso in video, sommato in AutoStakkert!3 e affinato in ImPPG.
+Ripreso in video, sommato in AutoStakkert!4 e affinato in ImPPG.

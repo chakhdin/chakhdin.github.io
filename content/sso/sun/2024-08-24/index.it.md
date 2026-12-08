@@ -17,4 +17,4 @@ filters:
 ---
 Una grande macchia solare con un'ampia penombra filamentosa si trova tra macchie minori vicine, il tutto circondato dalla fine granulazione solare.
 
-Ripreso in video, sommato in AutoStakkert!3 e affinato in ImPPG.
+Ripreso in video, sommato in AutoStakkert!4 e affinato in ImPPG.

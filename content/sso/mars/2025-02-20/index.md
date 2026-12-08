@@ -27,4 +27,4 @@ filters:
 ---
 More than a month past opposition, Mars's apparent size has noticeably shrunk as Earth pulls ahead in its faster orbit. A distinct bluish haze wraps the limb, and dark markings remain visible across the disk's center on a clean, low-noise background.
 
-Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as luminance and RGB video sequences, derotated in WinJUPOS, stacked in AutoStakkert!4, and processed in PixInsight.

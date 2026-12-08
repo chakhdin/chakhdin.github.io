@@ -3,8 +3,8 @@ title: "La cometa C/2025 A6 (Lemmon) in movimento"
 date: 2025-10-26T00:00:00Z
 categories: ["Comete"]
 equipment: ["Takahashi FSQ85-EDX", "ASI294MC Pro", "NEQ6 Pro"]
-description: "Un breve timelapse della cometa Lemmon che si muove tra le stelle."
-total_exposure: "Video timelapse"
+description: "Un breve time-lapse della cometa Lemmon che si muove tra le stelle."
+total_exposure: "Video time-lapse"
 focal_length: "455mm"
 locations:
   - name: "Ca' del Monte, Lombardia, Italia"
@@ -20,7 +20,7 @@ filters:
     subs: "1 video"
     integration: "ripresa singola"
 ---
-Un breve timelapse della cometa C/2025 A6 (Lemmon) che si sposta rispetto alle stelle di fondo.
+Un breve time-lapse della cometa C/2025 A6 (Lemmon) che si sposta rispetto alle stelle di fondo.
 
 Cinque giorni prima, il 21 ottobre 2025, la cometa era passata alla minima distanza dalla Terra, 0,60 UA (89 milioni di km); il perielio arrivò l'8 novembre.
 

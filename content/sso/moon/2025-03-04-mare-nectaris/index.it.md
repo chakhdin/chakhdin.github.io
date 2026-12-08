@@ -18,4 +18,4 @@ filters:
 ---
 Il Mare Nectaris, uno dei bacini da impatto più antichi della Luna riempiti di lava, si trova lungo il terminatore in questa ripresa, il suo fondo relativamente liscio bordato da un denso anello di crateri antichi e fortemente degradati.
 
-Ripreso come mosaico a due pannelli attraverso un filtro IR-pass, sommato in AutoStakkert!3, ed elaborato in PixInsight.
+Ripreso come mosaico a due pannelli attraverso un filtro IR-pass, sommato in AutoStakkert!4 ed elaborato in PixInsight.

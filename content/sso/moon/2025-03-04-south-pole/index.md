@@ -18,4 +18,4 @@ filters:
 ---
 Extreme grazing sunlight along the Moon's southern limb throws this rugged polar terrain into dramatic relief, with countless overlapping crater rims catching the light in a landscape of near-constant shadow — a region of particular interest for its permanently shadowed craters thought to harbor water ice.
 
-Captured as a single video through an IR-pass filter, stacked in AutoStakkert!3, and processed in PixInsight.
+Captured as a single video through an IR-pass filter, stacked in AutoStakkert!4, and processed in PixInsight.

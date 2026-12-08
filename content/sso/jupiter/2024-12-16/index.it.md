@@ -1,5 +1,5 @@
 ---
-title: "Giove: Fasce Nuvolose Smerlate"
+title: "Giove: fasce nuvolose smerlate"
 date: 2024-12-16T23:51:00Z
 categories: ["Giove"]
 equipment: ["Meade 8 ACF", "Televue Barlow 2x", "ASI174MM", "Optolong LRGB filters", "NEQ6 Pro"]
@@ -27,4 +27,4 @@ filters:
 ---
 Le fasce nuvolose di Giove assumono una forma fortemente smerlata e ondulata in questa ripresa, specialmente lungo il confine tra la Fascia Equatoriale Sud e la Zona Equatoriale. Una ricca colorazione bruno-ruggine e crema contrasta con le pallide regioni polari, senza grandi tempeste in vista in questa rotazione.
 
-Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!3 ed elaborate in PixInsight.
+Ripreso come sequenze video in luminanza e RGB, derotate in WinJUPOS, sommate in AutoStakkert!4 ed elaborate in PixInsight.

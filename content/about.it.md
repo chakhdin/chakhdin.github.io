@@ -4,13 +4,13 @@ description: "Chi scatta le foto di questa galleria, da dove e con quale strumen
 type: page
 ---
 
-Sono Sergey Shakhdinarov, astrofotografo amatoriale e vivo vicino a Milano. Fotografo il cielo notturno da gennaio 2022 e sono socio del [Gruppo Astrofili Rozzano](https://www.astrofilirozzano.it), l'associazione di astrofili che gestisce il Civico Osservatorio Astronomico di Rozzano.
+Sono Sergey Shakhdinarov, astrofotografo amatoriale: vivo vicino a Milano. Fotografo il cielo notturno da gennaio 2022 e sono socio del [Gruppo Astrofili Rozzano](https://www.astrofilirozzano.it), l'associazione di astrofili che gestisce il Civico Osservatorio Astronomico di Rozzano.
 
 ![Sergey Shakhdinarov accanto al telescopio Meade ACF da 16 pollici del Gruppo Astrofili Rozzano](/images/about/sergey.webp)
 
 ## Da dove
 
-Per gli oggetti del profondo cielo vado sotto cieli più bui: Il Pratone nell'Oltrepò Pavese e Saint Barthélemy in Valle d'Aosta. Luna, Sole e pianeti li riprendo per lo più da casa, a San Giuliano Milanese, sotto un cielo suburbano inquinato dalla luce.
+Per gli oggetti del cielo profondo vado sotto cieli più bui: Il Pratone nell'Oltrepò Pavese e Saint Barthélemy in Valle d'Aosta. Luna, Sole e pianeti li riprendo per lo più da casa, a San Giuliano Milanese, sotto un cielo suburbano inquinato dalla luce.
 
 Da ottobre 2026 condivido con quattro amici anche un setup remoto a [Swan Reach](/it/rigs/swan-reach/), nell'Australia Meridionale, che mi apre il cielo australe. Quelle immagini sono nella sezione [Australia](/it/australia/).
 
@@ -18,7 +18,7 @@ Da ottobre 2026 condivido con quattro amici anche un setup remoto a [Swan Reach]
 
 Tutti i miei setup in Italia montano sulla stessa montatura NEQ6 Pro. Il setup remoto di Swan Reach è un Ritchey-Chrétien RCOS 16" su montatura Paramount ME, con una camera ASI2600MM Pro e filtri Astrodon LRGB e a banda stretta. I setup sono descritti in [I miei setup](/it/rigs/) e ogni immagine rimanda alla strumentazione con cui è stata ripresa.
 
-- **Profondo cielo:** acquisizione con NINA, elaborazione in PixInsight con gli strumenti RC Astro.
+- **Cielo profondo:** acquisizione con NINA, elaborazione in PixInsight con gli strumenti RC Astro.
 - **Pianeti, Luna e Sole:** acquisizione con SharpCap, stacking con AutoStakkert! 4, deconvoluzione solare con ImPPG, mosaici uniti con Microsoft ICE, elaborazione finale in PixInsight.
 
 ## Di giorno

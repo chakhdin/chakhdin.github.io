@@ -18,4 +18,4 @@ filters:
 ---
 The Apennine Mountains (Montes Apenninus), a roughly 600-kilometer arc marking part of the rim of the Imbrium impact basin, cast dramatic shadows across this capture, with a prominent crater visible at the range's edge.
 
-Captured as a single video and stacked in AutoStakkert!3, then processed in PixInsight.
+Captured as a single video and stacked in AutoStakkert!4, then processed in PixInsight.
