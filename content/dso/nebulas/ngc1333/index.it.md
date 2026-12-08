@@ -1,6 +1,6 @@
 ---
 title: "NGC 1333: nebulosa a riflessione in Perseo"
-date: 2026-12-08T23:11:00Z
+date: 2023-11-18T12:00:00Z
 categories: ["Nebulose"]
 equipment: ["Skywatcher 150PDS", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]
 description: "Una nebulosa a riflessione azzurra e un ammasso di stelle giovanissime nella polverosa nube molecolare di Perseo, a circa 1.000 anni luce."

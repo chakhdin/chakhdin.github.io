@@ -1,6 +1,6 @@
 ---
 title: "NGC 1333: Reflection Nebula in Perseus"
-date: 2026-12-08T23:11:00Z
+date: 2023-11-18T12:00:00Z
 categories: ["Nebula"]
 equipment: ["Skywatcher 150PDS", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]
 description: "A blue reflection nebula and a very young star cluster in the dusty Perseus molecular cloud, about 1,000 light-years away."
