@@ -1,0 +1,37 @@
+---
+title: "NGC 1499: The California Nebula"
+date: 2026-12-08T12:45:00Z
+categories: ["Nebula"]
+equipment: ["Takahashi FSQ85-EDX", "Takahashi Reducer QB 0.73x", "ASI2600MM Pro", "NEQ6 Pro", "Antlia Pro 3nm SHO 36mm filters", "Antlia LRGB-V Pro 36mm filters"]
+description: "A wide-field Ha and LRGB image of NGC 1499, the California Nebula, an emission nebula in Perseus lit by the hot blue star Xi Persei."
+total_exposure: "16h 57m"
+focal_length: "332mm"
+locations:
+  - name: "Saint Barthélemy, Valle d'Aosta, Italy"
+    bortle: "Class 4"
+    dates: ["2026-12-05", "2026-12-06"]
+featured_image: "NGC1499.jpg"
+filters:
+  - name: "Ha"
+    subs: "36 x 600s"
+    integration: "6h 00m"
+  - name: "L"
+    subs: "94 x 180s"
+    integration: "4h 42m"
+  - name: "R"
+    subs: "44 x 180s"
+    integration: "2h 12m"
+  - name: "G"
+    subs: "45 x 180s"
+    integration: "2h 15m"
+  - name: "B"
+    subs: "36 x 180s"
+    integration: "1h 48m"
+---
+NGC 1499, the California Nebula, is an emission nebula in the constellation Perseus. Its name comes from its resemblance, in long-exposure photographs, to the outline of the US state of California. It is almost 2.5° long on the sky and is also catalogued as Sh2-220 and LBN 756.
+
+The hydrogen gas glows because of the radiation of Xi Persei (Menkib), the bright blue star below the nebula in this frame. Published distances range from about 1,000 to 1,500 light-years; a value based on Gaia DR3 data is about 1,300 light-years. The nebula was discovered by Edward Emerson Barnard; sources give the year as 1884 or 1885.
+
+Six hours of Ha data trace the glowing hydrogen and its fine structure, while luminance and RGB data add the faint surroundings and natural star colours. The data were captured over two nights from Saint Barthélemy.
+
+Stacked with 2x drizzle integration and processed in PixInsight.
