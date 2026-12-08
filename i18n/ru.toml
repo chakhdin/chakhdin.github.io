@@ -10,6 +10,8 @@ other = "По оборудованию"
 other = "Мои сетапы"
 [nav_latest]
 other = "Новое"
+[nav_menu]
+other = "Меню"
 [nav_about]
 other = "Обо мне"
 
@@ -147,5 +149,7 @@ other = "Новые снимки —"
 other = "астрофото"
 [seo_gallery]
 other = "галерея астрофото"
+[seo_equipment]
+other = "оборудование для астрофото"
 [seo_facts]
 other = "{{ .Obj }}, астрофото: {{ with .Exposure }}{{ . }}, {{ end }}{{ .Scope }}{{ with .Camera }} и {{ . }}{{ end }}."

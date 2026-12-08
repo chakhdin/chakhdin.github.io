@@ -10,6 +10,8 @@ other = "By Equipment"
 other = "My Rigs"
 [nav_latest]
 other = "Latest"
+[nav_menu]
+other = "Menu"
 [nav_about]
 other = "About"
 
@@ -117,5 +119,7 @@ other = "Follow new images on"
 other = "astrophotography"
 [seo_gallery]
 other = "astrophotography gallery"
+[seo_equipment]
+other = "astrophotography gear"
 [seo_facts]
 other = "{{ .Obj }} astrophoto: {{ with .Exposure }}{{ . }} with {{ else }}taken with {{ end }}{{ .Scope }}{{ with .Camera }} and {{ . }}{{ end }}."

@@ -37,7 +37,7 @@
             {{ $image := .Resources.GetMatch .Params.featured_image }}
             {{ if $image }}
                 {{ $thumb := $image.Fill "800x500 Center webp q80" }}
-                <img src="{{ $thumb.RelPermalink }}" alt="{{ .Title }}" class="w-full h-56 md:h-48 lg:h-64 object-cover">
+                <img src="{{ $thumb.RelPermalink }}" alt="{{ .Title }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" class="w-full h-56 md:h-48 lg:h-64 object-cover">
             {{ else if hugo.IsProduction }}
                 <div class="w-full h-80 bg-gray-700"></div>
             {{ else }}

@@ -24,6 +24,8 @@
     {{ $searchTitle = printf "%s – %s" $pageTitle (i18n "seo_astrophoto") }}
     {{ else if and (eq .Kind "section") (in (slice "dso" "sso" "australia") .Section) }}
     {{ $searchTitle = printf "%s – %s" $pageTitle (i18n "seo_gallery") }}
+    {{ else if and (eq .Kind "term") (eq .Data.Plural "equipment") }}
+    {{ $searchTitle = printf "%s – %s" $pageTitle (i18n "seo_equipment") }}
     {{ end }}
     {{/* Search results cut titles at about 60-65 characters: drop the site name from long
          ones, then the added keyword. */}}
@@ -129,28 +131,36 @@
     {{ end }}
 </head>
 <body class="bg-gray-900 text-gray-100 font-sans min-h-screen flex flex-col">
-    <header class="py-4 md:py-6 bg-gray-800 shadow-lg border-b border-gray-700">
-        <div class="max-w-6xl mx-auto px-4 md:px-6 flex flex-col md:flex-row md:flex-wrap justify-between items-center md:gap-y-4">
-            <a href="{{ site.Home.RelPermalink }}" class="flex items-center gap-2 md:gap-3 text-2xl md:text-3xl text-center font-extrabold tracking-tight text-blue-400 hover:text-blue-300 transition"><img src="{{ "logo-mark.png" | relURL }}" alt="" width="96" height="96" class="w-10 h-10 md:w-12 md:h-12">{{ site.Title }}</a>
+    {{/* Menu entries: URL and i18n key, shown inline from md up and in a drop-down on phones. */}}
+    {{ $nav := slice (slice "latest/" "nav_latest") (slice "dso/" "nav_dso") (slice "sso/" "nav_sso") (slice "australia/" "nav_australia") (slice "rigs/" "nav_rigs") (slice "equipment/" "nav_equipment") (slice "about/" "nav_about") }}
+    <header class="relative py-3 md:py-6 bg-gray-800 shadow-lg border-b border-gray-700">
+        <div class="max-w-6xl mx-auto px-4 md:px-6 flex flex-wrap justify-between items-center md:gap-y-4">
+            <a href="{{ site.Home.RelPermalink }}" class="flex items-center gap-2 md:gap-3 text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight text-blue-400 hover:text-blue-300 transition"><img src="{{ "logo-mark.png" | relURL }}" alt="" width="96" height="96" class="w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12">{{ site.Title }}</a>
 
-            <div class="flex flex-col md:flex-row md:w-full md:justify-end items-center gap-y-3 md:gap-x-8 mt-3 md:mt-0 md:ml-auto">
-                <nav class="flex flex-wrap justify-center lg:flex-nowrap gap-x-5 md:gap-x-6 gap-y-1 font-medium">
-                    <a href="{{ relLangURL "latest/" }}" class="hover:text-white transition whitespace-nowrap">{{ i18n "nav_latest" }}</a>
-                    <a href="{{ relLangURL "dso/" }}" class="hover:text-white transition whitespace-nowrap">{{ i18n "nav_dso" }}</a>
-                    <a href="{{ relLangURL "sso/" }}" class="hover:text-white transition whitespace-nowrap">{{ i18n "nav_sso" }}</a>
-                    <a href="{{ relLangURL "australia/" }}" class="hover:text-white transition whitespace-nowrap">{{ i18n "nav_australia" }}</a>
-                    <a href="{{ relLangURL "rigs/" }}" class="hover:text-white transition whitespace-nowrap">{{ i18n "nav_rigs" }}</a>
-                    <a href="{{ relLangURL "equipment/" }}" class="hover:text-white transition whitespace-nowrap">{{ i18n "nav_equipment" }}</a>
-                    <a href="{{ relLangURL "about/" }}" class="hover:text-white transition whitespace-nowrap">{{ i18n "nav_about" }}</a>
+            <div class="flex items-center gap-x-3 md:w-full md:justify-end md:gap-x-8 md:ml-auto">
+                <nav class="hidden md:flex flex-wrap justify-center lg:flex-nowrap gap-x-6 gap-y-1 font-medium">
+                    {{ range $nav }}<a href="{{ relLangURL (index . 0) }}" class="hover:text-white transition whitespace-nowrap">{{ i18n (index . 1) }}</a>
+                    {{ end }}
                 </nav>
-                
-                <div class="flex space-x-3 md:border-l md:border-gray-600 md:pl-6">
+
+                <div class="flex space-x-2 sm:space-x-3 md:border-l md:border-gray-600 md:pl-6">
                     {{ range .AllTranslations }}
                     <a href="{{ .Permalink }}" data-keep-hash class="py-1 -my-1 text-sm font-bold uppercase transition-colors {{ if eq .Language.Lang $.Site.Language.Lang }}text-blue-400{{ else }}text-gray-400 hover:text-white{{ end }}">
                         {{ .Language.Label }}
                     </a>
                     {{ end }}
                 </div>
+
+                {{/* Phones: the menu folds into a drop-down under the header (no script needed). */}}
+                <details class="md:hidden">
+                    <summary class="list-none [&::-webkit-details-marker]:hidden cursor-pointer p-2 -m-1 rounded-lg text-gray-300 hover:text-white hover:bg-gray-700" aria-label="{{ i18n "nav_menu" }}">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </summary>
+                    <nav class="absolute left-0 right-0 top-full z-50 bg-gray-800 border-b border-gray-700 shadow-lg px-4 py-2 flex flex-col font-medium">
+                        {{ range $nav }}<a href="{{ relLangURL (index . 0) }}" class="py-2.5 border-b border-gray-700/60 last:border-0 hover:text-white transition">{{ i18n (index . 1) }}</a>
+                        {{ end }}
+                    </nav>
+                </details>
             </div>
         </div>
     </header>

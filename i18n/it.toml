@@ -1,27 +1,29 @@
 [nav_dso]
-other = "Cielo Profondo"
+other = "Cielo profondo"
 [nav_sso]
-other = "Sistema Solare"
+other = "Sistema solare"
 [nav_australia]
 other = "Australia"
 [nav_equipment]
-other = "Per Attrezzatura"
+other = "Per attrezzatura"
 [nav_rigs]
 other = "I miei setup"
 [nav_latest]
 other = "Ultime"
+[nav_menu]
+other = "Menu"
 [nav_about]
 other = "Chi sono"
 
 [back_home]
-other = "Torna alla Home"
+other = "Torna alla home"
 [back_to]
 other = "Torna alla sezione {{ .Title }}"
 
 [total_exposure]
-other = "Esposizione Totale"
+other = "Esposizione totale"
 [focal_length]
-other = "Lunghezza Focale"
+other = "Lunghezza focale"
 [equipment_deck]
 other = "Attrezzatura"
 [integration]
@@ -31,21 +33,21 @@ other = "Filtro"
 [table_subs]
 other = "Pose"
 [mosaic_panels]
-other = "Pannelli del Mosaico"
+other = "Pannelli del mosaico"
 [panel]
 other = "Pannello"
 [locations]
 other = "Luoghi"
 
 [latest_additions]
-other = "Ultimi Arrivi"
+other = "Ultimi arrivi"
 [view_full_gallery]
-other = "Vedi Tutta la Galleria"
+other = "Vedi tutta la galleria"
 
 [browse_object_type]
-other = "Sfoglia per Tipo di Oggetto"
+other = "Sfoglia per tipo di oggetto"
 [browse_equipment]
-other = "Sfoglia per Attrezzatura"
+other = "Sfoglia per attrezzatura"
 
 [wip_message]
 other = "Nuove immagini per questa sezione sono in arrivo. Torna presto a trovarci!"
@@ -58,7 +60,7 @@ other = "Video"
 [video_unsupported]
 other = "Il tuo browser non supporta la riproduzione video incorporata."
 [processed_image_heading]
-other = "Risultato Elaborato"
+other = "Risultato elaborato"
 
 [object_count]
 one = "{{ .Count }} oggetto"
@@ -81,7 +83,7 @@ other = "Doppio tocco/Pizzica: Zoom | Tocca: Chiudi"
 other = "Chiudi"
 
 [not_found_title]
-other = "Persi nello Spazio"
+other = "Persi nello spazio"
 [not_found_message]
 other = "Questa pagina è uscita dall'inquadratura. Torniamo a puntare l'obiettivo."
 
@@ -117,5 +119,7 @@ other = "Segui le nuove immagini su"
 other = "astrofotografia"
 [seo_gallery]
 other = "galleria di astrofotografia"
+[seo_equipment]
+other = "attrezzatura per astrofotografia"
 [seo_facts]
 other = "{{ .Obj }} astrofotografia: {{ with .Exposure }}{{ . }} con {{ else }}ripresa con {{ end }}{{ .Scope }}{{ with .Camera }} e {{ . }}{{ end }}."
