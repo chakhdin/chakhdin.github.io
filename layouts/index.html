@@ -67,7 +67,7 @@
                     {{ $image := .Resources.GetMatch .Params.featured_image }}
                     {{ if $image }}
                         {{ $thumb := $image.Fill "800x500 Center webp q80" }}
-                        <img src="{{ $thumb.RelPermalink }}" alt="{{ .Title }}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-700 ease-out">
+                        <img src="{{ $thumb.RelPermalink }}" alt="" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-700 ease-out">
                     {{ end }}
                 </div>
                 <div class="p-4">

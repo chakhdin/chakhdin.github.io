@@ -10,7 +10,7 @@ Sono Sergey Shakhdinarov, astrofotografo amatoriale: vivo vicino a Milano. Fotog
 
 ## Da dove
 
-Per gli oggetti del cielo profondo vado sotto cieli più bui: Il Pratone nell'Oltrepò Pavese e Saint Barthélemy in Valle d'Aosta. Luna, Sole e pianeti li riprendo per lo più da casa, a San Giuliano Milanese, sotto un cielo suburbano inquinato dalla luce.
+Per gli oggetti del cielo profondo vado sotto cieli più bui, il più delle volte al Pratone nell'Oltrepò Pavese e a Saint Barthélemy in Valle d'Aosta. Luna, Sole e pianeti li riprendo per lo più da casa, a San Giuliano Milanese, sotto un cielo suburbano inquinato dalla luce.
 
 Da ottobre 2026 condivido con quattro amici anche un setup remoto a [Swan Reach](/it/rigs/swan-reach/), nell'Australia Meridionale, che mi apre il cielo australe. Quelle immagini sono nella sezione [Australia](/it/australia/).
 

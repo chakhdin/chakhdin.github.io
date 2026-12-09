@@ -48,6 +48,8 @@
     {{ if and $isImagePage .Params.equipment }}
     {{ $obj := index (split .Title ":") 0 }}
     {{ if and (eq .Section "sso") (ne .Parent.File.ContentBaseName "comets") }}{{ $obj = .Parent.Title }}{{ end }}
+    {{/* Comets: keep the designation up to its closing bracket, without "in Motion" or a companion object. */}}
+    {{ if and (eq .Section "sso") (eq .Parent.File.ContentBaseName "comets") }}{{ $obj = replaceRE `^([^)]*\)).*$` "$1" $obj }}{{ end }}
     {{ $camera := "" }}
     {{ range .Params.equipment }}{{ if and (not $camera) (hasPrefix . "ASI") }}{{ $camera = . }}{{ end }}{{ end }}
     {{ $exposure := "" }}

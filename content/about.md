@@ -10,7 +10,7 @@ I'm Sergey Shakhdinarov, an amateur astrophotographer living near Milan, Italy. 
 
 ## Where I image
 
-For deep-sky targets I drive to darker skies: Il Pratone in the Oltrepò Pavese and Saint Barthélemy in Valle d'Aosta. The Moon, the Sun and the planets are mostly shot from home in San Giuliano Milanese, under a light-polluted suburban sky.
+For deep-sky targets I drive to darker skies, most often Il Pratone in the Oltrepò Pavese and Saint Barthélemy in Valle d'Aosta. The Moon, the Sun and the planets are mostly shot from home in San Giuliano Milanese, under a light-polluted suburban sky.
 
 Since October 2026 I also share a remote rig at [Swan Reach](/rigs/swan-reach/), in South Australia, with four friends: it opens up the southern sky. Those images are in the [Australia](/australia/) section.
 
