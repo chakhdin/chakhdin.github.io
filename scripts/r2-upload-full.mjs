@@ -36,7 +36,7 @@ for (const key of keys) {
         continue;
     }
     const body = await readFile(key);
-    await client.s3.send(new PutObjectCommand({ Bucket: client.mediaBucket, Key: key, Body: body, ContentType: "image/jpeg" }));
+    await client.s3.send(new PutObjectCommand({ Bucket: client.mediaBucket, Key: key, Body: body, ContentType: "image/jpeg", CacheControl: client.mediaCacheControl }));
     console.log(`uploaded ${label}`);
 }
 console.log(`${keys.length} files, ${(total / 2 ** 20).toFixed(1)} MiB`);

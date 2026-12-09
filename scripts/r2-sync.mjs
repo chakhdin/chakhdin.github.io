@@ -16,6 +16,7 @@ import { s3, bucket } from "./r2-client.mjs";
 const contentDir = path.resolve(import.meta.dirname, "..", "content");
 const CONCURRENCY = 8;
 const MAX_ATTEMPTS = 4;
+const IMAGE_KEY = /\.(png|jpe?g)$/i;
 
 function sleep(ms) {
     return new Promise((resolve) => setTimeout(resolve, ms));
@@ -59,8 +60,12 @@ let count = 0;
 do {
     const page = await s3.send(new ListObjectsV2Command({ Bucket: bucket, ContinuationToken: token }));
     const keys = (page.Contents ?? []).map((obj) => obj.Key).filter((key) => !key.startsWith("videos/") && !key.startsWith("social/"));
-    await runPool(keys, CONCURRENCY);
-    count += keys.length;
+    // Only images become page resources; anything else in the bucket (Markdown, HTML, scripts)
+    // must never land in content/ and change the build.
+    for (const key of keys.filter((key) => !IMAGE_KEY.test(key))) console.warn(`skipped ${key} (not an image)`);
+    const images = keys.filter((key) => IMAGE_KEY.test(key));
+    await runPool(images, CONCURRENCY);
+    count += images.length;
     token = page.NextContinuationToken;
 } while (token);
 

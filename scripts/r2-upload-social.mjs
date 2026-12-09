@@ -39,7 +39,7 @@ for (const file of files) {
         continue;
     }
     const body = await readFile(path.join(dir, file));
-    await client.s3.send(new PutObjectCommand({ Bucket: client.mediaBucket, Key: key, Body: body, ContentType: "image/jpeg" }));
+    await client.s3.send(new PutObjectCommand({ Bucket: client.mediaBucket, Key: key, Body: body, ContentType: "image/jpeg", CacheControl: client.mediaCacheControl }));
     console.log(`uploaded ${label}`);
 }
 if (!apply) console.log("Dry run only. Add --yes to upload.");
