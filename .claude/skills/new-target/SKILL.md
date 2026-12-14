@@ -21,11 +21,11 @@ which channels to skip. Repeat this check right before `create_post` (step 12).
 1. **Web copies.** Italian targets keep the final XISF in a date subfolder (e.g. `E:\Astro\pixinsight\vdB 142\2024-09-07\vdB142_1.xisf`),
    and `find_final_xisf` searches only the top level of the folder it is given. So pass the date folder that holds the final file,
    or `--file "<xisf>"`: `python scripts/web-copies.py "<date folder>"`. It takes the highest `_N` XISF that is not `*.annotated.xisf`
-   and writes `<object>.png`, `.jpg` (q95, 4:4:4), `.resample.png` and `.facts.json` next to it (no overwrite without `--force`;
+   and writes `<object>.jpg` (q95, 4:4:4) and `<object>.facts.json` next to it, no PNG (no overwrite without `--force`;
    `--name`, `--no-lookup`, `--file`/`--out` as in the script header). Always check the `Source:` line it prints: it must be the intended file.
    Files such as M31 masterLight files and `NGC7635_1.crop.xisf` are not picked reliably; use `--file` for them.
    `<object>` is `--name` or the first SIMBAD object, which can be the parent nebula: check the `Object:` line and, if it is wrong,
-   rerun with `--name <name> --force`. `.resample.png` exists only when the full PNG exceeds 15 MiB.
+   rerun with `--name <name> --force`.
    Known limits: compressed XISF and non-attachment image data are refused, and no title/author/copyright metadata is written.
    16-bit and mono sources are handled by the code but untested, so check the output. If the file is refused, stop and tell the user.
    Check the result by looking at the JPEG.

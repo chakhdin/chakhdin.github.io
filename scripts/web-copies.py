@@ -2,20 +2,17 @@
 """Make the web copies of a finished image from its XISF file, outside PixInsight.
 
 Usage:
-  python scripts/web-copies.py "C:/Astro/pixinsight/NGC 253" [--quality 95] [--limit-mib 15] [--name NGC253] [--no-lookup] [--force]
+  python scripts/web-copies.py "C:/Astro/pixinsight/NGC 253" [--quality 95] [--name NGC253] [--no-lookup] [--force]
   python scripts/web-copies.py --file "C:/path/M13_1.xisf" --out "C:/scratch/m13" [same options]
 
 Finds the final full-size XISF in the folder (the highest _N number, ignoring *.annotated.xisf), looks up the object on SIMBAD
 from the plate solution stored in the file, and writes next to it, named after the object:
-  <name>.png            full size, 8 bit
   <name>.jpg            full size, JPEG at the given quality, no chroma subsampling (4:4:4)
-  <name>.resample.png   8 bit, reduced to stay under the size limit (only if the full-size PNG is larger)
   <name>.facts.json     object, field and the SIMBAD objects in it, for the page and the social posts
 The image must already be stretched. Existing output files are kept unless --force is given.
 """
 import argparse
 import base64
-import io
 import json
 import re
 import struct
@@ -31,7 +28,7 @@ from PIL import Image
 
 Image.MAX_IMAGE_PIXELS = None
 
-VERSION = "0.1.0"
+VERSION = "0.2.0"
 SIMBAD_URLS = [
     "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync?request=doQuery&lang=adql&format=tsv&query=",
     "https://simbad.cds.unistra.fr/simbad/sim-tap/sync?request=doQuery&lang=adql&format=tsv&query=",
@@ -39,7 +36,6 @@ SIMBAD_URLS = [
 SIMBAD_TIMEOUT_S = 20
 # well-known catalogues (main_id prefixes): in a wide field the biggest SIMBAD objects are otherwise obscure survey entries
 SIMBAD_CATALOGUES = ["NGC", "IC", "M", "LDN", "LBN", "Sh", "vdB", "B", "Cr", "Mel", "Abell"]
-SHARE_MIN_FACTOR = 0.25
 NS = {"x": "http://www.pixinsight.com/xisf"}
 SAMPLE_TYPES = {"UInt8": "u1", "UInt16": "<u2", "UInt32": "<u4", "Float32": "<f4", "Float64": "<f8"}
 
@@ -224,37 +220,12 @@ def to_image(pixels):
     return Image.fromarray(pixels[:, :, 0] if pixels.shape[2] == 1 else pixels)
 
 
-def png_bytes(image):
-    buffer = io.BytesIO()
-    image.save(buffer, "PNG")
-    return buffer.getvalue()
-
-
-def write_resampled(image, path, limit_bytes, full_bytes):
-    # smaller copy under the limit: the first factor comes from the full-size PNG size, then retries from the original pixels
-    factor, size = 1.0, full_bytes
-    for attempt in range(1, 8):
-        factor = factor * (limit_bytes / size) ** 0.5 * 0.95
-        if factor < SHARE_MIN_FACTOR:
-            log(f"Resampled PNG abandoned: below {SHARE_MIN_FACTOR:.0%} of the side")
-            return None
-        w, h = round(image.width * factor), round(image.height * factor)
-        data = png_bytes(image.resize((w, h), Image.LANCZOS))
-        log(f"  attempt {attempt}: {w}x{h}, {len(data) / 1048576:.2f} MiB")
-        if len(data) <= limit_bytes:
-            path.write_bytes(data)
-            return {"width": w, "height": h, "bytes": len(data)}
-        size = len(data)
-    return None
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("folder", nargs="?")
     parser.add_argument("--file", help="use this XISF file instead of searching the folder")
     parser.add_argument("--out", help="folder for the output files (default: the folder, or the folder of --file)")
     parser.add_argument("--quality", type=int, default=95)
-    parser.add_argument("--limit-mib", type=float, default=15.0)
     parser.add_argument("--name", help="object name for the file names, instead of the SIMBAD lookup")
     parser.add_argument("--no-lookup", action="store_true", help="skip SIMBAD (the file name of the XISF is used)")
     parser.add_argument("--force", action="store_true", help="overwrite existing output files")
@@ -296,27 +267,14 @@ def main():
     stem = file_stem(object_name)
     log(f"Object: {object_name} -> files {stem}.*")
 
-    paths = {"png": folder / f"{stem}.png", "jpg": folder / f"{stem}.jpg",
-             "resample": folder / f"{stem}.resample.png", "facts": folder / f"{stem}.facts.json"}
+    paths = {"jpg": folder / f"{stem}.jpg", "facts": folder / f"{stem}.facts.json"}
     existing = [p for p in paths.values() if p.exists()]
     if existing and not args.force:
         raise SystemExit("Output exists, use --force to overwrite: " + ", ".join(p.name for p in existing))
 
     image = to_image(pixels)
-    limit_bytes = round(args.limit_mib * 1048576)
-    full = png_bytes(image)
-    paths["png"].write_bytes(full)
-    log(f"Wrote {paths['png'].name}: {len(full) / 1048576:.2f} MiB")
     image.save(paths["jpg"], "JPEG", quality=args.quality, subsampling=0, optimize=True)
     log(f"Wrote {paths['jpg'].name}: {paths['jpg'].stat().st_size / 1048576:.2f} MiB (quality {args.quality}, 4:4:4)")
-    resampled = None
-    if len(full) > limit_bytes:
-        log(f"Resampling to under {args.limit_mib} MiB")
-        resampled = write_resampled(image, paths["resample"], limit_bytes, len(full))
-        if resampled:
-            log(f"Wrote {paths['resample'].name}")
-    else:
-        log("Resampled PNG not needed: the full-size PNG is under the limit")
 
     facts = {
         "object": object_name,
@@ -327,9 +285,7 @@ def main():
             "radius_deg": round(field["radius"], 4), "scale_arcsec_per_px": round(field["scale_arcsec_px"], 4)},
         "image": {"width": width, "height": height, "channels": channels},
         "source_xisf": source.name,
-        "files": {"png": paths["png"].name, "jpg": paths["jpg"].name,
-                  "resample": paths["resample"].name if resampled else None,
-                  "resample_size": resampled},
+        "files": {"jpg": paths["jpg"].name},
         "jpeg": {"quality": args.quality, "chroma_subsampling": "4:4:4"},
         "tool": f"web-copies.py {VERSION}",
         "created": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
