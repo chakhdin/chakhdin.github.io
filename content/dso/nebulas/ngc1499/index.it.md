@@ -11,6 +11,9 @@ locations:
     bortle: "Classe 4"
     dates: ["2026-12-05", "2026-12-06"]
 featured_image: "NGC1499.jpg"
+details:
+  - image: "NGC1499.crop.jpg"
+    caption: "Angolo in alto a sinistra: le galassie di sfondo UGC 2967, UGC 2971 e PGC 213272, a 260-310 milioni di anni luce"
 filters:
   - name: "Ha"
     subs: "36 x 600s"
@@ -31,6 +34,8 @@ filters:
 NGC 1499, la Nebulosa California, è una nebulosa a emissione nella costellazione di Perseo. Il nome deriva dalla somiglianza, nelle fotografie a lunga posa, con il profilo dello Stato americano della California. Si estende per quasi 2,5° in cielo ed è catalogata anche come Sh2-220 e LBN 756.
 
 L'idrogeno risplende grazie alla radiazione di Xi Persei (Menkib), la luminosa stella blu sotto la nebulosa in questa inquadratura. Le distanze pubblicate vanno da circa 1.000 a 1.500 anni luce; un valore basato sui dati di Gaia DR3 è di circa 1.300 anni luce. La nebulosa fu scoperta da Edward Emerson Barnard; le fonti indicano come anno il 1884 o il 1885.
+
+L'angolo in alto a sinistra dell'inquadratura contiene alcune galassie molto più lontane, viste attraverso le polveri della Via Lattea. La catena di tre galassie nel dettaglio è formata da UGC 2967, UGC 2971 e PGC 213272; le loro velocità di recessione, da circa 5.900 a 6.500 km/s, le collocano a circa 260-310 milioni di anni luce.
 
 Sei ore di dati Ha tracciano l'idrogeno luminoso e la sua struttura fine, mentre i dati di luminanza e RGB aggiungono le deboli regioni circostanti e i colori naturali delle stelle. I dati sono stati raccolti in due notti da Saint Barthélemy.
 

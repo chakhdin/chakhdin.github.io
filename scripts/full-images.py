@@ -5,7 +5,7 @@ Usage:
   python scripts/full-images.py [--min-width 2400] [--only <text>] [--force]
 
 For every page image in content/dso, content/australia and content/sso/comets (featured_image and each
-versions[].image) it takes the source file, which is the bundle image itself unless scripts/full-sources.json
+versions[].image and details[].image) it takes the source file, which is the bundle image itself unless scripts/full-sources.json
 names another one (for example the full-size XISF of an image published smaller). Sources wider than
 --min-width (the hero width cap in layouts/partials/hero-resize.html), and every source named in
 full-sources.json, get a full-size JPEG:
@@ -46,7 +46,7 @@ def log(message):
 
 def page_images(md):
     front = md.read_text(encoding="utf-8").split("---")[1]
-    return list(dict.fromkeys(re.findall(r'^\s*(?:featured_image|image):\s*"([^"]+)"', front, re.M)))
+    return list(dict.fromkeys(re.findall(r'^\s*(?:-\s+)?(?:featured_image|image):\s*"([^"]+)"', front, re.M)))
 
 
 def xisf_width(path):

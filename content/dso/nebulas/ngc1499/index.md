@@ -11,6 +11,9 @@ locations:
     bortle: "Class 4"
     dates: ["2026-12-05", "2026-12-06"]
 featured_image: "NGC1499.jpg"
+details:
+  - image: "NGC1499.crop.jpg"
+    caption: "Upper-left corner: background galaxies UGC 2967, UGC 2971 and PGC 213272, 260 to 310 million light-years away"
 filters:
   - name: "Ha"
     subs: "36 x 600s"
@@ -31,6 +34,8 @@ filters:
 NGC 1499, the California Nebula, is an emission nebula in the constellation Perseus. Its name comes from its resemblance, in long-exposure photographs, to the outline of the US state of California. It is almost 2.5° long on the sky and is also catalogued as Sh2-220 and LBN 756.
 
 The hydrogen gas glows because of the radiation of Xi Persei (Menkib), the bright blue star below the nebula in this frame. Published distances range from about 1,000 to 1,500 light-years; a value based on Gaia DR3 data is about 1,300 light-years. The nebula was discovered by Edward Emerson Barnard; sources give the year as 1884 or 1885.
+
+The upper-left corner of the frame holds a scatter of far more distant galaxies, seen through the dust of the Milky Way. The chain of three in the detail crop is UGC 2967, UGC 2971 and PGC 213272; their recession velocities of about 5,900 to 6,500 km/s put them roughly 260 to 310 million light-years away.
 
 Six hours of Ha data trace the glowing hydrogen and its fine structure, while luminance and RGB data add the faint surroundings and natural star colours. The data were captured over two nights from Saint Barthélemy.
 
