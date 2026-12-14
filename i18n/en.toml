@@ -62,6 +62,9 @@ other = "Your browser doesn't support embedded video."
 [processed_image_heading]
 other = "Processed Result"
 
+[details_heading]
+other = "Details"
+
 [object_count]
 one = "{{ .Count }} object"
 other = "{{ .Count }} objects"
@@ -81,6 +84,12 @@ other = "Click/Wheel: Zoom | Drag: Pan | ESC: Close | Arrows: Navigate"
 other = "Double-tap/Pinch: Zoom | Tap: Close"
 [fullscreen_close]
 other = "Close"
+
+[fullscreen_prev]
+other = "Previous image"
+
+[fullscreen_next]
+other = "Next image"
 
 [not_found_title]
 other = "Lost in Space"

@@ -1,6 +1,6 @@
 {{/* gotmplfmt-ignore-all */ -}}
 {{/* Hugo 0.168.0 embedded sitemap.xml plus Google's image extension: one <image:image>
-     per photo shown on an image page (the hero, and every version's hero). */ -}}
+     per photo shown on an image page (the hero, every version's hero and every detail crop). */ -}}
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml"
@@ -16,7 +16,7 @@
                 rel="alternate"
                 hreflang="{{ .Language.Locale }}"
                 href="{{ .Permalink }}"
-                />{{ end }}{{ end }}{{ if and .IsPage .Params.featured_image (ne .Section "rigs") }}{{ $images := slice }}{{ with partial "hero-image.html" . }}{{ $images = $images | append .Permalink }}{{ end }}{{ $page := . }}{{ range .Params.versions }}{{ with $page.Resources.GetMatch .image }}{{ $images = $images | append (partial "hero-resize.html" .).Permalink }}{{ end }}{{ end }}{{ range uniq $images }}
+                />{{ end }}{{ end }}{{ if and .IsPage .Params.featured_image (ne .Section "rigs") }}{{ $images := slice }}{{ with partial "hero-image.html" . }}{{ $images = $images | append .Permalink }}{{ end }}{{ $page := . }}{{ range .Params.versions }}{{ with $page.Resources.GetMatch .image }}{{ $images = $images | append (partial "hero-resize.html" .).Permalink }}{{ end }}{{ end }}{{ range .Params.details }}{{ with $page.Resources.GetMatch .image }}{{ $images = $images | append (partial "hero-resize.html" .).Permalink }}{{ end }}{{ end }}{{ range uniq $images }}
     <image:image>
       <image:loc>{{ . }}</image:loc>
     </image:image>{{ end }}{{ end }}

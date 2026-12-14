@@ -40,6 +40,16 @@ Rules:
 - Several captures of one object (different rigs, crops): use a `versions:` list as in `content/dso/clusters/m5/index.md`. Top-level fields still feed cards and the equipment index.
 - Alt text and ISO dates are enforced in the layouts; just keep dates in `YYYY-MM-DD`.
 
+### Detail crops (tighter crops of regions of the image)
+For zoom-ins on parts of the same data (not other captures: those are `versions`). The user crops each region in PixInsight and saves it as `<name>.crop.xisf` next to the main XISF; Claude makes the JPGs: `python scripts/web-copies.py --file "<crop>.crop.xisf" --out <scratch folder> --no-lookup --name <name>.crop` for each one (quality 95, 4:4:4), then copies only `<name>.crop.jpg` into the bundle (the PNG and facts.json stay in the scratch folder). Then add a `details:` list to the front matter of all three language files, same images and order, captions translated:
+```yaml
+details:
+  - image: "M82.crop.jpg"
+    caption: "M82 and its starburst plumes"   # short; IT and RU translated
+    version: "fsq85"                          # only on pages with versions: the tab it belongs to
+```
+The page shows them as a "Details" strip of square thumbnails under the image (and its tabs); each opens in the fullscreen viewer with its caption, and the viewer's arrows (keys, buttons, swipe) move between the image and its details. Captions follow the body-text rules: factual, checked against sources. Cards and share previews keep using `featured_image`; the image sitemap lists the details. Crops wider than 2400 px get a full-size zoom file from `full-images.py` like any page image. Upload the crop JPGs to R2 with the page (step 3).
+
 ### Remote rig (Swan Reach, South Australia)
 
 Images from the rented, shared remote rig go in the `australia` section: `content/australia/<slug>/` (flat, no subsections; the first five are ngc346, ngc1851, ngc300, ngc253, ngc6744). Use the same `categories` values as for Italian pages of the same type. Use these values:

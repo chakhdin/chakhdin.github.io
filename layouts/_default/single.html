@@ -98,6 +98,18 @@
         {{ $versions = slice (dict "id" "main" "label" "" "image" $hero "srcset" $srcset "data" .Params) }}
     {{ end }}
     {{ $multi := gt (len $versions) 1 }}
+    {{/* Tighter crops of regions of the image (a "details" list: image, caption, optional
+         version id). Shown as a strip of thumbnails that open in the fullscreen viewer. */}}
+    {{ $details := slice }}
+    {{ range $d := .Params.details }}
+        {{ with $.Resources.GetMatch .image }}
+            {{ $zoom := "" }}
+            {{ with index (hugo.Data.full_images | default dict) (printf "%s/%s" (replace $.File.Dir "\\" "/" | strings.TrimSuffix "/") $d.image) }}{{ $zoom = printf "%s/%s" site.Params.videoBaseURL . }}{{ end }}
+            {{ $details = $details | append (dict "full" (partial "hero-resize.html" .) "thumb" (.Fill "480x480 Center webp q80") "zoom" $zoom "caption" $d.caption "version" $d.version) }}
+        {{ else }}
+            {{ warnf "%s: detail image %q not found" $.File.Path $d.image }}
+        {{ end }}
+    {{ end }}
     {{/* Alt text: an explicit "alt" param wins; otherwise title plus a short description. */}}
     {{ $alt := .Title }}
     {{ with .Params.alt }}{{ $alt = . }}{{ else }}{{ with $.Params.description }}{{ $alt = printf "%s. %s" $.Title (. | plainify | htmlUnescape | truncate 110) }}{{ end }}{{ end }}
@@ -163,10 +175,46 @@
         </div>
         {{ end }}
 
+        {{/* One strip for the details of every version, plus one per version for those tied to it,
+             so a version without details shows no empty heading. */}}
+        {{ $groups := slice "" }}
+        {{ if $multi }}{{ range $versions }}{{ $groups = $groups | append .id }}{{ end }}{{ end }}
+        {{ range $g := $groups }}
+        {{ $items := slice }}
+        {{ range $details }}{{ if eq (.version | default "" | string) (cond $multi $g "") }}{{ $items = $items | append . }}{{ else if and (eq $g "") (not $multi) }}{{ $items = $items | append . }}{{ end }}{{ end }}
+        {{ with $items }}
+        <section class="px-4 md:px-6 pt-6 md:pt-8" aria-labelledby="details-heading{{ with $g }}-{{ . }}{{ end }}" {{ with $g }}data-version="{{ . }}"{{ end }}>
+            <h2 id="details-heading{{ with $g }}-{{ . }}{{ end }}" class="text-white font-bold mb-4 flex items-center uppercase text-sm tracking-widest">
+                <span class="w-8 h-px bg-blue-500 mr-3"></span>
+                {{ i18n "details_heading" }}
+            </h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+                {{ range . }}
+                <figure class="m-0">
+                    <img class="detail-image w-full aspect-square object-cover rounded-xl border border-gray-800 hover:border-blue-500/60 transition cursor-zoom-in" tabindex="0" role="button" aria-haspopup="dialog" loading="lazy" src="{{ .thumb.RelPermalink }}" width="{{ .thumb.Width }}" height="{{ .thumb.Height }}" data-full="{{ .full.RelPermalink }}" {{ with .zoom }}data-zoom="{{ . }}"{{ end }} {{ with .caption }}data-caption="{{ . }}"{{ end }} alt="{{ $.Title }}{{ with .caption }}: {{ . }}{{ end }}">
+                    {{ with .caption }}<figcaption class="mt-2 text-sm text-gray-300 leading-snug">{{ . }}</figcaption>{{ end }}
+                </figure>
+                {{ end }}
+            </div>
+        </section>
+        {{ end }}
+        {{ end }}
+
         <div id="fullscreen-overlay" class="fixed inset-0 z-[100] hidden bg-black/95 flex items-center justify-center p-4 cursor-zoom-out overflow-hidden touch-none select-none" role="dialog" aria-modal="true" aria-label="{{ i18n "fullscreen_view" }}">
             {{/* No src until opened (site.js sets it), so the hidden overlay downloads nothing. */}}
             <img id="fullscreen-image" alt="" draggable="false" class="max-w-full max-h-full object-contain">
             <div class="absolute top-4 left-4 right-16 md:top-6 md:left-8 text-gray-400 text-sm font-mono pointer-events-none [text-shadow:0_1px_2px_black]"><span class="pointer-coarse:hidden">{{ i18n "fullscreen_hint" }}</span><span class="hidden pointer-coarse:inline">{{ i18n "fullscreen_hint_touch" }}</span></div>
+            <p id="fullscreen-caption" hidden class="absolute bottom-4 left-16 right-16 md:bottom-6 text-center text-gray-200 text-sm md:text-base pointer-events-none [text-shadow:0_1px_2px_black]"></p>
+            <button type="button" id="fullscreen-prev" hidden aria-label="{{ i18n "fullscreen_prev" }}" class="absolute left-2 md:left-6 top-1/2 -translate-y-1/2 flex items-center justify-center w-11 h-11 rounded-full bg-gray-900/80 text-gray-300 hover:text-white hover:bg-gray-800 transition-colors cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                </svg>
+            </button>
+            <button type="button" id="fullscreen-next" hidden aria-label="{{ i18n "fullscreen_next" }}" class="absolute right-2 md:right-6 top-1/2 -translate-y-1/2 flex items-center justify-center w-11 h-11 rounded-full bg-gray-900/80 text-gray-300 hover:text-white hover:bg-gray-800 transition-colors cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+            </button>
             <button type="button" id="fullscreen-close" aria-label="{{ i18n "fullscreen_close" }}" class="absolute top-2 right-2 md:top-4 md:right-6 flex items-center justify-center w-11 h-11 rounded-full bg-gray-900/80 text-gray-300 hover:text-white hover:bg-gray-800 transition-colors cursor-pointer">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />

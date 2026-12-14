@@ -62,6 +62,9 @@ other = "Ваш браузер не поддерживает встроенно�
 [processed_image_heading]
 other = "Обработанный результат"
 
+[details_heading]
+other = "Детали"
+
 [object_count]
 one = "{{ .Count }} объект"
 few = "{{ .Count }} объекта"
@@ -87,6 +90,12 @@ other = "Щелчок/Колесо: Масштаб | Перетаскивани�
 other = "Двойное касание/Щипок: Масштаб | Касание: Закрыть"
 [fullscreen_close]
 other = "Закрыть"
+
+[fullscreen_prev]
+other = "Предыдущее изображение"
+
+[fullscreen_next]
+other = "Следующее изображение"
 
 [not_found_title]
 other = "Затеряны в космосе"

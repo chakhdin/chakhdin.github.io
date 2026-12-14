@@ -56,7 +56,7 @@ function initMedia() {
     const fullscreenImg = document.getElementById('fullscreen-image');
     if (!overlay || !fullscreenImg) return;
 
-    document.querySelectorAll('.hero-image').forEach((img) => {
+    document.querySelectorAll('.hero-image, .detail-image').forEach((img) => {
         img.addEventListener('click', (e) => {
             e.stopPropagation();
             openFullscreen(img);
@@ -73,30 +73,66 @@ function initMedia() {
     });
     const closeBtn = document.getElementById('fullscreen-close');
     if (closeBtn) closeBtn.addEventListener('click', closeFullscreen);
+    const prevBtn = document.getElementById('fullscreen-prev');
+    if (prevBtn) prevBtn.addEventListener('click', () => stepFullscreen(-1));
+    const nextBtn = document.getElementById('fullscreen-next');
+    if (nextBtn) nextBtn.addEventListener('click', () => stepFullscreen(1));
     initZoom(overlay, fullscreenImg);
     overlay.addEventListener('keydown', (e) => {
-        // The close button is the only focusable element: keep focus on it.
+        // Keep focus on the viewer's own buttons.
         if (e.key !== 'Tab') return;
         e.preventDefault();
-        const closeBtn = document.getElementById('fullscreen-close');
-        if (closeBtn) closeBtn.focus();
+        const buttons = [...overlay.querySelectorAll('button:not([hidden])')];
+        if (!buttons.length) return;
+        const i = buttons.indexOf(document.activeElement);
+        const next = e.shiftKey ? (i <= 0 ? buttons.length - 1 : i - 1) : (i + 1) % buttons.length;
+        buttons[next].focus();
     });
 }
 
 let fullscreenOpener = null;
 
-function openFullscreen(img) {
-    const overlay = document.getElementById('fullscreen-overlay');
+// The images the viewer steps through: the visible hero and the details strip.
+function viewerItems() {
+    return [...document.querySelectorAll('.hero-image, .detail-image')]
+        .filter((el) => !el.hidden && !el.closest('[hidden]'));
+}
+
+function showInViewer(img) {
     const fullscreenImg = document.getElementById('fullscreen-image');
-    // data-full: a larger version than the one shown (rig photos).
+    // data-full: a larger version than the one shown (rig photos, details).
     fullscreenImg.src = img.dataset.full || img.currentSrc || img.src;
     // data-zoom: the full-size file, loaded only when the viewer zooms in.
     fullscreenImg.dataset.zoom = img.dataset.zoom || img.dataset.full || img.src;
     fullscreenImg.alt = img.alt;
+    const caption = document.getElementById('fullscreen-caption');
+    if (caption) {
+        caption.textContent = img.dataset.caption || '';
+        caption.hidden = !img.dataset.caption;
+    }
+    const several = viewerItems().length > 1;
+    ['fullscreen-prev', 'fullscreen-next'].forEach((id) => {
+        const btn = document.getElementById(id);
+        if (btn) btn.hidden = !several;
+    });
     resetZoom();
+    fullscreenOpener = img;
+}
+
+// Previous (-1) or next (+1) image in the viewer, wrapping around.
+function stepFullscreen(dir) {
+    const items = viewerItems();
+    if (items.length < 2) return false;
+    const i = items.indexOf(fullscreenOpener);
+    showInViewer(items[(i + dir + items.length) % items.length]);
+    return true;
+}
+
+function openFullscreen(img) {
+    const overlay = document.getElementById('fullscreen-overlay');
+    showInViewer(img);
     overlay.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
-    fullscreenOpener = img;
     const closeBtn = document.getElementById('fullscreen-close');
     if (closeBtn) closeBtn.focus();
 }
@@ -272,7 +308,7 @@ function pinchState() {
 function initZoom(overlay, img) {
     img.addEventListener('load', () => { if (zoom.scale === null && !zoom.pending) applyZoom(); });
     overlay.addEventListener('pointerdown', (e) => {
-        if (e.target.closest('#fullscreen-close')) return;
+        if (e.target.closest('button')) return;
         if (e.pointerType === 'mouse') {
             // No native image drag or text selection.
             e.preventDefault();
@@ -285,7 +321,7 @@ function initZoom(overlay, img) {
             zoom.pinch = { ...pinchState(), scale: currentScale(img) };
             zoom.drag = null;
         } else if (zoom.pointers.size === 1) {
-            zoom.drag = { sx: e.clientX, sy: e.clientY, x0: zoom.x, y0: zoom.y, moved: false, multi: false, target: e.target };
+            zoom.drag = { sx: e.clientX, sy: e.clientY, ox: e.clientX, oy: e.clientY, x0: zoom.x, y0: zoom.y, moved: false, multi: false, target: e.target };
         }
     });
     overlay.addEventListener('pointermove', (e) => {
@@ -331,6 +367,11 @@ function initZoom(overlay, img) {
             return;
         }
         zoom.drag = null;
+        // A horizontal swipe on the fitted image moves to the previous or next one.
+        if (e.type === 'pointerup' && d && d.moved && !d.multi && zoom.scale === null && e.pointerType !== 'mouse') {
+            const dx = e.clientX - d.ox;
+            if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(e.clientY - d.oy) && stepFullscreen(dx < 0 ? 1 : -1)) return;
+        }
         if (e.type === 'pointerup' && d && !d.moved && !d.multi) onTap(e, img, d.target);
         else applyZoom();
     };
@@ -518,6 +559,12 @@ document.addEventListener('keydown', (e) => {
         }
     }
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    // In the viewer, with details on the page, the arrows move between images.
+    if (overlay && !overlay.classList.contains('hidden') && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')
+        && stepFullscreen(e.key === 'ArrowRight' ? 1 : -1)) {
+        e.preventDefault();
+        return;
+    }
     if (!(e.target instanceof Element && e.target.closest(OWNS_ARROW_KEYS))) {
         const nextBtn = document.getElementById('nav-next');
         const prevBtn = document.getElementById('nav-prev');

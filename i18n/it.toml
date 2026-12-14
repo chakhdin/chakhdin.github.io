@@ -62,6 +62,9 @@ other = "Il tuo browser non supporta la riproduzione video incorporata."
 [processed_image_heading]
 other = "Risultato elaborato"
 
+[details_heading]
+other = "Dettagli"
+
 [object_count]
 one = "{{ .Count }} oggetto"
 other = "{{ .Count }} oggetti"
@@ -81,6 +84,12 @@ other = "Clic/Rotella: Zoom | Trascina: Sposta | ESC: Chiudi | Frecce: Naviga"
 other = "Doppio tocco/Pizzica: Zoom | Tocca: Chiudi"
 [fullscreen_close]
 other = "Chiudi"
+
+[fullscreen_prev]
+other = "Immagine precedente"
+
+[fullscreen_next]
+other = "Immagine successiva"
 
 [not_found_title]
 other = "Persi nello spazio"
