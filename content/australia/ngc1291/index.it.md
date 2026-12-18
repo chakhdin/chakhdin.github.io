@@ -15,7 +15,7 @@ details:
   - image: "NGC1291.crop1.jpg"
     caption: "Oltre l'anello esterno: galassie di sfondo con redshift di circa 0,09, la cui luce è partita circa 1,2 miliardi di anni fa"
   - image: "NGC1291.crop2.jpg"
-    caption: "Il nucleo con i suoi archi di polvere e il lato orientale dell'anello esterno; oltre l'anello, la galassia di Seyfert 6dFGS gJ031741.2-410803 (redshift 0,117, luce in viaggio da circa 1,6 miliardi di anni)"
+    caption: "Il nucleo con i suoi archi di polvere e il lato orientale dell'anello esterno; oltre l'anello, la galassia di Seyfert 6dFGS gJ031741.2-410803 (redshift 0,117, luce in viaggio da circa 1,55 miliardi di anni)"
 filters:
   - name: "L"
     subs: "190 x 300s"

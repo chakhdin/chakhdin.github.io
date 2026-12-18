@@ -15,7 +15,7 @@ details:
   - image: "NGC1291.crop1.jpg"
     caption: "Beyond the outer ring: background galaxies at redshift about 0.09, whose light left them about 1.2 billion years ago"
   - image: "NGC1291.crop2.jpg"
-    caption: "The nucleus with its dust arcs and the eastern side of the outer ring; beyond the ring, the Seyfert galaxy 6dFGS gJ031741.2-410803 (redshift 0.117, light travel time about 1.6 billion years)"
+    caption: "The nucleus with its dust arcs and the eastern side of the outer ring; beyond the ring, the Seyfert galaxy 6dFGS gJ031741.2-410803 (redshift 0.117, light travel time about 1.55 billion years)"
 filters:
   - name: "L"
     subs: "190 x 300s"
