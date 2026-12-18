@@ -1,6 +1,6 @@
 ---
-title: "Setup solare"
-description: "Bresser 127L con la ASI174MM: il mio setup solare, in luce bianca e in H-alfa."
+title: "Setup del telescopio solare"
+description: "Il mio telescopio solare: rifrattore Bresser 127L con la ASI174MM, prisma di Herschel per la luce bianca e Quark in doppio stack per l'H-alfa."
 featured_image: "rig.jpg"
 thumb_y: 700
 hero_crop: [0, 200, 1075, 1820]

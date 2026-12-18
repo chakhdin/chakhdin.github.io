@@ -1,6 +1,6 @@
 ---
-title: "Solar rig"
-description: "Bresser 127L with the ASI174MM: my solar rig, in white light and in H-alpha."
+title: "Solar telescope rig"
+description: "My solar telescope rig: a Bresser 127L refractor with the ASI174MM, a Herschel wedge for white light and a double-stacked Quark for H-alpha."
 featured_image: "rig.jpg"
 thumb_y: 700
 hero_crop: [0, 200, 1075, 1820]

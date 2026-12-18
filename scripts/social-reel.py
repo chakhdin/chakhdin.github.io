@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
-"""Build a vertical Instagram Reel (slow zoom from the whole field into one detail) for one image page.
+"""Build a vertical Instagram Reel (slow zoom from the whole field into one detail, or out with --reverse)
+for one image page.
 
 Usage:
   python scripts/social-reel.py content/australia/ngc346 [--x 0.5] [--y 0.5] [--zoom 3] [--seconds 15]
-                                [--rotate auto|cw|ccw|none] [--title "NGC 346"]
+                                [--rotate auto|cw|ccw|none] [--title "NGC 346"] [--reverse]
                                 [--music track.mp3 [--music-start 12.5]]
 
 The source is the page's featured_image. A landscape frame is rotated 90 degrees clockwise, as in
 social-images.py. --x and --y set the zoom target as a fraction of the rotated image width and height.
+--reverse opens on that detail and zooms out to the whole field, so the strongest frame comes first.
 The object name (the page title before the colon, or --title) shows for the first 2 seconds.
 If social/<slug>/reel-captions.txt exists, its lines replace that title, one caption per line:
   0-2.5 M16 · Eagle Nebula
@@ -32,7 +34,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 Image.MAX_IMAGE_PIXELS = None
 
 WIDTH, HEIGHT, FPS = 1080, 1920, 30
-HOLD_START, HOLD_END = 0.5, 2.5  # seconds on the full field and on the detail
+HOLD_START, HOLD_END = 0.5, 2.5  # seconds on the first and the last view
 TITLE_END, CAPTION_FADE = 2.0, 0.4  # default title shown 0-2 s; fade in/out of each caption
 MUSIC_FADE_IN, MUSIC_FADE_OUT = 0.5, 2.0  # seconds
 FONT = "C:/Windows/Fonts/Futura Md BT Medium.ttf"
@@ -116,6 +118,7 @@ def main():
     parser.add_argument("--title")
     parser.add_argument("--music", type=Path)
     parser.add_argument("--music-start", type=float, default=0.0)
+    parser.add_argument("--reverse", action="store_true")
     args = parser.parse_args()
 
     front = front_matter(args.bundle)
@@ -170,6 +173,8 @@ def main():
     for i in range(frames):
         t = i / FPS
         p = ease(min(max((t - HOLD_START) / zoom_time, 0), 1))
+        if args.reverse:
+            p = 1 - p
         # Interpolate the window size geometrically so the zoom speed looks even
         w = w0 * (w1 / w0) ** p
         h = w / aspect
@@ -192,7 +197,9 @@ def main():
     ffmpeg.stdin.close()
     if ffmpeg.wait() != 0:
         raise SystemExit("ffmpeg failed")
-    print(f"{target}: {WIDTH}x{HEIGHT}, {args.seconds:g} s, zoom {args.zoom:g}x to ({args.x}, {args.y}), rotation {mode}")
+    direction = "out from" if args.reverse else "to"
+    print(f"{target}: {WIDTH}x{HEIGHT}, {args.seconds:g} s, zoom {args.zoom:g}x {direction} ({args.x}, {args.y}), "
+          f"rotation {mode}")
 
 
 if __name__ == "__main__":

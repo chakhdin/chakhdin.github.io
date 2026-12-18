@@ -6,7 +6,8 @@ Usage:
 
 Cloudflare: page views and visits (bots excluded) per host, per day, top paths, countries and referrers over the
 last --days days. Needs CF_ANALYTICS_TOKEN (Account Analytics Read) and R2_ACCOUNT_ID.
-Google: clicks, impressions, CTR and position per day, top queries and pages. Needs GSC_CLIENT_ID,
+Google: clicks, impressions, CTR and position per day, top queries and pages, plus Google Images totals and top
+pages. Needs GSC_CLIENT_ID,
 GSC_CLIENT_SECRET and GSC_REFRESH_TOKEN (create with scripts/gsc-auth.py). Search Console data lags ~3 days.
 Variables are read from the process environment, then from the Windows user environment. Setup in CLAUDE.md.
 """
@@ -94,9 +95,10 @@ def google(days, top):
     end = datetime.date.today()
     start = end - datetime.timedelta(days=days)
 
-    def query(dims, limit):
+    def query(dims, limit, kind="web"):
         r = requests.post(url, headers=headers, json={"startDate": str(start), "endDate": str(end),
-                                                      "dimensions": dims, "rowLimit": limit}, timeout=30)
+                                                      "dimensions": dims, "rowLimit": limit, "type": kind},
+                          timeout=30)
         r.raise_for_status()
         return r.json().get("rows", [])
 
@@ -117,6 +119,14 @@ def google(days, top):
         rows = sorted(query([dim], 1000), key=lambda r: (-r["clicks"], -r["impressions"]))[:top]
         print(f"\nTop {label}:")
         table([fmt(r, [r["keys"][0]]) for r in rows], [dim] + cols)
+
+    # Google Images is reported separately from web search
+    total = query([], 1, "image")
+    t = total[0] if total else {"clicks": 0, "impressions": 0}
+    print(f"\nGoogle Images: {t['clicks']} clicks, {t['impressions']} impressions")
+    rows = sorted(query(["page"], 1000, "image"), key=lambda r: (-r["clicks"], -r["impressions"]))[:top]
+    print("Top pages in Google Images:")
+    table([fmt(r, [r["keys"][0]]) for r in rows], ["page"] + cols)
     print()
 
 
