@@ -11,6 +11,9 @@ locations:
     bortle: "Class 1"
     dates: ["2026-10-31", "2026-11-05", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-24", "2026-12-01", "2026-12-02", "2026-12-03"]
 featured_image: "NGC7793.jpg"
+details:
+  - image: "NGC7793.crop.jpg"
+    caption: "Beyond the south-western edge of NGC 7793: background galaxies far behind it, among them the face-on spiral 6dFGS gJ235722.7-323721 (redshift 0.061, light travel time about 850 million years) and LEDA 199306 (redshift 0.117, about 1.55 billion years)"
 filters:
   - name: "L"
     subs: "70 x 300s"

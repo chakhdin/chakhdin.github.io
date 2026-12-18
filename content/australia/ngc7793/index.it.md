@@ -11,6 +11,9 @@ locations:
     bortle: "Classe 1"
     dates: ["2026-10-31", "2026-11-05", "2026-11-07", "2026-11-08", "2026-11-09", "2026-11-11", "2026-11-14", "2026-11-15", "2026-11-24", "2026-12-01", "2026-12-02", "2026-12-03"]
 featured_image: "NGC7793.jpg"
+details:
+  - image: "NGC7793.crop.jpg"
+    caption: "Oltre il bordo sud-occidentale di NGC 7793: galassie di sfondo molto più lontane, tra cui la spirale vista di faccia 6dFGS gJ235722.7-323721 (redshift 0,061, luce in viaggio da circa 850 milioni di anni) e LEDA 199306 (redshift 0,117, circa 1,55 miliardi di anni)"
 filters:
   - name: "L"
     subs: "70 x 300s"
