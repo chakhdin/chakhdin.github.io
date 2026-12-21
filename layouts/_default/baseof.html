@@ -20,8 +20,10 @@
          gallery sections "astrophotography gallery". The visible h1 and og:title keep the plain title. */}}
     {{ $isImagePage := and .IsPage .Params.featured_image (ne .Section "rigs") (ne .Type "page") }}
     {{ $searchTitle := $pageTitle }}
+    {{/* Optional search_title replaces the title in search results only. */}}
+    {{ with .Params.search_title }}{{ $searchTitle = . }}{{ end }}
     {{ if $isImagePage }}
-    {{ $searchTitle = printf "%s – %s" $pageTitle (i18n "seo_astrophoto") }}
+    {{ $searchTitle = printf "%s – %s" $searchTitle (i18n "seo_astrophoto") }}
     {{ else if and (eq .Kind "section") (in (slice "dso" "sso" "australia") .Section) }}
     {{ $searchTitle = printf "%s – %s" $pageTitle (i18n "seo_gallery") }}
     {{ else if and (eq .Kind "term") (eq .Data.Plural "equipment") }}

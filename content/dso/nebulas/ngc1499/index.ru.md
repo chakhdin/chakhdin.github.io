@@ -1,9 +1,10 @@
 ---
 title: "NGC 1499: туманность Калифорния"
+search_title: "NGC 1499: туманность Калифорния (California Nebula)"
 date: 2026-12-08T12:45:00Z
 categories: ["Туманности"]
 equipment: ["Takahashi FSQ85-EDX", "Takahashi Reducer QB 0.73x", "ASI2600MM Pro", "NEQ6 Pro", "Antlia Pro 3nm SHO 36mm filters", "Antlia LRGB-V Pro 36mm filters"]
-description: "Широкоугольный снимок NGC 1499, туманности Калифорния, в Ha и LRGB: эмиссионная туманность в Персее, которую освещает горячая голубая звезда Кси Персея."
+description: "NGC 1499, туманность Калифорния (California Nebula), в Ha и LRGB: эмиссионная туманность в Персее, которую освещает горячая голубая звезда Кси Персея."
 total_exposure: "16h 57m"
 focal_length: "332mm"
 locations:
