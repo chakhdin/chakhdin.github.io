@@ -42,11 +42,13 @@ sources:
     url: "https://science.nasa.gov/photojournal/ring-of-stellar-fire/"
   - name: "de Vaucouleurs Atlas of Galaxies"
     url: "https://kudzu.astr.ua.edu/devatlas/NGC_1291______B___________.html"
+  - name: "NED"
+    url: "https://ned.ipac.caltech.edu/cgi-bin/nDistance?name=NGC+1291"
 ---
-NGC 1291 è una galassia lenticolare barrata, classificata (R₁)SB(l)0/a, nella costellazione dell'Eridano. La NASA e Wikipedia ne indicano la distanza in circa 33 milioni di anni luce; le stime raccolte in SIMBAD vanno da circa 28 a 37 milioni. James Dunlop la scoprì nel 1826. John Herschel la catalogò di nuovo nel 1836 senza accorgersi che si trattava dello stesso oggetto, per cui porta anche il numero NGC 1269.
+NGC 1291 è una galassia lenticolare barrata, classificata (R₁)SB(l)0/a, nella costellazione dell'Eridano. La NASA e Wikipedia ne indicano la distanza in circa 33 milioni di anni luce; alcune stime pubblicate sono più basse, circa 28-30 milioni. James Dunlop la scoprì nel 1826. John Herschel la catalogò di nuovo nel 1836 senza accorgersi che si trattava dello stesso oggetto, per cui porta anche il numero NGC 1269.
 
 La luminosa lente centrale contiene due barre: una barra primaria, appena distinguibile sulla lente, e una barra interna più piccola al centro. Brevi archi di polvere si trovano vicino al nucleo, soprattutto da un lato (de Vaucouleurs Atlas of Galaxies). Attorno alla lente corre un grande e debole anello esterno. La NASA descrive la galassia come vecchia di circa 12 miliardi di anni e, dai dati infrarossi di Spitzer, il suo anello esterno come una struttura che sta appena iniziando ad accendersi di stelle.
 
-Il campo copre circa 21 × 14 primi d'arco; la galassia da sola si estende per circa 9,8 × 8,1 primi d'arco (Wikipedia; SIMBAD indica 10,5 × 8,1).
+Il campo copre circa 21 × 14 primi d'arco; la galassia da sola si estende per circa 9,8 × 8,1 primi d'arco (Wikipedia).
 
 I dati sono stati ripresi in remoto da Swan Reach, Australia Meridionale, nell'arco di sette notti, in collaborazione con Paride Gabini, Rino Morra, Federico Palaia e Alessio Carmine Scipione, con un telescopio gestito tramite NINA presso [Swan Reach Imaging](https://swanreachimaging.com.au). Le pose sono state raccolte congiuntamente dal gruppo che condivide il telescopio. La luminanza è stata ripresa a piena risoluzione e i canali colore in binning 2×2. Sommato ed elaborato in PixInsight.

@@ -1,5 +1,5 @@
 ---
-title: "vdB 142: The Elephant's Trunk Nebula"
+title: "IC 1396A and vdB 142: The Elephant's Trunk Nebula"
 date: 2024-09-07T11:02:00Z
 categories: ["Nebula"]
 equipment: ["Meade 8 ACF", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]
@@ -16,14 +16,16 @@ filters:
     subs: "32 x 600s"
     integration: "5h 20m"
 objects:
-  - name: "vdB 142 (Elephant's Trunk Nebula, IC 1396A)"
+  - name: "Elephant's Trunk Nebula (IC 1396A)"
     wikidata: "Q1050934"
     wikipedia: "https://en.wikipedia.org/wiki/Elephant%27s_Trunk_Nebula"
 sources:
   - name: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Elephant%27s_Trunk_Nebula"
+  - name: "van den Bergh 1966 (VizieR)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/21&VdB=142&-out.all"
 ---
-This deep image features vdB 142, popularly known as the Elephant's Trunk Nebula, located in the constellation Cepheus. It is a concentration of dense interstellar gas and dust embedded within the much larger ionized emission region IC 1396. The dark, meandering column is an active star-forming region, shielding newly born stars inside from the harsh surrounding environment. 
+This deep image features the Elephant's Trunk Nebula (IC 1396A), located in the constellation Cepheus, together with vdB 142, the small reflection nebula around the star HD 239710. The trunk is a concentration of dense interstellar gas and dust embedded within the much larger ionized emission region IC 1396. The dark, meandering column is an active star-forming region, shielding newly born stars inside from the harsh surrounding environment. 
 
 The edges of the "trunk" are brightly illuminated and ionized by the intense ultraviolet radiation from a massive nearby star, creating the glowing bright rim that outlines the structure against the rich, red hydrogen background. 
 

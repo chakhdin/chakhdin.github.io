@@ -34,11 +34,17 @@ sources:
     url: "https://en.wikipedia.org/wiki/Bubble_Nebula"
   - name: "Cantat-Gaudin et al. 2020"
     url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A%2BA/640/A1/table1&Cluster=NGC_7654&-out.all"
+  - name: "Wikipedia (IT, Sh2-157)"
+    url: "https://it.wikipedia.org/wiki/Sh2-157"
+  - name: "Galaxy Map"
+    url: "https://galaxymap.org/cat/view/sharpless/157"
+  - name: "Bonatto & Bica 2006"
+    url: "https://arxiv.org/abs/astro-ph/0608022"
 ---
 Questa profonda esposizione a largo campo cattura una regione del cielo notturno straordinariamente ricca e attiva, situata al confine tra le costellazioni di Cassiopea e Cefeo. A dominare il lato sinistro dell'inquadratura è Sh2-157, spesso chiamata Nebulosa Chela di Aragosta (Lobster Claw Nebula), una grande nebulosa a emissione caratterizzata dalle sue ampie strutture a forma di chela fatte di gas idrogeno ionizzato.
 
 In alto a destra è chiaramente visibile l'iconica Nebulosa Bolla (NGC 7635), formata dal feroce vento stellare di una massiccia stella centrale che spinge contro la nube molecolare circostante. Appena sopra di essa si trova l'ammasso stellare aperto M52 (l'Ammasso dello Scorpione), luminoso e compatto, che contrasta magnificamente la profonda emissione rossa dell'idrogeno con la scintillante luce blu e bianca delle sue centinaia di giovani stelle. Ulteriori e più piccole chiazze di emissione sono sparse in tutto questo paesaggio cosmico incredibilmente dinamico.
 
-Si stima che Sh2-157 disti circa 11.000 anni luce. L'ammasso aperto M52, scoperto da Charles Messier nel 1774 e noto anche come NGC 7654 o Ammasso dello Scorpione, è molto più vicino, a circa 5.200-5.500 anni luce secondo i dati di Gaia: ha una magnitudine apparente di 7,3, un'età stimata tra circa 120 e 160 milioni di anni e un raggio di circa 9,5 anni luce.
+Si stima che Sh2-157 disti circa 11.000 anni luce, anche se le stime pubblicate vanno da circa 8.000 a 14.000. L'ammasso aperto M52, scoperto da Charles Messier nel 1774 e noto anche come NGC 7654 o Ammasso dello Scorpione, è molto più vicino, a circa 5.200-5.500 anni luce secondo i dati di Gaia: ha una magnitudine apparente di 7,3, un'età stimata in circa 160 milioni di anni (alcuni studi indicano appena 60 milioni) e un raggio di circa 9,5 anni luce.
 
 Sommato ed elaborato in PixInsight.

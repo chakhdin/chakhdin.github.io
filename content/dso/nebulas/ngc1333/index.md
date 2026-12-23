@@ -22,10 +22,12 @@ objects:
 sources:
   - name: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/NGC_1333"
+  - name: "arXiv 1508.04705"
+    url: "https://arxiv.org/abs/1508.04705"
 ---
 This image shows NGC 1333, a reflection nebula in the constellation Perseus, discovered by Eduard Schönfeld in 1855. It lies in the Perseus molecular cloud, at a distance usually given as about 1,000 light-years (published values range from roughly 960 to 1,140 light-years). The blue glow at upper left is starlight scattered by dust; next to it, the dark cloud LDN 1450 (also catalogued as Barnard 205) blocks the light of the stars behind it.
 
-The nebula hosts a cluster of very young stars, estimated at about 1 to 3 million years old depending on the source. The field includes the Herbig-Haro objects HH 7–11, small patches of glowing gas where material ejected by newborn stars collides with the surrounding cloud. Faint dust fills the rest of the frame, including part of the large dark cloud LDN 1452.
+The nebula hosts a cluster of very young stars, estimated at about 1 to 2 million years old depending on the source. The field includes the Herbig-Haro objects HH 7–11, small patches of glowing gas where material ejected by newborn stars collides with the surrounding cloud. Faint dust fills the rest of the frame, including part of the large dark cloud LDN 1452.
 
 This was my first image from the dark site of Il Pratone, captured in a single night with a one-shot-colour camera and an Astronomik L-2 UV-IR filter.
 

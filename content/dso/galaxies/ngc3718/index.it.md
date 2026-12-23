@@ -25,8 +25,12 @@ objects:
 sources:
   - name: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/NGC_3718"
+  - name: "arXiv 2408.09898"
+    url: "https://arxiv.org/abs/2408.09898"
+  - name: "NASA APOD"
+    url: "https://apod.nasa.gov/apod/ap130803.html"
 ---
-Questa profonda esposizione presenta NGC 3718 (Arp 214), una galassia a spirale altamente peculiare situata nella costellazione dell'Orsa Maggiore. La sua caratteristica più sorprendente è la spessa e scura banda di polvere che si torce violentemente attraverso il suo luminoso nucleo centrale, risultato di forti interazioni gravitazionali. Queste stesse forze di marea hanno estratto deboli e ampie code gassose che conferiscono alla galassia la sua distinta forma a "S". 
+Questa profonda esposizione presenta NGC 3718 (Arp 214), una galassia a spirale altamente peculiare situata nella costellazione dell'Orsa Maggiore. La sua caratteristica più sorprendente è la spessa e scura banda di polvere che si torce violentemente attraverso il suo luminoso nucleo centrale, risultato di forti interazioni gravitazionali. Queste stesse forze di marea hanno estratto deboli e ampi bracci mareali che conferiscono alla galassia la sua distinta forma a "S". 
 
 In alto a sinistra si trova la sua compagna a spirale, NGC 3729, la probabile causa gravitazionale di questa grave distorsione. Ad aggiungere una straordinaria profondità allo sfondo, il compatto gruppo di galassie interagenti Hickson 56 (Arp 322) è chiaramente visibile vicino al bordo inferiore dell'inquadratura.
 

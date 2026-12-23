@@ -27,11 +27,13 @@ sources:
     url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/7A/ldn&LDN=1235&-out.all"
   - name: "Lynds 1965 (VizieR VII/9)"
     url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/9/catalog&Seq=535&-out.all"
+  - name: "Henry Draper Catalogue (VizieR)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=III/135A&HD=210806&-out.all"
 ---
 This deep exposure captures LDN 1235, famously known as the Shark Nebula, located in the constellation Cepheus. This large, dark molecular cloud complex is part of a vast region of galactic cirrus—faint, dusty material illuminated by the integrated starlight of the Milky Way. Its dense, light-absorbing dust creates the distinct shape of a shark's head and body seemingly cruising through the cosmic ocean.
 
 Accompanying the "shark" are two beautiful blue reflection nebulae, vdB 149 and vdB 150, which are illuminated by nearby hot stars and perfectly highlight the edges of the dark dust. Adding further depth to the background, a distant spiral galaxy (PGC 67671) is visible to the right of the main nebula.
 
-The distance to the Shark Nebula is not well established: the two stars that light the reflection nebulae point to 330 to 370 parsecs (about 1,100 to 1,200 light-years), while popular sources quote much smaller values. vdB 149 is lit by the star BD+72 1018 and vdB 150 by BD+72 1020 (HD 210806), both of spectral type B8. Beverly Lynds listed the dark core as LDN 1235 in 1962 and the whole region as the bright nebula LBN 535 in 1965.
+The distance to the Shark Nebula is not well established: the two stars that light the reflection nebulae point to 330 to 370 parsecs (about 1,100 to 1,200 light-years), while popular sources quote much smaller values. vdB 149 is lit by the star BD+72 1018 and vdB 150 by BD+72 1020 (HD 210806), both of spectral type B8 (the older Henry Draper Catalogue lists HD 210806 as A0). Beverly Lynds listed the dark core as LDN 1235 in 1962 and the whole region as the bright nebula LBN 535 in 1965.
 
 Stacked and processed in PixInsight.

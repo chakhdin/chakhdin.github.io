@@ -38,8 +38,12 @@ sources:
     url: "https://www.eso.org/public/news/eso1118/"
   - name: "NASA"
     url: "https://science.nasa.gov/photojournal/big-brother-to-the-milky-way/"
+  - name: "NASA (Hubble)"
+    url: "https://science.nasa.gov/missions/hubble/hubble-images-milky-ways-big-sister"
+  - name: "ESA/Hubble"
+    url: "https://esahubble.org/images/potw1830a/"
 ---
-NGC 6744 è una galassia a spirale intermedia (SAB(r)bc) nella costellazione del Pavone. L'ESO ne indica la distanza in circa 30 milioni di anni luce, mentre altre stime sono più basse, intorno a 24 milioni. La NASA ne indica il diametro in circa 175.000 anni luce, più grande della Via Lattea. Fu scoperta da James Dunlop il 30 giugno 1826 da Parramatta, in Australia.
+NGC 6744 è una galassia a spirale intermedia (SAB(r)bc) nella costellazione del Pavone. L'ESO ne indica la distanza in circa 30 milioni di anni luce, mentre altre stime sono più basse, intorno a 24 milioni. Le cifre della NASA per il suo diametro vanno da circa 175.000 a oltre 200.000 anni luce: è più grande della Via Lattea. Fu scoperta da James Dunlop il 30 giugno 1826 da Parramatta, in Australia.
 
 L'ESO la descrive come molto simile a come apparirebbe la nostra galassia vista dall'esterno, con bracci a spirale attorno a un nucleo denso e allungato e un disco ricco di polveri. Il suo nucleo è un LINER con un nucleo galattico attivo di bassa luminosità. Una galassia compagna deformata, NGC 6744A, ricorda una delle Nubi di Magellano.
 

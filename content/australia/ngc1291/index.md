@@ -42,11 +42,13 @@ sources:
     url: "https://science.nasa.gov/photojournal/ring-of-stellar-fire/"
   - name: "de Vaucouleurs Atlas of Galaxies"
     url: "https://kudzu.astr.ua.edu/devatlas/NGC_1291______B___________.html"
+  - name: "NED"
+    url: "https://ned.ipac.caltech.edu/cgi-bin/nDistance?name=NGC+1291"
 ---
-NGC 1291 is a barred lenticular galaxy, classified (R₁)SB(l)0/a, in the constellation Eridanus. NASA and Wikipedia give its distance as about 33 million light-years; the estimates collected in SIMBAD range from about 28 to 37 million. James Dunlop discovered it in 1826. John Herschel catalogued it again in 1836 without realising it was the same object, so it also carries the number NGC 1269.
+NGC 1291 is a barred lenticular galaxy, classified (R₁)SB(l)0/a, in the constellation Eridanus. NASA and Wikipedia give its distance as about 33 million light-years; some published estimates are lower, about 28 to 30 million. James Dunlop discovered it in 1826. John Herschel catalogued it again in 1836 without realising it was the same object, so it also carries the number NGC 1269.
 
 The bright central lens holds two bars: a primary bar, barely distinguishable against the lens, and a smaller inner bar at the centre. Short arcs of dust lie near the nucleus, mostly on one side of it (de Vaucouleurs Atlas of Galaxies). Around the lens runs a large, faint outer ring. NASA describes the galaxy as roughly 12 billion years old and, from Spitzer infrared data, its outer ring as just now starting to light up with stars.
 
-The frame covers about 21 by 14 arcminutes; the galaxy itself spans about 9.8 by 8.1 arcminutes (Wikipedia; SIMBAD gives 10.5 by 8.1).
+The frame covers about 21 by 14 arcminutes; the galaxy itself spans about 9.8 by 8.1 arcminutes (Wikipedia).
 
 The data was captured remotely from Swan Reach, South Australia, over seven nights, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at [Swan Reach Imaging](https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. The luminance was taken at full resolution and the colour frames binned 2×2. Stacked and processed in PixInsight.

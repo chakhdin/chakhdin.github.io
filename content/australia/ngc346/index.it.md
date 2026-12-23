@@ -37,8 +37,10 @@ sources:
     url: "https://science.nasa.gov/missions/webb/nasas-webb-finds-planet-forming-disks-lived-longer-in-early-universe/"
   - name: "Geist et al. 2022"
     url: "https://arxiv.org/abs/2205.05147"
+  - name: "Dufton et al. 2019"
+    url: "https://arxiv.org/abs/1905.03359"
 ---
-NGC 346 è un giovane ammasso aperto con una nebulosa associata, nella costellazione del Tucano, a circa 200.000 anni luce. Si trova vicino al centro di N66, la regione H II più luminosa della Piccola Nube di Magellano, una galassia satellite della Via Lattea. Decine delle sue stelle sono stelle calde e massicce di tipo spettrale O (gli studi ne contano tra circa 20 e 50, secondo l'area considerata), e la loro radiazione ionizza l'idrogeno circostante. Fu scoperto da James Dunlop nel 1826.
+NGC 346 è un giovane ammasso aperto con una nebulosa associata, nella costellazione del Tucano, a circa 200.000 anni luce. Si trova vicino al centro di N66, la regione H II più luminosa della Piccola Nube di Magellano, una galassia satellite della Via Lattea. Decine delle sue stelle sono stelle calde e massicce di tipo spettrale O (gli studi ne contano da circa 30 a più di 50, secondo l'area considerata), e la loro radiazione ionizza l'idrogeno circostante. Fu scoperto da James Dunlop nel 1826.
 
 La Piccola Nube di Magellano contiene concentrazioni di elementi più pesanti di idrogeno ed elio inferiori a quelle della Via Lattea, quindi le sue regioni di formazione stellare somigliano alle condizioni delle galassie di miliardi di anni fa. NGC 346 è stato osservato anche dal telescopio spaziale James Webb, che vi ha trovato più polvere del previsto.
 

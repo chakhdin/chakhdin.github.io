@@ -1,5 +1,5 @@
 ---
-title: "vdB 142: la Nebulosa Proboscide dell'Elefante"
+title: "IC 1396A e vdB 142: la Nebulosa Proboscide dell'Elefante"
 date: 2024-09-07T11:02:00Z
 categories: ["Nebulose"]
 equipment: ["Meade 8 ACF", "ASI294MC Pro", "NEQ6 Pro", "Astronomik L-2 UV-IR Block 2 filter"]
@@ -16,14 +16,16 @@ filters:
     subs: "32 x 600s"
     integration: "5h 20m"
 objects:
-  - name: "vdB 142 (Elephant's Trunk Nebula, IC 1396A)"
+  - name: "Elephant's Trunk Nebula (IC 1396A)"
     wikidata: "Q1050934"
     wikipedia: "https://en.wikipedia.org/wiki/Elephant%27s_Trunk_Nebula"
 sources:
   - name: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Elephant%27s_Trunk_Nebula"
+  - name: "van den Bergh 1966 (VizieR)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/21&VdB=142&-out.all"
 ---
-Questa immagine profonda mostra vdB 142, popolarmente conosciuta come la Nebulosa Proboscide dell'Elefante, situata nella costellazione del Cefeo. Si tratta di una concentrazione di densi gas e polveri interstellari incorporata nella regione di gas ionizzato molto più grande, IC 1396. La colonna scura e sinuosa è un'attiva regione di formazione stellare, che protegge le stelle appena nate all'interno dal duro ambiente circostante.
+Questa immagine profonda mostra la Nebulosa Proboscide dell'Elefante (IC 1396A), situata nella costellazione del Cefeo, insieme a vdB 142, la piccola nebulosa a riflessione attorno alla stella HD 239710. La proboscide è una concentrazione di densi gas e polveri interstellari incorporata nella regione di gas ionizzato molto più grande, IC 1396. La colonna scura e sinuosa è un'attiva regione di formazione stellare, che protegge le stelle appena nate all'interno dal duro ambiente circostante.
 
 I bordi della "proboscide" sono brillantemente illuminati e ionizzati dall'intensa radiazione ultravioletta di una massiccia stella vicina, creando il bordo luminoso e brillante che delinea la struttura contro il ricco sfondo rosso dell'idrogeno.
 

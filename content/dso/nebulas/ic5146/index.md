@@ -22,8 +22,12 @@ objects:
 sources:
   - name: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/IC_5146"
+  - name: "Kuhn et al. 2019"
+    url: "https://arxiv.org/abs/1807.02115"
+  - name: "NASA APOD"
+    url: "https://apod.nasa.gov/apod/ap021014.html"
 ---
-IC 5146, widely known as the Cocoon Nebula, is a striking star-forming region located roughly 2,500 to 3,000 light-years away in the constellation Cygnus. This image beautifully captures the glowing red emission of ionized hydrogen, illuminated by a newly formed central cluster of young, hot stars. 
+IC 5146, widely known as the Cocoon Nebula, is a striking star-forming region located roughly 2,500 light-years away in the constellation Cygnus (some older estimates put it near 4,000). This image beautifully captures the glowing red emission of ionized hydrogen, illuminated by a newly formed central cluster of young, hot stars. 
 
 The bright core is intricately laced with dark, obscuring dust lanes that surround the nebula and stretch outward. Off to the side, a delicate blue reflection nebula is visible, created by starlight scattering off the surrounding interstellar dust particles. 
 

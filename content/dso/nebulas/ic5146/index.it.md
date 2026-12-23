@@ -22,8 +22,12 @@ objects:
 sources:
   - name: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/IC_5146"
+  - name: "Kuhn et al. 2019"
+    url: "https://arxiv.org/abs/1807.02115"
+  - name: "NASA APOD"
+    url: "https://apod.nasa.gov/apod/ap021014.html"
 ---
-IC 5146, ampiamente conosciuta come la Nebulosa Bozzolo (Cocoon Nebula), è una straordinaria regione di formazione stellare situata a circa 2.500-3.000 anni luce di distanza nella costellazione del Cigno. Questa immagine cattura magnificamente la luminosa emissione rossa dell'idrogeno ionizzato, illuminata da un ammasso centrale di stelle giovani e calde appena formato.
+IC 5146, ampiamente conosciuta come la Nebulosa Bozzolo (Cocoon Nebula), è una straordinaria regione di formazione stellare situata a circa 2.500 anni luce di distanza nella costellazione del Cigno (alcune stime meno recenti la collocano intorno ai 4.000). Questa immagine cattura magnificamente la luminosa emissione rossa dell'idrogeno ionizzato, illuminata da un ammasso centrale di stelle giovani e calde appena formato.
 
 Il nucleo brillante è finemente intrecciato con bande di polvere scura e oscurante che circondano la nebulosa e si estendono verso l'esterno. Spostata di lato è visibile una delicata nebulosa a riflessione blu, creata dalla luce stellare che viene diffusa dalle particelle di polvere interstellare circostanti.
 

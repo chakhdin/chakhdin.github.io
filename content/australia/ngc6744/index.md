@@ -38,8 +38,12 @@ sources:
     url: "https://www.eso.org/public/news/eso1118/"
   - name: "NASA"
     url: "https://science.nasa.gov/photojournal/big-brother-to-the-milky-way/"
+  - name: "NASA (Hubble)"
+    url: "https://science.nasa.gov/missions/hubble/hubble-images-milky-ways-big-sister"
+  - name: "ESA/Hubble"
+    url: "https://esahubble.org/images/potw1830a/"
 ---
-NGC 6744 is an intermediate spiral galaxy (SAB(r)bc) in the constellation Pavo. ESO gives its distance as about 30 million light-years, while other estimates are lower, around 24 million. NASA gives its diameter as about 175,000 light-years, larger than the Milky Way. James Dunlop discovered it on 30 June 1826 from Parramatta, Australia.
+NGC 6744 is an intermediate spiral galaxy (SAB(r)bc) in the constellation Pavo. ESO gives its distance as about 30 million light-years, while other estimates are lower, around 24 million. NASA's figures for its diameter range from about 175,000 to more than 200,000 light-years, larger than the Milky Way. James Dunlop discovered it on 30 June 1826 from Parramatta, Australia.
 
 ESO describes it as close to what our own galaxy would look like from outside, with spiral arms around a dense, elongated nucleus and a dusty disc. Its nucleus is a LINER with a low-luminosity active galactic nucleus. A distorted companion galaxy, NGC 6744A, resembles one of the Magellanic Clouds.
 
