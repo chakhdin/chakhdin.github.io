@@ -1,0 +1,22 @@
+{{/* Capture dates grouped by month, with the year written once per year:
+     "Oct 31 · Nov 5, 7, 2026". Word order and the year suffix come from i18n (dates_month, dates_year). */}}
+{{ $out := slice }}
+{{ $months := slice }}
+{{ $days := slice }}
+{{ $year := 0 }}{{ $key := "" }}{{ $month := "" }}
+{{ range sort . }}
+    {{ $t := time.AsTime . }}
+    {{ if and $days (ne ($t.Format "2006-01") $key) }}
+        {{ $months = $months | append (i18n "dates_month" (dict "Month" $month "Days" (delimit $days ", "))) }}
+        {{ $days = slice }}
+    {{ end }}
+    {{ if and $months (ne $t.Year $year) }}
+        {{ $out = $out | append (i18n "dates_year" (dict "Dates" (delimit $months " · ") "Year" $year)) }}
+        {{ $months = slice }}
+    {{ end }}
+    {{ $year = $t.Year }}{{ $key = $t.Format "2006-01" }}{{ $month = $t | time.Format "Jan" }}
+    {{ $days = $days | append (string $t.Day) }}
+{{ end }}
+{{ with $days }}{{ $months = $months | append (i18n "dates_month" (dict "Month" $month "Days" (delimit . ", "))) }}{{ end }}
+{{ with $months }}{{ $out = $out | append (i18n "dates_year" (dict "Dates" (delimit . " · ") "Year" $year)) }}{{ end }}
+{{ return delimit $out " · " }}

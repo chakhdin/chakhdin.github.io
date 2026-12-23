@@ -143,6 +143,10 @@ one = "{{ .Count }} night"
 other = "{{ .Count }} nights"
 [all_dates]
 other = "All dates"
+[dates_month]
+other = "{{ .Month }} {{ .Days }}"
+[dates_year]
+other = "{{ .Dates }}, {{ .Year }}"
 [sky_position]
 other = "Sky position"
 [coord_ra]

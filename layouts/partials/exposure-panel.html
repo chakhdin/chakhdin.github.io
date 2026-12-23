@@ -86,11 +86,11 @@
         <div class="text-gray-300 font-medium">{{ .name }}</div>
         {{ $dates := slice }}{{ range sort .dates }}{{ $dates = $dates | append (time.AsTime . | time.Format ":date_medium") }}{{ end }}
         {{/* Up to 3 nights: every date. More: count and range, with the full list folded below. */}}
-        <div class="text-gray-400 text-xs font-mono mt-1">{{ with .bortle }}Bortle {{ . }} • {{ end }}{{ if gt (len $dates) 3 }}{{ i18n "nights" (len $dates) }} • {{ index $dates 0 }} – {{ index $dates (sub (len $dates) 1) }}{{ else }}{{ delimit $dates ", " }}{{ end }}</div>
+        <div class="text-gray-400 text-xs font-mono mt-1">{{ with .bortle }}Bortle {{ . }} • {{ end }}{{ if gt (len $dates) 3 }}{{ i18n "nights" (len $dates) }} • {{ index $dates 0 }} – {{ index $dates (sub (len $dates) 1) }}{{ else }}{{ partial "date-list.html" .dates }}{{ end }}</div>
         {{ if gt (len $dates) 3 }}
         <details class="mt-2 text-gray-400 text-xs font-mono">
             <summary class="cursor-pointer hover:text-white">{{ i18n "all_dates" }}</summary>
-            <div class="mt-1">{{ delimit $dates ", " }}</div>
+            <div class="mt-1">{{ partial "date-list.html" .dates }}</div>
         </details>
         {{ end }}
     </div>

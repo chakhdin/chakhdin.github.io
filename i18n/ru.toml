@@ -175,6 +175,10 @@ many = "{{ .Count }} ночей"
 other = "{{ .Count }} ночи"
 [all_dates]
 other = "Все даты"
+[dates_month]
+other = "{{ .Days }} {{ .Month }}"
+[dates_year]
+other = "{{ .Dates }} {{ .Year }} г."
 [sky_position]
 other = "Положение на небе"
 [coord_ra]
