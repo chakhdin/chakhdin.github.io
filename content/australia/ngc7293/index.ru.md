@@ -27,6 +27,19 @@ filters:
   - name: "B"
     subs: "10 x 120s"
     integration: "0h 20m"
+objects:
+  - name: "NGC 7293 (Helix Nebula)"
+    wikidata: "Q97017154"
+    wikipedia: "https://en.wikipedia.org/wiki/Helix_Nebula"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Helix_Nebula"
+  - name: "ESO"
+    url: "https://www.eso.org/public/news/eso0907/"
+  - name: "ESO (image)"
+    url: "https://www.eso.org/public/images/eso0907a/"
+  - name: "Meixner et al. 2005"
+    url: "https://arxiv.org/abs/astro-ph/0509887"
 ---
 NGC 7293, туманность Улитка, — планетарная туманность в созвездии Водолея, входящая в каталог Колдуэлла под номером 63. Это одна из ближайших к Солнцу планетарных туманностей: по параллаксу Gaia расстояние до неё около 655 световых лет, ESO и ESA приводят около 700. Её видимый диаметр — около 25 угловых минут, а главное кольцо имеет поперечник около двух световых лет. Её открыл Карл Людвиг Хардинг, вероятно, до 1824 года.
 

@@ -15,6 +15,16 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "50 x 600s"
     integration: "8h 20m"
+objects:
+  - name: "LDN 1355"
+    wikidata: "Q90638513"
+  - name: "LDN 1357"
+    wikidata: "Q85609326"
+  - name: "LDN 1358"
+    wikidata: "Q85609105"
+sources:
+  - name: "NASA APOD"
+    url: "https://science.nasa.gov/image-article/apod-2024-november-8-helping-hand-in-cassiopeia"
 ---
 This deep exposure captures the intriguing dark nebula complex of LDN 1355, LDN 1357, and LDN 1358, affectionately known as the "Helping Hand Nebula." Located in the constellation Cassiopeia, this dense cloud of interstellar dust obscures the light from the background stars, creating the distinct silhouette of a hand reaching out across the cosmos. 
 

@@ -27,6 +27,15 @@ filters:
   - name: "Ha"
     subs: "12 x 1200s"
     integration: "4h 00m"
+objects:
+  - name: "NGC 1097"
+    wikidata: "Q493569"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_1097"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_1097"
+  - name: "NASA"
+    url: "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-67/"
 ---
 NGC 1097 (Caldwell 67) è una galassia a spirale barrata nella costellazione della Fornace. La NASA ne indica la distanza in circa 45 milioni di anni luce. William Herschel la scoprì nel 1790.
 

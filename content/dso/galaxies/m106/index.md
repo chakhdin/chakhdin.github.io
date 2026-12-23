@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "39 x 600s"
     integration: "6h 30m"
+objects:
+  - name: "M106"
+    wikidata: "Q4658"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_106"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Messier_106"
 ---
 This deep exposure captures M106 (NGC 4258), a prominent and bright intermediate spiral galaxy located in the constellation Canes Venatici. The image highlights the galaxy's intensely bright, active core—powered by a supermassive black hole—surrounded by a warm, yellowish central bulge. 
 

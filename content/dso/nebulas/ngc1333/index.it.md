@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "97 x 300s"
     integration: "8h 05m"
+objects:
+  - name: "NGC 1333"
+    wikidata: "Q726723"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_1333"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_1333"
 ---
 Questa immagine mostra NGC 1333, una nebulosa a riflessione nella costellazione di Perseo, scoperta da Eduard Schönfeld nel 1855. Si trova nella nube molecolare di Perseo, a una distanza indicata di solito in circa 1.000 anni luce (i valori pubblicati vanno da circa 960 a 1.140 anni luce). Il bagliore azzurro in alto a sinistra è luce stellare diffusa dalla polvere; accanto, la nube oscura LDN 1450 (catalogata anche come Barnard 205) blocca la luce delle stelle retrostanti.
 

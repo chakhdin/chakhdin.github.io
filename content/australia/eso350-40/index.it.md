@@ -77,6 +77,17 @@ versions:
       - name: "B"
         subs: "20 x 300s"
         integration: "1h 40m"
+objects:
+  - name: "ESO 350-40 (Cartwheel Galaxy)"
+    wikidata: "Q1208155"
+    wikipedia: "https://en.wikipedia.org/wiki/Cartwheel_Galaxy"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Cartwheel_Galaxy"
+  - name: "NASA"
+    url: "https://science.nasa.gov/missions/webb/webb-captures-stellar-gymnastics-in-the-cartwheel-galaxy/"
+  - name: "Chandra X-ray Observatory"
+    url: "https://chandra.harvard.edu/photo/2006/cartwheel/"
 ---
 La Galassia Ruota di Carro (ESO 350-40, PGC 2248) è una galassia ad anello nella costellazione dello Scultore. La NASA ne indica la distanza in circa 500 milioni di anni luce, mentre altre stime sono più basse: circa 431 milioni di anni luce dal suo redshift e circa 400 milioni in un comunicato di Chandra. Fu scoperta da Fritz Zwicky nel 1941. In cielo misura appena 1,1 per 0,9 primi d'arco, eppure il suo anello è più ampio della Via Lattea.
 

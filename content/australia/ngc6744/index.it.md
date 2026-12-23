@@ -27,6 +27,17 @@ filters:
   - name: "Ha"
     subs: "29 x 1200s"
     integration: "9h 40m"
+objects:
+  - name: "NGC 6744"
+    wikidata: "Q279134"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_6744"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_6744"
+  - name: "ESO"
+    url: "https://www.eso.org/public/news/eso1118/"
+  - name: "NASA"
+    url: "https://science.nasa.gov/photojournal/big-brother-to-the-milky-way/"
 ---
 NGC 6744 è una galassia a spirale intermedia (SAB(r)bc) nella costellazione del Pavone. L'ESO ne indica la distanza in circa 30 milioni di anni luce, mentre altre stime sono più basse, intorno a 24 milioni. La NASA ne indica il diametro in circa 175.000 anni luce, più grande della Via Lattea. Fu scoperta da James Dunlop il 30 giugno 1826 da Parramatta, in Australia.
 

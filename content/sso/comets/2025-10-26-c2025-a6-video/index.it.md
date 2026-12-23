@@ -19,6 +19,13 @@ filters:
   - name: "Colore (OSC)"
     subs: "1 video"
     integration: "ripresa singola"
+objects:
+  - name: "C/2025 A6 (Lemmon)"
+    wikidata: "Q135957518"
+    wikipedia: "https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)"
 ---
 Un breve time-lapse della cometa C/2025 A6 (Lemmon) che si sposta rispetto alle stelle di fondo.
 

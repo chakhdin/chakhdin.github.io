@@ -30,6 +30,20 @@ filters:
   - name: "Ha (3nm)"
     subs: "33 x 600s"
     integration: "5h 30m"
+objects:
+  - name: "M81"
+    wikidata: "Q81102410"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_81"
+  - name: "M82"
+    wikidata: "Q14026"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_82"
+sources:
+  - name: "Wikipedia (M81)"
+    url: "https://en.wikipedia.org/wiki/Messier_81"
+  - name: "Wikipedia (M82)"
+    url: "https://en.wikipedia.org/wiki/Messier_82"
+  - name: "Wikipedia (Integrated Flux Nebula)"
+    url: "https://en.wikipedia.org/wiki/Integrated_Flux_Nebula"
 ---
 Этот широкоугольный снимок подчёркивает динамичную группу Галактики Боде (M81) и Галактики Сигара (M82), обрамлённую тонкими, почти прозрачными структурами Интегрированной флюксовой туманности (IFN).
 

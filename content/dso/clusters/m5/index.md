@@ -57,6 +57,13 @@ versions:
       - name: "B"
         subs: "31 x 300s"
         integration: "2h 35m"
+objects:
+  - name: "M5"
+    wikidata: "Q11217"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_5"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Messier_5"
 ---
 This image presents M5, a spectacular globular cluster in the constellation Serpens, located roughly 24,500 light-years away. Spanning about 160 light-years, it is one of the larger globular clusters known, and with an estimated age of more than 10 billion years, it is also one of the oldest objects in our galaxy. It was discovered by Gottfried Kirch in 1702.
 

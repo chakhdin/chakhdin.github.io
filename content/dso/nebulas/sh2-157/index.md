@@ -24,6 +24,16 @@ filters:
   - name: "B"
     subs: "9 x 180s"
     integration: "27m"
+objects:
+  - name: "Sh2-157"
+    wikidata: "Q3958773"
+sources:
+  - name: "Wikipedia (Messier 52)"
+    url: "https://en.wikipedia.org/wiki/Messier_52"
+  - name: "Wikipedia (Bubble Nebula)"
+    url: "https://en.wikipedia.org/wiki/Bubble_Nebula"
+  - name: "Cantat-Gaudin et al. 2020"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A%2BA/640/A1/table1&Cluster=NGC_7654&-out.all"
 ---
 This wide-field deep exposure captures a remarkably rich and active region of the night sky located on the border of the constellations Cassiopeia and Cepheus. Dominating the left side of the frame is Sh2-157, often referred to as the Lobster Claw Nebula, a large emission nebula characterized by its sweeping, claw-like structures of ionized hydrogen gas.
 

@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "32 x 600s"
     integration: "5h 20m"
+objects:
+  - name: "vdB 142 (Elephant's Trunk Nebula, IC 1396A)"
+    wikidata: "Q1050934"
+    wikipedia: "https://en.wikipedia.org/wiki/Elephant%27s_Trunk_Nebula"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Elephant%27s_Trunk_Nebula"
 ---
 This deep image features vdB 142, popularly known as the Elephant's Trunk Nebula, located in the constellation Cepheus. It is a concentration of dense interstellar gas and dust embedded within the much larger ionized emission region IC 1396. The dark, meandering column is an active star-forming region, shielding newly born stars inside from the harsh surrounding environment. 
 

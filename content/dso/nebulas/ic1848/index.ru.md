@@ -24,6 +24,13 @@ filters:
   - name: "B"
     subs: "9 x 300s"
     integration: "45m"
+objects:
+  - name: "IC 1848 (Soul Nebula)"
+    wikidata: "Q1196507"
+    wikipedia: "https://en.wikipedia.org/wiki/Westerhout_5"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Westerhout_5"
 ---
 На этом снимке запечатлена IC 1848, широко известная как туманность Душа, расположенная на расстоянии около 6500 световых лет в созвездии Кассиопеи. Вместе со своей соседкой, туманностью Сердце, она образует массивный комплекс звездообразования в спиральном рукаве Персея нашей галактики. 
 

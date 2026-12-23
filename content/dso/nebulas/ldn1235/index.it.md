@@ -15,6 +15,18 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "57 x 600s"
     integration: "9h 30m"
+objects:
+  - name: "LDN 1235"
+    wikidata: "Q89211500"
+sources:
+  - name: "Szilágyi et al. 2021"
+    url: "https://arxiv.org/pdf/2105.10039"
+  - name: "Wikipedia (Van den Bergh Catalog)"
+    url: "https://en.wikipedia.org/wiki/Van_den_Bergh_Catalog"
+  - name: "Lynds 1962 (VizieR VII/7A)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/7A/ldn&LDN=1235&-out.all"
+  - name: "Lynds 1965 (VizieR VII/9)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/9/catalog&Seq=535&-out.all"
 ---
 Questa profonda esposizione cattura LDN 1235, famosa come la Nebulosa Squalo (Shark Nebula), situata nella costellazione del Cefeo. Questo grande e oscuro complesso di nubi molecolari fa parte di una vasta regione di cirri galattici: materiale debole e polveroso illuminato dalla luce stellare integrata della Via Lattea. La sua polvere densa, che assorbe la luce, crea la forma inconfondibile della testa e del corpo di uno squalo che sembra incrociare nell'oceano cosmico.
 

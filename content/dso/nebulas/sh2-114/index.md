@@ -27,6 +27,13 @@ filters:
   - name: "B"
     subs: "10 x 180s"
     integration: "30m"
+objects:
+  - name: "Sh2-114"
+    wikidata: "Q3958756"
+    wikipedia: "https://en.wikipedia.org/wiki/Sh_2-114"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Sh_2-114"
 ---
 Sh2-114, popularly known as the Flying Dragon Nebula, is a faint and complex emission nebula located in the constellation Cygnus. It features delicate, wispy filaments of glowing hydrogen gas that stretch across the star-rich background, creating an unmistakable silhouette of a mythical dragon taking flight across the cosmos. 
 

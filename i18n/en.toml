@@ -139,3 +139,5 @@ one = "{{ .Count }} night"
 other = "{{ .Count }} nights"
 [all_dates]
 other = "All dates"
+[sources]
+other = "Sources"

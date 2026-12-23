@@ -24,6 +24,13 @@ filters:
   - name: "B"
     subs: "9 x 300s"
     integration: "45m"
+objects:
+  - name: "IC 1848 (Soul Nebula)"
+    wikidata: "Q1196507"
+    wikipedia: "https://en.wikipedia.org/wiki/Westerhout_5"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Westerhout_5"
 ---
 This image captures IC 1848, famously known as the Soul Nebula, located approximately 6,500 light-years away in the constellation Cassiopeia. Together with its neighbor, the Heart Nebula, it forms a massive star-forming complex in the Perseus Spiral Arm of our galaxy. 
 

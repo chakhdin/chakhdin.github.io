@@ -27,6 +27,13 @@ filters:
   - name: "Ha"
     subs: "8 x 1200s"
     integration: "2h 40m"
+objects:
+  - name: "NGC 253 (Sculptor Galaxy)"
+    wikidata: "Q487221"
+    wikipedia: "https://en.wikipedia.org/wiki/Sculptor_Galaxy"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Sculptor_Galaxy"
 ---
 NGC 253, the Sculptor Galaxy, is also known as the Silver Coin Galaxy and is listed as Caldwell 65. It is the brightest galaxy of the Sculptor Group, about 11 million light-years away, with a diameter of about 120,000 light-years measured at the D27 isophote. Caroline Herschel discovered it in 1783 during a comet search. We see it at a high inclination, which makes its dust lanes stand out against the bright disc.
 

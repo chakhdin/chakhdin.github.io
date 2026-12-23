@@ -15,6 +15,13 @@ filters:
   - name: "Цвет (OSC)"
     subs: "сложенные кадры"
     integration: "стек с выравниванием по комете"
+objects:
+  - name: "C/2023 A3 (Tsuchinshan-ATLAS)"
+    wikidata: "Q116946460"
+    wikipedia: "https://en.wikipedia.org/wiki/Comet_Tsuchinshan%E2%80%93ATLAS"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Comet_Tsuchinshan%E2%80%93ATLAS"
 ---
 Комета C/2023 A3 (Цзыцзиньшань–ATLAS) через несколько дней после максимального сближения с Землёй: компактная зелёная кома, светящаяся из-за двухатомного углерода, тянет через кадр широкий яркий пылевой хвост.
 

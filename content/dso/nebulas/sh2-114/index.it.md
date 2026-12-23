@@ -27,6 +27,13 @@ filters:
   - name: "B"
     subs: "10 x 180s"
     integration: "30m"
+objects:
+  - name: "Sh2-114"
+    wikidata: "Q3958756"
+    wikipedia: "https://en.wikipedia.org/wiki/Sh_2-114"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Sh_2-114"
 ---
 Sh2-114, popolarmente conosciuta come la Nebulosa Drago Volante (Flying Dragon Nebula), è una debole e complessa nebulosa a emissione situata nella costellazione del Cigno. Presenta delicati e sottili filamenti di gas idrogeno incandescente che si estendono attraverso un ricco campo stellare di fondo, creando l'inconfondibile sagoma di un drago mitologico in volo nel cosmo.
 

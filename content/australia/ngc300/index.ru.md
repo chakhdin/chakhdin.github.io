@@ -27,6 +27,13 @@ filters:
   - name: "Ha"
     subs: "47 x 1200s"
     integration: "15h 40m"
+objects:
+  - name: "NGC 300"
+    wikidata: "Q490599"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_300"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_300"
 ---
 NGC 300 — спиральная галактика позднего типа (SA(s)d) в созвездии Скульптора на расстоянии около 6 миллионов световых лет. Она известна также как Вертушка Скульптора (Sculptor Pinwheel Galaxy) и входит в каталог Колдуэлла под номером 70. Её угловые размеры — около 22 на 15,5 угловых минут, рукава закручены слабо. Её открыл Джеймс Данлоп в 1826 году.
 

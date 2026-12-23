@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "32 x 600s"
     integration: "5h 20m"
+objects:
+  - name: "vdB 142 (Elephant's Trunk Nebula, IC 1396A)"
+    wikidata: "Q1050934"
+    wikipedia: "https://en.wikipedia.org/wiki/Elephant%27s_Trunk_Nebula"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Elephant%27s_Trunk_Nebula"
 ---
 Questa immagine profonda mostra vdB 142, popolarmente conosciuta come la Nebulosa Proboscide dell'Elefante, situata nella costellazione del Cefeo. Si tratta di una concentrazione di densi gas e polveri interstellari incorporata nella regione di gas ionizzato molto più grande, IC 1396. La colonna scura e sinuosa è un'attiva regione di formazione stellare, che protegge le stelle appena nate all'interno dal duro ambiente circostante.
 

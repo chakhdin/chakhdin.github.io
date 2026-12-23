@@ -30,6 +30,15 @@ filters:
   - name: "B"
     subs: "36 x 180s"
     integration: "1h 48m"
+objects:
+  - name: "NGC 1499 (California Nebula)"
+    wikidata: "Q494019"
+    wikipedia: "https://en.wikipedia.org/wiki/California_Nebula"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/California_Nebula"
+  - name: "Lynds 1965 (VizieR VII/9)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/9/catalog&Seq=756&-out.all"
 ---
 NGC 1499, la Nebulosa California, è una nebulosa a emissione nella costellazione di Perseo. Il nome deriva dalla somiglianza, nelle fotografie a lunga posa, con il profilo dello Stato americano della California. Si estende per quasi 2,5° in cielo ed è catalogata anche come Sh2-220 e LBN 756.
 

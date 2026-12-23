@@ -18,6 +18,15 @@ filters:
   - name: "L-eXtreme"
     subs: "33 x 900s"
     integration: "8h 15m"
+objects:
+  - name: "LDN 1217"
+    wikidata: "Q87191137"
+  - name: "PK 111+11.1"
+sources:
+  - name: "NASA APOD"
+    url: "https://science.nasa.gov/image-article/apod-2022-november-15-wolfs-cave-nebula"
+  - name: "Wikipedia (Barnard 175)"
+    url: "https://en.wikipedia.org/wiki/Barnard_175"
 ---
 Questa profonda esposizione cattura l'affascinante regione attorno alla nebulosa oscura LDN 1217 nella costellazione del Cefeo. Il lungo filamento polveroso oscura le stelle di fondo e termina in una sorprendente nebulosa a riflessione blu, vdB 152 (nota anche come Grotta del Lupo), dove la polvere è illuminata da una calda stella vicina.
 

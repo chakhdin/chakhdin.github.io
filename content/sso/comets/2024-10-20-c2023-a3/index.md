@@ -15,6 +15,13 @@ filters:
   - name: "Color (OSC)"
     subs: "stacked frames"
     integration: "comet-aligned stack"
+objects:
+  - name: "C/2023 A3 (Tsuchinshan-ATLAS)"
+    wikidata: "Q116946460"
+    wikipedia: "https://en.wikipedia.org/wiki/Comet_Tsuchinshan%E2%80%93ATLAS"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Comet_Tsuchinshan%E2%80%93ATLAS"
 ---
 Comet C/2023 A3 (Tsuchinshan–ATLAS) a few days after its closest approach to Earth: a compact green coma, from the glow of diatomic carbon, trails a broad, bright dust tail across the frame.
 

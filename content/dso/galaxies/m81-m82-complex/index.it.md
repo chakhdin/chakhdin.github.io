@@ -30,6 +30,20 @@ filters:
   - name: "Ha (3nm)"
     subs: "33 x 600s"
     integration: "5h 30m"
+objects:
+  - name: "M81"
+    wikidata: "Q81102410"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_81"
+  - name: "M82"
+    wikidata: "Q14026"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_82"
+sources:
+  - name: "Wikipedia (M81)"
+    url: "https://en.wikipedia.org/wiki/Messier_81"
+  - name: "Wikipedia (M82)"
+    url: "https://en.wikipedia.org/wiki/Messier_82"
+  - name: "Wikipedia (Integrated Flux Nebula)"
+    url: "https://en.wikipedia.org/wiki/Integrated_Flux_Nebula"
 ---
 Questa ripresa a largo campo mette in risalto il gruppo dinamico della Galassia di Bode (M81) e della Galassia Sigaro (M82), incorniciate dalle strutture delicate e filiformi della Nebulosa di Flusso Integrato (IFN).
 

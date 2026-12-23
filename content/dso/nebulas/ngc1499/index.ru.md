@@ -31,6 +31,15 @@ filters:
   - name: "B"
     subs: "36 x 180s"
     integration: "1h 48m"
+objects:
+  - name: "NGC 1499 (California Nebula)"
+    wikidata: "Q494019"
+    wikipedia: "https://en.wikipedia.org/wiki/California_Nebula"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/California_Nebula"
+  - name: "Lynds 1965 (VizieR VII/9)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/9/catalog&Seq=756&-out.all"
 ---
 NGC 1499, туманность Калифорния, — эмиссионная туманность в созвездии Персея. Своё название она получила за сходство на снимках с длинной выдержкой с очертаниями американского штата Калифорния. Её протяжённость на небе — почти 2,5°; в каталогах она также значится как Sh2-220 и LBN 756.
 

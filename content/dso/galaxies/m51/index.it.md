@@ -20,6 +20,13 @@ filters:
     subs: "29 x 600s"
     integration: "4h 50m"
 
+objects:
+  - name: "M51"
+    wikidata: "Q13957"
+    wikipedia: "https://en.wikipedia.org/wiki/Whirlpool_Galaxy"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Whirlpool_Galaxy"
 ---
 Questa immagine profonda cattura M51, la Galassia Vortice, bloccata in una continua danza gravitazionale con la sua compagna più piccola, NGC 5195. I classici e grandiosi bracci a spirale di M51 sono chiaramente definiti da scure e ampie bande di polvere e sono densamente punteggiati da brillanti ammassi di giovani stelle blu e regioni rosa di formazione stellare.
 

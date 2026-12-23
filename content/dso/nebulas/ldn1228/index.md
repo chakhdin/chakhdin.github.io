@@ -24,6 +24,20 @@ filters:
   - name: "B"
     subs: "10 x 300s"
     integration: "50m"
+objects:
+  - name: "LDN 1228"
+    wikidata: "Q77868910"
+  - name: "LBN 552"
+    wikidata: "Q85494911"
+sources:
+  - name: "Kun et al. 2008"
+    url: "https://arxiv.org/pdf/0809.4761"
+  - name: "Szilágyi et al. 2021"
+    url: "https://arxiv.org/pdf/2105.10039"
+  - name: "Lynds 1965 (VizieR VII/9)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/9/catalog&Seq=552&-out.all"
+  - name: "Lynds 1962 (VizieR VII/7A)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/7A/ldn&LDN=1228&-out.all"
 ---
 This deep exposure focuses on LDN 1228 and the surrounding LBN 552 region, an expansive and intricate molecular cloud complex located in the constellation Cepheus. Unlike emission nebulae that glow from ionized gas, these structures are part of the galactic cirrus—massive, dense clouds of interstellar dust that obscure the starlight behind them while faintly reflecting the integrated light of the Milky Way galaxy.
 

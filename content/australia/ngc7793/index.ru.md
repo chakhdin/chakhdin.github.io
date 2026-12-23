@@ -30,6 +30,15 @@ filters:
   - name: "Ha"
     subs: "19 x 1200s"
     integration: "6h 20m"
+objects:
+  - name: "NGC 7793"
+    wikidata: "Q176211"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_7793"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_7793"
+  - name: "ESO"
+    url: "https://www.eso.org/public/news/eso0914/"
 ---
 NGC 7793 — спиральная галактика в южном созвездии Скульптора, одна из пяти самых ярких галактик группы Скульптора. Расстояние до неё — около 12,2 миллиона световых лет по данным Википедии и около 12,5 миллиона по данным ESO. Её открыл шотландский астроном Джеймс Данлоп 14 июля 1826 года.
 

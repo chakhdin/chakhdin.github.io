@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-Pro)"
     subs: "87 x 300s"
     integration: "7h 15m"
+objects:
+  - name: "M45"
+    wikidata: "Q13423"
+    wikipedia: "https://en.wikipedia.org/wiki/Pleiades"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Pleiades"
 ---
 This image captures M45, the Pleiades, also known as the Seven Sisters, one of the nearest and most recognizable open star clusters in the sky. Located about 440 light-years away in the constellation Taurus, this group of hot, young blue stars formed only around 100 million years ago, making it a true infant on cosmic timescales.
 

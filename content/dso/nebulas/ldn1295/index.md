@@ -24,6 +24,12 @@ filters:
   - name: "B"
     subs: "18 x 180s"
     integration: "54m"
+objects:
+  - name: "LDN 1295"
+    wikidata: "Q74152276"
+sources:
+  - name: "Lynds 1962 (VizieR VII/7A)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/7A/ldn&LDN=1295&-out.all"
 ---
 This deep exposure showcases LDN 1295, popularly known as the Giraffe Nebula, situated in the constellation Cassiopeia. Unlike glowing emission nebulae, this object is a dense molecular dark nebula cataloged by Beverly Lynds. It is composed of interstellar dust grains and cold gas that physically obstruct the background starlight, creating prominent, sculpted lanes of darkness.
 

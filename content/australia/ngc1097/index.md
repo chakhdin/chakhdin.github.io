@@ -27,6 +27,15 @@ filters:
   - name: "Ha"
     subs: "12 x 1200s"
     integration: "4h 00m"
+objects:
+  - name: "NGC 1097"
+    wikidata: "Q493569"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_1097"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_1097"
+  - name: "NASA"
+    url: "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-67/"
 ---
 NGC 1097 (Caldwell 67) is a barred spiral galaxy in the constellation Fornax. NASA gives its distance as about 45 million light-years. William Herschel discovered it in 1790.
 

@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "39 x 600s"
     integration: "6h 30m"
+objects:
+  - name: "M106"
+    wikidata: "Q4658"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_106"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Messier_106"
 ---
 Questa profonda esposizione cattura M106 (NGC 4258), una galassia a spirale intermedia prominente e luminosa situata nella costellazione dei Cani da Caccia. L'immagine mette in risalto il nucleo della galassia, intensamente luminoso e attivo (alimentato da un buco nero supermassiccio), circondato da un rigonfiamento centrale caldo e giallastro.
 

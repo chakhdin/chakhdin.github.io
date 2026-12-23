@@ -24,6 +24,15 @@ filters:
   - name: "B"
     subs: "10 x 180s"
     integration: "30m"
+objects:
+  - name: "Sh2-115"
+    wikidata: "Q3958757"
+    wikipedia: "https://en.wikipedia.org/wiki/Sh_2-115"
+  - name: "Sh2-116"
+    wikidata: "Q3958758"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Sh_2-115"
 ---
 Questa profonda esposizione a largo campo mostra Sh2-115, una prominente ma debole nebulosa a emissione situata nella costellazione del Cigno. Il campo è incredibilmente ricco di gas idrogeno incandescente, caratterizzato da intricate reti di polvere cosmica e deboli Nebulose Brillanti di Lynds (LBN) che si estendono sullo sfondo.
 

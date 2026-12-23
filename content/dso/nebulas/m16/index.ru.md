@@ -15,6 +15,15 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "28 x 600s"
     integration: "4h 40m"
+objects:
+  - name: "M16 (Eagle Nebula)"
+    wikidata: "Q11349"
+    wikipedia: "https://en.wikipedia.org/wiki/Eagle_Nebula"
+sources:
+  - name: "Wikipedia (Eagle Nebula)"
+    url: "https://en.wikipedia.org/wiki/Eagle_Nebula"
+  - name: "Wikipedia (Pillars of Creation)"
+    url: "https://en.wikipedia.org/wiki/Pillars_of_Creation"
 ---
 На этом снимке представлена M16, туманность Орёл — обширная эмиссионная туманность и область H II, расположенная в созвездии Змеи. В самом сердце туманности находятся знаменитые «Столпы Творения», возвышающиеся колонны межзвёздной пыли и газа, которые служат активными яслями звездообразования. Интенсивное ультрафиолетовое излучение от рассеянного скопления молодых массивных звёзд освещает окружающий водородный газ, вырезая полость и создавая яркое красное свечение.
 

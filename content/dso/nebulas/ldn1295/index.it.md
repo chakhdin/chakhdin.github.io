@@ -24,6 +24,12 @@ filters:
   - name: "B"
     subs: "18 x 180s"
     integration: "54m"
+objects:
+  - name: "LDN 1295"
+    wikidata: "Q74152276"
+sources:
+  - name: "Lynds 1962 (VizieR VII/7A)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/7A/ldn&LDN=1295&-out.all"
 ---
 Questa profonda esposizione mostra LDN 1295, popolarmente conosciuta come la Nebulosa Giraffa (Giraffe Nebula), situata nella costellazione di Cassiopea. A differenza delle nebulose a emissione luminose, questo oggetto è una densa nebulosa oscura molecolare catalogata da Beverly Lynds. È composta da granelli di polvere interstellare e gas freddo che bloccano la luce delle stelle di fondo, creando sagome e filamenti scuri scolpiti nel cosmo.
 

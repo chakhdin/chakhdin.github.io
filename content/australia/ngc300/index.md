@@ -27,6 +27,13 @@ filters:
   - name: "Ha"
     subs: "47 x 1200s"
     integration: "15h 40m"
+objects:
+  - name: "NGC 300"
+    wikidata: "Q490599"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_300"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_300"
 ---
 NGC 300 is a late-type spiral galaxy (SA(s)d) in the constellation Sculptor, about 6 million light-years away. It is also known as the Sculptor Pinwheel Galaxy and is listed as Caldwell 70. Its apparent size is about 22 by 15.5 arcminutes, and its spiral arms are loosely wound. James Dunlop discovered it in 1826.
 

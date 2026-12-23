@@ -24,6 +24,19 @@ filters:
   - name: "B"
     subs: "10 x 120s"
     integration: "20m"
+objects:
+  - name: "NGC 346"
+    wikidata: "Q1036219"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_346"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_346"
+  - name: "NASA (Webb image)"
+    url: "https://science.nasa.gov/missions/webb/nasas-webb-captures-an-ethereal-view-of-ngc-346/"
+  - name: "NASA (Webb disks)"
+    url: "https://science.nasa.gov/missions/webb/nasas-webb-finds-planet-forming-disks-lived-longer-in-early-universe/"
+  - name: "Geist et al. 2022"
+    url: "https://arxiv.org/abs/2205.05147"
 ---
 NGC 346 is a young open cluster with an associated nebula in the constellation Tucana, about 200,000 light-years away. It lies near the centre of N66, the brightest H II region of the Small Magellanic Cloud, a satellite galaxy of the Milky Way. Dozens of its stars are hot, massive stars of spectral type O (studies count about 20 to 50, depending on the area covered), and their radiation ionises the surrounding hydrogen. James Dunlop discovered it in 1826.
 

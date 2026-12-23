@@ -24,6 +24,20 @@ filters:
   - name: "B"
     subs: "10 x 300s"
     integration: "50m"
+objects:
+  - name: "LDN 1228"
+    wikidata: "Q77868910"
+  - name: "LBN 552"
+    wikidata: "Q85494911"
+sources:
+  - name: "Kun et al. 2008"
+    url: "https://arxiv.org/pdf/0809.4761"
+  - name: "Szilágyi et al. 2021"
+    url: "https://arxiv.org/pdf/2105.10039"
+  - name: "Lynds 1965 (VizieR VII/9)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/9/catalog&Seq=552&-out.all"
+  - name: "Lynds 1962 (VizieR VII/7A)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/7A/ldn&LDN=1228&-out.all"
 ---
 Questa profonda esposizione si concentra su LDN 1228 e sulla regione circostante LBN 552, un ampio e intricato complesso di nubi molecolari situato nella costellazione del Cefeo. A differenza delle nebulose a emissione che brillano a causa del gas ionizzato, queste strutture fanno parte dei cirri galattici: enormi e dense nubi di polvere interstellare che oscurano la luce delle stelle retrostanti, riflettendo debolmente la luce integrata della Via Lattea.
 

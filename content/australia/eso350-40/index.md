@@ -77,6 +77,17 @@ versions:
       - name: "B"
         subs: "20 x 300s"
         integration: "1h 40m"
+objects:
+  - name: "ESO 350-40 (Cartwheel Galaxy)"
+    wikidata: "Q1208155"
+    wikipedia: "https://en.wikipedia.org/wiki/Cartwheel_Galaxy"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Cartwheel_Galaxy"
+  - name: "NASA"
+    url: "https://science.nasa.gov/missions/webb/webb-captures-stellar-gymnastics-in-the-cartwheel-galaxy/"
+  - name: "Chandra X-ray Observatory"
+    url: "https://chandra.harvard.edu/photo/2006/cartwheel/"
 ---
 The Cartwheel Galaxy (ESO 350-40, PGC 2248) is a ring galaxy in the constellation Sculptor. NASA gives its distance as about 500 million light-years, while other estimates are lower: about 431 million light-years from its redshift, and about 400 million in a Chandra release. Fritz Zwicky discovered it in 1941. In the sky it spans only about 1.1 by 0.9 arcminutes, yet its ring is wider than the Milky Way.
 

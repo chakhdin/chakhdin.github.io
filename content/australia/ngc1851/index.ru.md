@@ -21,6 +21,15 @@ filters:
   - name: "B"
     subs: "10 x 180s"
     integration: "30m"
+objects:
+  - name: "NGC 1851"
+    wikidata: "Q85781211"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_1851"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_1851"
+  - name: "NASA"
+    url: "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-73/"
 ---
 NGC 1851 — шаровое скопление в созвездии Голубя на расстоянии около 39 500 световых лет. Его угловой диаметр составляет около 11 угловых минут, видимая звёздная величина — около 7,3. Скопление открыл Джеймс Данлоп в 1826 году. Ядро очень компактно, а гало звёзд простирается далеко за его пределы; длинное фокусное расстояние позволяет разрешить внешние области на отдельные звёзды.
 

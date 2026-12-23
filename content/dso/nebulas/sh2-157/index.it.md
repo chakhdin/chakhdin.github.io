@@ -24,6 +24,16 @@ filters:
   - name: "B"
     subs: "9 x 180s"
     integration: "27m"
+objects:
+  - name: "Sh2-157"
+    wikidata: "Q3958773"
+sources:
+  - name: "Wikipedia (Messier 52)"
+    url: "https://en.wikipedia.org/wiki/Messier_52"
+  - name: "Wikipedia (Bubble Nebula)"
+    url: "https://en.wikipedia.org/wiki/Bubble_Nebula"
+  - name: "Cantat-Gaudin et al. 2020"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A%2BA/640/A1/table1&Cluster=NGC_7654&-out.all"
 ---
 Questa profonda esposizione a largo campo cattura una regione del cielo notturno straordinariamente ricca e attiva, situata al confine tra le costellazioni di Cassiopea e Cefeo. A dominare il lato sinistro dell'inquadratura è Sh2-157, spesso chiamata Nebulosa Chela di Aragosta (Lobster Claw Nebula), una grande nebulosa a emissione caratterizzata dalle sue ampie strutture a forma di chela fatte di gas idrogeno ionizzato.
 

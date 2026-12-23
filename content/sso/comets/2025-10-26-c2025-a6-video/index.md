@@ -19,6 +19,13 @@ filters:
   - name: "Color (OSC)"
     subs: "1 video"
     integration: "single capture"
+objects:
+  - name: "C/2025 A6 (Lemmon)"
+    wikidata: "Q135957518"
+    wikipedia: "https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)"
 ---
 A short time-lapse of comet C/2025 A6 (Lemmon) moving against the background stars.
 

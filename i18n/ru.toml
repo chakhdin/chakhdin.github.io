@@ -171,3 +171,5 @@ many = "{{ .Count }} ночей"
 other = "{{ .Count }} ночи"
 [all_dates]
 other = "Все даты"
+[sources]
+other = "Источники"

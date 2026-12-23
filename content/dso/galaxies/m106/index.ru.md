@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "39 x 600s"
     integration: "6h 30m"
+objects:
+  - name: "M106"
+    wikidata: "Q4658"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_106"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Messier_106"
 ---
 На этой глубокой экспозиции запечатлена M106 (NGC 4258) — заметная и яркая промежуточная спиральная галактика, расположенная в созвездии Гончих Псов. Снимок подчёркивает невероятно яркое, активное ядро галактики (питаемое сверхмассивной чёрной дырой), окружённое тёплым желтоватым центральным балджем.
 

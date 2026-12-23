@@ -27,6 +27,19 @@ filters:
   - name: "B"
     subs: "10 x 120s"
     integration: "0h 20m"
+objects:
+  - name: "NGC 7293 (Helix Nebula)"
+    wikidata: "Q97017154"
+    wikipedia: "https://en.wikipedia.org/wiki/Helix_Nebula"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Helix_Nebula"
+  - name: "ESO"
+    url: "https://www.eso.org/public/news/eso0907/"
+  - name: "ESO (image)"
+    url: "https://www.eso.org/public/images/eso0907a/"
+  - name: "Meixner et al. 2005"
+    url: "https://arxiv.org/abs/astro-ph/0509887"
 ---
 NGC 7293, the Helix Nebula, is a planetary nebula in the constellation Aquarius and is listed as Caldwell 63. It is one of the closest planetary nebulae to the Sun: the Gaia parallax gives about 655 light-years, while ESO and ESA quote about 700. Its apparent diameter is about 25 arcminutes, and its main ring is about two light-years across. Karl Ludwig Harding discovered it, probably before 1824.
 

@@ -34,6 +34,18 @@
 {{ end }}
 {{ end }}
 {{ with $keywords }}{{ $imageObject = merge $imageObject (dict "keywords" (delimit . ", ")) }}{{ end }}
+{{/* The object(s) shown, tied to their Wikidata/Wikipedia entries, and where the image was taken. */}}
+{{ $about := slice }}
+{{ range $.Params.objects }}
+{{ $same := slice }}
+{{ with .wikidata }}{{ $same = $same | append (printf "https://www.wikidata.org/wiki/%s" .) }}{{ end }}
+{{ with .wikipedia }}{{ $same = $same | append . }}{{ end }}
+{{ $thing := dict "@type" "Thing" "name" .name }}
+{{ with $same }}{{ $thing = merge $thing (dict "sameAs" .) }}{{ end }}
+{{ $about = $about | append $thing }}
+{{ end }}
+{{ with $about }}{{ $imageObject = merge $imageObject (dict "about" .) }}{{ end }}
+{{ with $.Params.locations }}{{ with index . 0 }}{{ with .name }}{{ $imageObject = merge $imageObject (dict "contentLocation" (dict "@type" "Place" "name" .)) }}{{ end }}{{ end }}{{ end }}
 <script type="application/ld+json">{{ $imageObject | jsonify | safeJS }}</script>
 {{ if and $.Params.video site.Params.videoBaseURL }}
 {{/* Video pages: describe the hero video; thumbnail is the poster frame when set, else the hero image. */}}

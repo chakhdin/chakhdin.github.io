@@ -27,6 +27,17 @@ filters:
   - name: "Ha"
     subs: "29 x 1200s"
     integration: "9h 40m"
+objects:
+  - name: "NGC 6744"
+    wikidata: "Q279134"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_6744"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_6744"
+  - name: "ESO"
+    url: "https://www.eso.org/public/news/eso1118/"
+  - name: "NASA"
+    url: "https://science.nasa.gov/photojournal/big-brother-to-the-milky-way/"
 ---
 NGC 6744 — спиральная галактика промежуточного типа (SAB(r)bc) в созвездии Павлина. По данным ESO, расстояние до неё около 30 миллионов световых лет, другие оценки ниже — около 24 миллионов. По данным NASA, её диаметр около 175 000 световых лет, больше Млечного Пути. Её открыл Джеймс Данлоп 30 июня 1826 года в Парраматте, Австралия.
 

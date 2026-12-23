@@ -77,6 +77,17 @@ versions:
       - name: "B"
         subs: "20 x 300s"
         integration: "1h 40m"
+objects:
+  - name: "ESO 350-40 (Cartwheel Galaxy)"
+    wikidata: "Q1208155"
+    wikipedia: "https://en.wikipedia.org/wiki/Cartwheel_Galaxy"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Cartwheel_Galaxy"
+  - name: "NASA"
+    url: "https://science.nasa.gov/missions/webb/webb-captures-stellar-gymnastics-in-the-cartwheel-galaxy/"
+  - name: "Chandra X-ray Observatory"
+    url: "https://chandra.harvard.edu/photo/2006/cartwheel/"
 ---
 Галактика Колесо Телеги (ESO 350-40, PGC 2248) — кольцевая галактика в созвездии Скульптора. По данным NASA, расстояние до неё около 500 миллионов световых лет, другие оценки ниже: около 431 миллиона световых лет по красному смещению и около 400 миллионов в публикации обсерватории «Чандра». Её открыл Фриц Цвикки в 1941 году. На небе она занимает всего около 1,1 на 0,9 угловой минуты, но её кольцо шире Млечного Пути.
 

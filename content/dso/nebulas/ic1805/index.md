@@ -33,6 +33,13 @@ filters:
   - name: "B"
     subs: "9 x 300s"
     integration: "45m"
+objects:
+  - name: "IC 1805 (Heart Nebula)"
+    wikidata: "Q33586"
+    wikipedia: "https://en.wikipedia.org/wiki/Heart_Nebula"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Heart_Nebula"
 ---
 This spectacular image presents IC 1805, famously known as the Heart Nebula, captured using narrowband filters and processed in the classic Hubble Space Telescope (SHO) color palette. Located about 7,500 light-years away in the constellation Cassiopeia, this massive emission nebula is sculpted by the intense stellar winds and ultraviolet radiation from the young, central open star cluster known as Melotte 15.
 

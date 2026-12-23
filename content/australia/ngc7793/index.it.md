@@ -30,6 +30,15 @@ filters:
   - name: "Ha"
     subs: "19 x 1200s"
     integration: "6h 20m"
+objects:
+  - name: "NGC 7793"
+    wikidata: "Q176211"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_7793"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_7793"
+  - name: "ESO"
+    url: "https://www.eso.org/public/news/eso0914/"
 ---
 NGC 7793 è una galassia a spirale nella costellazione australe dello Scultore e una delle cinque galassie più luminose del Gruppo dello Scultore. La sua distanza è indicata in circa 12,2 milioni di anni luce da Wikipedia e in circa 12,5 milioni dall'ESO. L'astronomo scozzese James Dunlop la scoprì il 14 luglio 1826.
 

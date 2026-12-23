@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-Pro)"
     subs: "3 x 120s"
     integration: "6m"
+objects:
+  - name: "M13"
+    wikidata: "Q11312"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_13"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Messier_13"
 ---
 Questa immagine cattura M13, il Grande Ammasso Globulare di Ercole, uno degli ammassi globulari più luminosi e conosciuti visibili dall'emisfero boreale. Situata a circa 22.000 anni luce di distanza, questa sfera compatta di diverse centinaia di migliaia di stelle si estende per circa 145 anni luce ed è tra le strutture più antiche della nostra galassia, con un'età di oltre 11 miliardi di anni.
 

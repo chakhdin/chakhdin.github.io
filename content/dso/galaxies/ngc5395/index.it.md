@@ -19,6 +19,18 @@ filters:
     subs: "—"
     integration: "4h 00m"
 
+objects:
+  - name: "NGC 5395"
+    wikidata: "Q6588432"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_5395"
+  - name: "NGC 5394"
+    wikidata: "Q1119297"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_5394"
+sources:
+  - name: "Wikipedia (NGC 5395)"
+    url: "https://en.wikipedia.org/wiki/NGC_5395"
+  - name: "Wikipedia (NGC 5394)"
+    url: "https://en.wikipedia.org/wiki/NGC_5394"
 ---
 Questa immagine cattura Arp 84, una coppia di galassie interagenti comunemente nota come Galassia Airone. La spirale più grande è NGC 5395, che mostra un nucleo luminoso e bracci a spirale polverosi strettamente avvolti. Interagisce gravitazionalmente con la sua compagna più piccola, NGC 5394, che presenta evidenti strutture di code mareali che si estendono lontano dalla coppia principale. Questa danza galattica, situata a circa 160 milioni di anni luce di distanza nella costellazione dei Cani da Caccia, innesca un'intensa formazione stellare visibile come regioni di colore blu lungo i bracci a spirale esterni. Nel campo sono visibili anche diverse galassie lontane sullo sfondo.
 

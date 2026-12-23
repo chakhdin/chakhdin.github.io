@@ -15,6 +15,18 @@ filters:
   - name: "Color (OSC)"
     subs: "stacked frames"
     integration: "comet-aligned stack"
+objects:
+  - name: "C/2025 A6 (Lemmon)"
+    wikidata: "Q135957518"
+    wikipedia: "https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)"
+  - name: "NGC 3184"
+    wikidata: "Q829301"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_3184"
+sources:
+  - name: "Wikipedia (C/2025 A6)"
+    url: "https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)"
+  - name: "Wikipedia (NGC 3184)"
+    url: "https://en.wikipedia.org/wiki/NGC_3184"
 ---
 Comet C/2025 A6 (Lemmon) with a vivid green coma and a long ion tail that shows fine filamentary structure, with the spiral galaxy NGC 3184 in the same field.
 

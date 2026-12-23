@@ -21,6 +21,15 @@ filters:
   - name: "B"
     subs: "10 x 180s"
     integration: "30m"
+objects:
+  - name: "NGC 1851"
+    wikidata: "Q85781211"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_1851"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_1851"
+  - name: "NASA"
+    url: "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-73/"
 ---
 NGC 1851 is a globular cluster in the constellation Columba, about 39,500 light-years away. It is roughly 11 arcminutes across and has an apparent magnitude of about 7.3. James Dunlop discovered it in 1826. Its core is very compact, with a halo of stars extending well beyond it, and the long focal length resolves the outer regions into individual stars.
 

@@ -15,6 +15,13 @@ filters:
   - name: "Цвет (OSC)"
     subs: "сложенные кадры"
     integration: "стек с выравниванием по комете"
+objects:
+  - name: "C/2025 R2 (SWAN)"
+    wikidata: "Q136290514"
+    wikipedia: "https://en.wikipedia.org/wiki/C/2025_R2_(SWAN)"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/C/2025_R2_(SWAN)"
 ---
 Комета C/2025 R2 (SWAN): большая яркая зелёная кома и слабый хвост, уходящий вбок на фоне богатого звёздного поля; вверху слева — небольшая группа галактик.
 

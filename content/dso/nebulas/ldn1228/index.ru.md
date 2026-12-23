@@ -24,6 +24,20 @@ filters:
   - name: "B"
     subs: "10 x 300s"
     integration: "50m"
+objects:
+  - name: "LDN 1228"
+    wikidata: "Q77868910"
+  - name: "LBN 552"
+    wikidata: "Q85494911"
+sources:
+  - name: "Kun et al. 2008"
+    url: "https://arxiv.org/pdf/0809.4761"
+  - name: "Szilágyi et al. 2021"
+    url: "https://arxiv.org/pdf/2105.10039"
+  - name: "Lynds 1965 (VizieR VII/9)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/9/catalog&Seq=552&-out.all"
+  - name: "Lynds 1962 (VizieR VII/7A)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/7A/ldn&LDN=1228&-out.all"
 ---
 Эта глубокая экспозиция сосредоточена на LDN 1228 и окружающей области LBN 552 — обширном и сложном комплексе молекулярных облаков, расположенном в созвездии Цефея. В отличие от эмиссионных туманностей, светящихся за счёт ионизированного газа, эти структуры являются частью галактических перистых облаков — массивных плотных скоплений межзвёздной пыли, которые скрывают свет звёзд позади себя, слабо отражая при этом интегральный свет Млечного Пути.
 

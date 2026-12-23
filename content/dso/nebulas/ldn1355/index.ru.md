@@ -15,6 +15,16 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "50 x 600s"
     integration: "8h 20m"
+objects:
+  - name: "LDN 1355"
+    wikidata: "Q90638513"
+  - name: "LDN 1357"
+    wikidata: "Q85609326"
+  - name: "LDN 1358"
+    wikidata: "Q85609105"
+sources:
+  - name: "NASA APOD"
+    url: "https://science.nasa.gov/image-article/apod-2024-november-8-helping-hand-in-cassiopeia"
 ---
 На этой глубокой экспозиции запечатлён интригующий комплекс тёмных туманностей LDN 1355, LDN 1357 и LDN 1358, ласково известный как туманность «Рука Помощи» (Helping Hand). Расположенное в созвездии Кассиопеи, это плотное облако межзвёздной пыли поглощает свет от фоновых звёзд, создавая отчётливый силуэт руки, тянущейся сквозь космос. 
 

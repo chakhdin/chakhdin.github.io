@@ -15,6 +15,13 @@ filters:
   - name: "Colore (OSC)"
     subs: "fotogrammi sommati"
     integration: "somma allineata sulla cometa"
+objects:
+  - name: "C/2025 R2 (SWAN)"
+    wikidata: "Q136290514"
+    wikipedia: "https://en.wikipedia.org/wiki/C/2025_R2_(SWAN)"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/C/2025_R2_(SWAN)"
 ---
 La cometa C/2025 R2 (SWAN) mostra una grande e luminosa chioma verde con una debole coda che si allunga lateralmente su un ricco campo stellare; in alto a sinistra un piccolo gruppo di galassie.
 

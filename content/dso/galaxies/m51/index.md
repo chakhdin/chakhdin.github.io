@@ -20,6 +20,13 @@ filters:
     subs: "29 x 600s"
     integration: "4h 50m"
 
+objects:
+  - name: "M51"
+    wikidata: "Q13957"
+    wikipedia: "https://en.wikipedia.org/wiki/Whirlpool_Galaxy"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Whirlpool_Galaxy"
 ---
 This deep image captures M51, the Whirlpool Galaxy, locked in an ongoing gravitational dance with its smaller companion, NGC 5195. M51's classic grand-design spiral arms are clearly defined by dark, sweeping dust lanes and are heavily dotted with bright clusters of young blue stars and pink star-forming regions. 
 

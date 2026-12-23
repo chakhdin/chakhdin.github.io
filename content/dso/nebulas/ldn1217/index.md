@@ -18,6 +18,15 @@ filters:
   - name: "L-eXtreme"
     subs: "33 x 900s"
     integration: "8h 15m"
+objects:
+  - name: "LDN 1217"
+    wikidata: "Q87191137"
+  - name: "PK 111+11.1"
+sources:
+  - name: "NASA APOD"
+    url: "https://science.nasa.gov/image-article/apod-2022-november-15-wolfs-cave-nebula"
+  - name: "Wikipedia (Barnard 175)"
+    url: "https://en.wikipedia.org/wiki/Barnard_175"
 ---
 This deep exposure captures the fascinating region around the dark nebula LDN 1217 in the constellation Cepheus. The long, dusty filament obscures background stars and terminates in a striking blue reflection nebula, vdB 152 (also known as Wolf's Cave), where the dust is illuminated by a hot nearby star. 
 

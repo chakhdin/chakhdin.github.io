@@ -24,6 +24,16 @@ filters:
   - name: "B"
     subs: "9 x 180s"
     integration: "27m"
+objects:
+  - name: "Sh2-157"
+    wikidata: "Q3958773"
+sources:
+  - name: "Wikipedia (Messier 52)"
+    url: "https://en.wikipedia.org/wiki/Messier_52"
+  - name: "Wikipedia (Bubble Nebula)"
+    url: "https://en.wikipedia.org/wiki/Bubble_Nebula"
+  - name: "Cantat-Gaudin et al. 2020"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A%2BA/640/A1/table1&Cluster=NGC_7654&-out.all"
 ---
 Эта глубокая широкоугольная экспозиция запечатлела удивительно богатый и активный участок ночного неба, расположенный на границе созвездий Кассиопеи и Цефея. В левой части кадра доминирует Sh2-157, часто называемая туманностью Клешня Омара — большая эмиссионная туманность, характеризующаяся своими раскидистыми, похожими на клешни структурами из ионизированного водородного газа.
 

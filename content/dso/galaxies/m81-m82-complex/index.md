@@ -30,6 +30,20 @@ filters:
   - name: "Ha (3nm)"
     subs: "33 x 600s"
     integration: "5h 30m"
+objects:
+  - name: "M81"
+    wikidata: "Q81102410"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_81"
+  - name: "M82"
+    wikidata: "Q14026"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_82"
+sources:
+  - name: "Wikipedia (M81)"
+    url: "https://en.wikipedia.org/wiki/Messier_81"
+  - name: "Wikipedia (M82)"
+    url: "https://en.wikipedia.org/wiki/Messier_82"
+  - name: "Wikipedia (Integrated Flux Nebula)"
+    url: "https://en.wikipedia.org/wiki/Integrated_Flux_Nebula"
 ---
 This wide-field capture highlights the dynamic grouping of Bode's Galaxy (M81) and the Cigar Galaxy (M82), framed by the delicate, wispy structures of the Integrated Flux Nebula (IFN).
 

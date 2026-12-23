@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-Pro)"
     subs: "74 x 300s"
     integration: "6h 10m"
+objects:
+  - name: "M22"
+    wikidata: "Q11392"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_22"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Messier_22"
 ---
 This image presents M22, the Great Sagittarius Cluster, one of the closest globular clusters to Earth at a distance of roughly 10,600 light-years. Discovered in 1665 by Abraham Ihle, it was one of the very first globular clusters ever recorded, and it is among the brightest in the entire sky.
 

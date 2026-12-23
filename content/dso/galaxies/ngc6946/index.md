@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "22 x 600s"
     integration: "3h 40m"
+objects:
+  - name: "NGC 6946"
+    wikidata: "Q671210"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_6946"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_6946"
 ---
 This deep exposure captures NGC 6946, a spectacular face-on intermediate spiral galaxy situated on the border of the constellations Cepheus and Cygnus. Popularly known as the "Fireworks Galaxy" due to the unusually high number of supernovae observed within it, the galaxy is characterized by a bright, golden central core and intricate dark dust lanes. 
 

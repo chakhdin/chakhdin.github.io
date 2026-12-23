@@ -27,6 +27,15 @@ filters:
   - name: "Ha"
     subs: "12 x 1200s"
     integration: "4h 00m"
+objects:
+  - name: "NGC 1097"
+    wikidata: "Q493569"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_1097"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_1097"
+  - name: "NASA"
+    url: "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-67/"
 ---
 NGC 1097 (Caldwell 67) — спиральная галактика с перемычкой в созвездии Печи. По данным NASA, расстояние до неё около 45 миллионов световых лет. Её открыл Уильям Гершель в 1790 году.
 

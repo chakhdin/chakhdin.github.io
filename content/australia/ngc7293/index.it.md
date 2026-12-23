@@ -27,6 +27,19 @@ filters:
   - name: "B"
     subs: "10 x 120s"
     integration: "0h 20m"
+objects:
+  - name: "NGC 7293 (Helix Nebula)"
+    wikidata: "Q97017154"
+    wikipedia: "https://en.wikipedia.org/wiki/Helix_Nebula"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Helix_Nebula"
+  - name: "ESO"
+    url: "https://www.eso.org/public/news/eso0907/"
+  - name: "ESO (image)"
+    url: "https://www.eso.org/public/images/eso0907a/"
+  - name: "Meixner et al. 2005"
+    url: "https://arxiv.org/abs/astro-ph/0509887"
 ---
 NGC 7293, la Nebulosa Elica, è una nebulosa planetaria nella costellazione dell'Acquario ed è catalogata come Caldwell 63. È una delle nebulose planetarie più vicine al Sole: la parallasse di Gaia indica circa 655 anni luce, mentre ESO ed ESA riportano circa 700. Il suo diametro apparente è di circa 25 primi d'arco e il suo anello principale misura circa due anni luce. Fu scoperta da Karl Ludwig Harding, probabilmente prima del 1824.
 

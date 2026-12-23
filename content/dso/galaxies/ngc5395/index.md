@@ -19,6 +19,18 @@ filters:
     subs: "—"
     integration: "4h 00m"
 
+objects:
+  - name: "NGC 5395"
+    wikidata: "Q6588432"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_5395"
+  - name: "NGC 5394"
+    wikidata: "Q1119297"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_5394"
+sources:
+  - name: "Wikipedia (NGC 5395)"
+    url: "https://en.wikipedia.org/wiki/NGC_5395"
+  - name: "Wikipedia (NGC 5394)"
+    url: "https://en.wikipedia.org/wiki/NGC_5394"
 ---
 This image captures Arp 84, an interacting galaxy pair commonly known as the Heron Galaxy. The larger, face-on spiral is NGC 5395, which exhibits a bright core and tightly wound dusty spiral arms. It is gravitationally interacting with its smaller companion, NGC 5394, which features prominent tidal tail structures extending away from the main pair. This galactic dance, located approximately 160 million light-years away in the constellation Canes Venatici, triggers intense star formation visible as blue-tinted regions along the outer spiral arms. Several distant background galaxies are also visible scattered across the field.
 

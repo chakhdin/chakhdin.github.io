@@ -24,6 +24,15 @@ filters:
   - name: "B"
     subs: "10 x 180s"
     integration: "30m"
+objects:
+  - name: "Sh2-115"
+    wikidata: "Q3958757"
+    wikipedia: "https://en.wikipedia.org/wiki/Sh_2-115"
+  - name: "Sh2-116"
+    wikidata: "Q3958758"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Sh_2-115"
 ---
 This deep wide-field exposure showcases Sh2-115, a prominent but faint emission nebula located in the constellation Cygnus. The field is incredibly rich in glowing hydrogen gas, featuring intricate networks of cosmic dust and faint Lynds Bright Nebulae (LBNs) spanning across the background. 
 

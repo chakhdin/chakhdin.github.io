@@ -21,6 +21,15 @@ filters:
   - name: "B"
     subs: "10 x 180s"
     integration: "30m"
+objects:
+  - name: "NGC 1851"
+    wikidata: "Q85781211"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_1851"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_1851"
+  - name: "NASA"
+    url: "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-73/"
 ---
 NGC 1851 è un ammasso globulare nella costellazione della Colomba, a circa 39.500 anni luce. Ha un diametro apparente di circa 11 primi d'arco e una magnitudine apparente di circa 7,3. Fu scoperto da James Dunlop nel 1826. Il nucleo è molto compatto, con un alone di stelle che si estende ben oltre, e la lunga focale risolve le regioni esterne in singole stelle.
 

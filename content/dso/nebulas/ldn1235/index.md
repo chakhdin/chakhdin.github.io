@@ -15,6 +15,18 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "57 x 600s"
     integration: "9h 30m"
+objects:
+  - name: "LDN 1235"
+    wikidata: "Q89211500"
+sources:
+  - name: "Szilágyi et al. 2021"
+    url: "https://arxiv.org/pdf/2105.10039"
+  - name: "Wikipedia (Van den Bergh Catalog)"
+    url: "https://en.wikipedia.org/wiki/Van_den_Bergh_Catalog"
+  - name: "Lynds 1962 (VizieR VII/7A)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/7A/ldn&LDN=1235&-out.all"
+  - name: "Lynds 1965 (VizieR VII/9)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/9/catalog&Seq=535&-out.all"
 ---
 This deep exposure captures LDN 1235, famously known as the Shark Nebula, located in the constellation Cepheus. This large, dark molecular cloud complex is part of a vast region of galactic cirrus—faint, dusty material illuminated by the integrated starlight of the Milky Way. Its dense, light-absorbing dust creates the distinct shape of a shark's head and body seemingly cruising through the cosmic ocean.
 

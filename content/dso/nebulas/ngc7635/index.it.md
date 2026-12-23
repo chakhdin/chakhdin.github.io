@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "34 x 600s"
     integration: "5h 40m"
+objects:
+  - name: "NGC 7635 (Bubble Nebula)"
+    wikidata: "Q725471"
+    wikipedia: "https://en.wikipedia.org/wiki/Bubble_Nebula"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Bubble_Nebula"
 ---
 Questa immagine mette in risalto NGC 7635, nota come la Nebulosa Bolla (Bubble Nebula), situata nella costellazione di Cassiopea. La delicata sfera luminosa è in realtà una cavità scavata nella nube molecolare circostante dagli intensi venti stellari e dalle radiazioni di una massiccia e calda stella centrale (BD+60°2522). La violenta interazione tra la bolla in espansione e il materiale circostante più denso crea i bordi netti e luminosi visibili in questa profonda ripresa.
 

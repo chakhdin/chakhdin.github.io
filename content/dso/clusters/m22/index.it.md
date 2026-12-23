@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-Pro)"
     subs: "74 x 300s"
     integration: "6h 10m"
+objects:
+  - name: "M22"
+    wikidata: "Q11392"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_22"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Messier_22"
 ---
 Questa immagine presenta M22, il Grande Ammasso del Sagittario, uno degli ammassi globulari più vicini alla Terra, a una distanza di circa 10.600 anni luce. Scoperto nel 1665 da Abraham Ihle, fu uno dei primissimi ammassi globulari mai registrati ed è tra i più luminosi dell'intero cielo.
 

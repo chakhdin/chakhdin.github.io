@@ -33,6 +33,13 @@ filters:
   - name: "B"
     subs: "9 x 300s"
     integration: "45m"
+objects:
+  - name: "IC 1805 (Heart Nebula)"
+    wikidata: "Q33586"
+    wikipedia: "https://en.wikipedia.org/wiki/Heart_Nebula"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Heart_Nebula"
 ---
 Questa spettacolare immagine presenta IC 1805, famosa come la Nebulosa Cuore, ripresa utilizzando filtri a banda stretta ed elaborata nella classica tavolozza dei colori del Telescopio Spaziale Hubble (SHO). Situata a circa 7.500 anni luce di distanza nella costellazione di Cassiopea, questa massiccia nebulosa a emissione è scolpita dagli intensi venti stellari e dalle radiazioni ultraviolette del giovane ammasso stellare aperto centrale, noto come Melotte 15.
 

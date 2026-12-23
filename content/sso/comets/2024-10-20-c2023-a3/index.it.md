@@ -15,6 +15,13 @@ filters:
   - name: "Colore (OSC)"
     subs: "fotogrammi sommati"
     integration: "somma allineata sulla cometa"
+objects:
+  - name: "C/2023 A3 (Tsuchinshan-ATLAS)"
+    wikidata: "Q116946460"
+    wikipedia: "https://en.wikipedia.org/wiki/Comet_Tsuchinshan%E2%80%93ATLAS"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Comet_Tsuchinshan%E2%80%93ATLAS"
 ---
 La cometa C/2023 A3 (Tsuchinshan–ATLAS) pochi giorni dopo il massimo avvicinamento alla Terra: una chioma compatta e verde, dovuta alla luminescenza del carbonio biatomico, trascina attraverso il campo un'ampia e luminosa coda di polvere.
 

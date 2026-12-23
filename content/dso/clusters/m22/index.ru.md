@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-Pro)"
     subs: "74 x 300s"
     integration: "6h 10m"
+objects:
+  - name: "M22"
+    wikidata: "Q11392"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_22"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Messier_22"
 ---
 На этом снимке представлено M22, Большое скопление Стрельца — одно из ближайших к Земле шаровых скоплений, удалённое примерно на 10 600 световых лет. Открытое Абрахамом Иле в 1665 году, оно стало одним из самых первых известных шаровых скоплений и входит в число ярчайших на всем небе.
 

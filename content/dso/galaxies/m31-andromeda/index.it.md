@@ -30,6 +30,13 @@ filters:
   - name: "Ha (7nm)"
     subs: "34 x 600s"
     integration: "5h 40m"
+objects:
+  - name: "M31"
+    wikidata: "Q2469"
+    wikipedia: "https://en.wikipedia.org/wiki/Andromeda_Galaxy"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Andromeda_Galaxy"
 ---
 Questa profonda esposizione di M31, la Galassia di Andromeda, rivela i dettagli intricati della nostra grande vicina galattica. L'inclusione di quasi 6 ore di dati in banda H-alfa evidenzia le vivaci regioni rosse di formazione stellare sparse lungo i vasti bracci a spirale della galassia. L'immagine mostra chiaramente anche le due galassie satelliti di Andromeda: la compatta galassia ellittica M32, situata vicino al luminoso nucleo galattico, e la più grande galassia nana ellittica M110, situata più in basso. Le scure e ampie bande di polvere sono ben definite, creando un bellissimo contrasto con il bagliore stellare del disco galattico.
 

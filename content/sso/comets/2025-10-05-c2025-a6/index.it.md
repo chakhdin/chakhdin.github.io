@@ -15,6 +15,18 @@ filters:
   - name: "Colore (OSC)"
     subs: "fotogrammi sommati"
     integration: "somma allineata sulla cometa"
+objects:
+  - name: "C/2025 A6 (Lemmon)"
+    wikidata: "Q135957518"
+    wikipedia: "https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)"
+  - name: "NGC 3184"
+    wikidata: "Q829301"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_3184"
+sources:
+  - name: "Wikipedia (C/2025 A6)"
+    url: "https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)"
+  - name: "Wikipedia (NGC 3184)"
+    url: "https://en.wikipedia.org/wiki/NGC_3184"
 ---
 La cometa C/2025 A6 (Lemmon) con una vivida chioma verde e una lunga coda ionica dalla fine struttura filamentosa, con la galassia a spirale NGC 3184 nello stesso campo.
 

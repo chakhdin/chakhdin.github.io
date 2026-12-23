@@ -29,6 +29,19 @@ filters:
   - name: "B"
     subs: "22 x 300s"
     integration: "1h 50m"
+objects:
+  - name: "NGC 1291"
+    wikidata: "Q579530"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_1291"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_1291"
+  - name: "NASA (GALEX)"
+    url: "https://science.nasa.gov/photojournal/ngc-1291/"
+  - name: "NASA (Spitzer)"
+    url: "https://science.nasa.gov/photojournal/ring-of-stellar-fire/"
+  - name: "de Vaucouleurs Atlas of Galaxies"
+    url: "https://kudzu.astr.ua.edu/devatlas/NGC_1291______B___________.html"
 ---
 NGC 1291 is a barred lenticular galaxy, classified (R₁)SB(l)0/a, in the constellation Eridanus. NASA and Wikipedia give its distance as about 33 million light-years; the estimates collected in SIMBAD range from about 28 to 37 million. James Dunlop discovered it in 1826. John Herschel catalogued it again in 1836 without realising it was the same object, so it also carries the number NGC 1269.
 

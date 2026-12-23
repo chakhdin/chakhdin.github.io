@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "22 x 600s"
     integration: "3h 40m"
+objects:
+  - name: "NGC 6946"
+    wikidata: "Q671210"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_6946"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_6946"
 ---
 Questa profonda esposizione riprende NGC 6946, una spettacolare galassia a spirale vista di faccia situata al confine tra le costellazioni del Cefeo e del Cigno. Conosciuta come la "Galassia Fuochi d'Artificio" per l'eccezionale numero di supernove osservate al suo interno, si caratterizza per un luminoso nucleo centrale dorato e intricate bande di polvere scura.
 

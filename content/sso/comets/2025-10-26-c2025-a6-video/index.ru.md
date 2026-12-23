@@ -19,6 +19,13 @@ filters:
   - name: "Цвет (OSC)"
     subs: "1 видео"
     integration: "одна съёмка"
+objects:
+  - name: "C/2025 A6 (Lemmon)"
+    wikidata: "Q135957518"
+    wikipedia: "https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)"
 ---
 Короткий таймлапс кометы C/2025 A6 (Леммон) на фоне звёзд.
 

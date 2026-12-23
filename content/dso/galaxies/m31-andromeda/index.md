@@ -30,6 +30,13 @@ filters:
   - name: "Ha (7nm)"
     subs: "34 x 600s"
     integration: "5h 40m"
+objects:
+  - name: "M31"
+    wikidata: "Q2469"
+    wikipedia: "https://en.wikipedia.org/wiki/Andromeda_Galaxy"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Andromeda_Galaxy"
 ---
 This deep exposure of M31, the Andromeda Galaxy, reveals the intricate details of our closest large galactic neighbor. The inclusion of nearly 6 hours of Hydrogen-alpha data highlights the vivid red star-forming regions scattered throughout the galaxy's sprawling spiral arms. The image also prominently features Andromeda's two satellite galaxies: the compact elliptical galaxy M32, situated close to the bright galactic core, and the larger dwarf elliptical galaxy M110, located further below. The dark, sweeping dust lanes are highly defined, contrasting beautifully against the stellar glow of the galactic disk.
 

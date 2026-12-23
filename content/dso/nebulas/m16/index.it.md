@@ -15,6 +15,15 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "28 x 600s"
     integration: "4h 40m"
+objects:
+  - name: "M16 (Eagle Nebula)"
+    wikidata: "Q11349"
+    wikipedia: "https://en.wikipedia.org/wiki/Eagle_Nebula"
+sources:
+  - name: "Wikipedia (Eagle Nebula)"
+    url: "https://en.wikipedia.org/wiki/Eagle_Nebula"
+  - name: "Wikipedia (Pillars of Creation)"
+    url: "https://en.wikipedia.org/wiki/Pillars_of_Creation"
 ---
 Questa immagine mostra M16, la Nebulosa Aquila, una vasta nebulosa a emissione e regione H II situata nella costellazione del Serpente. Nel cuore della nebulosa si trovano i famosi "Pilastri della Creazione", imponenti colonne di polvere interstellare e gas che fungono da vivai attivi per la formazione stellare. L'intensa radiazione ultravioletta proveniente dall'ammasso aperto di stelle giovani e massicce illumina il gas idrogeno circostante, scavando la cavità e creando il vibrante bagliore rosso.
 

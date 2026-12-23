@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "25 x 600s"
     integration: "4h 10m"
+objects:
+  - name: "NGC 6781"
+    wikidata: "Q949322"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_6781"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_6781"
 ---
 This image captures NGC 6781, widely known as the Snowglobe Nebula, a beautiful planetary nebula located in the constellation Aquila. The bubble-like structure is formed by the outer layers of a dying sun-like star being cast off into space. The intense ultraviolet radiation from the exposed white dwarf core illuminates the expanding gas, creating the distinct color separation seen here: a hot, glowing blue center dominated by ionized oxygen (OIII) and a cooler, delicate red outer shell composed primarily of hydrogen (H-alpha).
 

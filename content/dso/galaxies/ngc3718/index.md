@@ -18,6 +18,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "49 x 600s"
     integration: "8h 10m"
+objects:
+  - name: "NGC 3718"
+    wikidata: "Q1106087"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_3718"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_3718"
 ---
 This deep exposure features NGC 3718 (Arp 214), a highly peculiar spiral galaxy located in the constellation Ursa Major. Its most striking feature is the thick, dark dust lane that violently twists across its bright central core, a result of strong gravitational interactions. These same tidal forces have drawn out faint, sweeping gaseous tails that give the galaxy its distinct "S" shape. 
 

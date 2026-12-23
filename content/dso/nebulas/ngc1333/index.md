@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "97 x 300s"
     integration: "8h 05m"
+objects:
+  - name: "NGC 1333"
+    wikidata: "Q726723"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_1333"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_1333"
 ---
 This image shows NGC 1333, a reflection nebula in the constellation Perseus, discovered by Eduard Schönfeld in 1855. It lies in the Perseus molecular cloud, at a distance usually given as about 1,000 light-years (published values range from roughly 960 to 1,140 light-years). The blue glow at upper left is starlight scattered by dust; next to it, the dark cloud LDN 1450 (also catalogued as Barnard 205) blocks the light of the stars behind it.
 

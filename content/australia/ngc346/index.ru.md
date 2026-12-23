@@ -24,6 +24,19 @@ filters:
   - name: "B"
     subs: "10 x 120s"
     integration: "20m"
+objects:
+  - name: "NGC 346"
+    wikidata: "Q1036219"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_346"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_346"
+  - name: "NASA (Webb image)"
+    url: "https://science.nasa.gov/missions/webb/nasas-webb-captures-an-ethereal-view-of-ngc-346/"
+  - name: "NASA (Webb disks)"
+    url: "https://science.nasa.gov/missions/webb/nasas-webb-finds-planet-forming-disks-lived-longer-in-early-universe/"
+  - name: "Geist et al. 2022"
+    url: "https://arxiv.org/abs/2205.05147"
 ---
 NGC 346 — молодое рассеянное скопление с ассоциированной туманностью в созвездии Тукана, на расстоянии около 200 000 световых лет. Оно находится возле центра N66, самой яркой области H II в Малом Магеллановом Облаке, галактике-спутнике Млечного Пути. Десятки его звёзд — горячие массивные звёзды спектрального класса O (в разных исследованиях их насчитывают от 20 до 50 в зависимости от охваченной области), и их излучение ионизирует окружающий водород. Скопление открыл Джеймс Данлоп в 1826 году.
 

@@ -18,6 +18,15 @@ filters:
   - name: "L-eXtreme"
     subs: "33 x 900s"
     integration: "8h 15m"
+objects:
+  - name: "LDN 1217"
+    wikidata: "Q87191137"
+  - name: "PK 111+11.1"
+sources:
+  - name: "NASA APOD"
+    url: "https://science.nasa.gov/image-article/apod-2022-november-15-wolfs-cave-nebula"
+  - name: "Wikipedia (Barnard 175)"
+    url: "https://en.wikipedia.org/wiki/Barnard_175"
 ---
 На этой глубокой экспозиции запечатлён увлекательный регион вокруг тёмной туманности LDN 1217 в созвездии Цефея. Длинная пылевая нить закрывает фоновые звезды и заканчивается поразительной голубой отражательной туманностью vdB 152 (также известной как Волчья Пещера), где пыль освещается горячей близлежащей звездой.
 

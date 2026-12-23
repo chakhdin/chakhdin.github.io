@@ -15,6 +15,13 @@ filters:
   - name: "Color (OSC)"
     subs: "stacked frames"
     integration: "comet-aligned stack"
+objects:
+  - name: "C/2025 R2 (SWAN)"
+    wikidata: "Q136290514"
+    wikipedia: "https://en.wikipedia.org/wiki/C/2025_R2_(SWAN)"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/C/2025_R2_(SWAN)"
 ---
 Comet C/2025 R2 (SWAN) shows a large, luminous green coma with a faint tail stretching sideways across a rich star field; a small group of galaxies sits upper left.
 

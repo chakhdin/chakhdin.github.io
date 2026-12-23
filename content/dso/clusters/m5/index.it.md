@@ -57,6 +57,13 @@ versions:
       - name: "B"
         subs: "31 x 300s"
         integration: "2h 35m"
+objects:
+  - name: "M5"
+    wikidata: "Q11217"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_5"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Messier_5"
 ---
 Questa immagine presenta M5, uno spettacolare ammasso globulare nella costellazione del Serpente, situato a circa 24.500 anni luce di distanza. Con un diametro di circa 160 anni luce, è uno degli ammassi globulari più grandi conosciuti e, con un'età stimata di oltre 10 miliardi di anni, è anche uno degli oggetti più antichi della nostra galassia. Fu scoperto da Gottfried Kirch nel 1702.
 

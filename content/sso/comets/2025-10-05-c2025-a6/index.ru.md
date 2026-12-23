@@ -15,6 +15,18 @@ filters:
   - name: "Цвет (OSC)"
     subs: "сложенные кадры"
     integration: "стек с выравниванием по комете"
+objects:
+  - name: "C/2025 A6 (Lemmon)"
+    wikidata: "Q135957518"
+    wikipedia: "https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)"
+  - name: "NGC 3184"
+    wikidata: "Q829301"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_3184"
+sources:
+  - name: "Wikipedia (C/2025 A6)"
+    url: "https://en.wikipedia.org/wiki/C/2025_A6_(Lemmon)"
+  - name: "Wikipedia (NGC 3184)"
+    url: "https://en.wikipedia.org/wiki/NGC_3184"
 ---
 Комета C/2025 A6 (Леммон) с ярко-зелёной комой и длинным ионным хвостом тонкой волокнистой структуры; в том же поле — спиральная галактика NGC 3184.
 

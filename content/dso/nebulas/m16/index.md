@@ -15,6 +15,15 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "28 x 600s"
     integration: "4h 40m"
+objects:
+  - name: "M16 (Eagle Nebula)"
+    wikidata: "Q11349"
+    wikipedia: "https://en.wikipedia.org/wiki/Eagle_Nebula"
+sources:
+  - name: "Wikipedia (Eagle Nebula)"
+    url: "https://en.wikipedia.org/wiki/Eagle_Nebula"
+  - name: "Wikipedia (Pillars of Creation)"
+    url: "https://en.wikipedia.org/wiki/Pillars_of_Creation"
 ---
 This image showcases M16, the Eagle Nebula, a vast emission nebula and H II region located in the constellation Serpens. At the heart of the nebula lie the famous "Pillars of Creation," towering columns of interstellar dust and gas that serve as active star-forming nurseries. The intense ultraviolet radiation from the open cluster of young, massive stars illuminates the surrounding hydrogen gas, carving out the cavity and creating the vibrant red glow. 
 

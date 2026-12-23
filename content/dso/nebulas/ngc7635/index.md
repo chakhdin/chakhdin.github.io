@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "34 x 600s"
     integration: "5h 40m"
+objects:
+  - name: "NGC 7635 (Bubble Nebula)"
+    wikidata: "Q725471"
+    wikipedia: "https://en.wikipedia.org/wiki/Bubble_Nebula"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Bubble_Nebula"
 ---
 This image highlights NGC 7635, famously known as the Bubble Nebula, located in the constellation Cassiopeia. The delicate, glowing sphere is actually a cavity blown out of the surrounding molecular cloud by the intense stellar winds and radiation from a massive, hot central star (BD+60°2522). The fierce interaction between the expanding bubble and the denser surrounding material creates the sharp, luminous edges visible in this deep capture.
 

@@ -24,6 +24,13 @@ filters:
   - name: "B"
     subs: "9 x 300s"
     integration: "45m"
+objects:
+  - name: "IC 1848 (Soul Nebula)"
+    wikidata: "Q1196507"
+    wikipedia: "https://en.wikipedia.org/wiki/Westerhout_5"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Westerhout_5"
 ---
 Questa immagine cattura IC 1848, popolarmente conosciuta come la Nebulosa Anima (Soul Nebula), situata a circa 6.500 anni luce di distanza nella costellazione di Cassiopea. Insieme alla sua vicina, la Nebulosa Cuore, forma un enorme complesso di formazione stellare nel braccio a spirale di Perseo della nostra galassia. 
 

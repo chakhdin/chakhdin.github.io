@@ -30,6 +30,15 @@ filters:
   - name: "Ha"
     subs: "19 x 1200s"
     integration: "6h 20m"
+objects:
+  - name: "NGC 7793"
+    wikidata: "Q176211"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_7793"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_7793"
+  - name: "ESO"
+    url: "https://www.eso.org/public/news/eso0914/"
 ---
 NGC 7793 is a spiral galaxy in the southern constellation Sculptor and one of the five brightest galaxies of the Sculptor Group. Its distance is given as about 12.2 million light-years by Wikipedia and about 12.5 million by ESO. The Scottish astronomer James Dunlop discovered it on 14 July 1826.
 

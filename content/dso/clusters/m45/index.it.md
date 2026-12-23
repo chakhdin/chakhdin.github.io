@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-Pro)"
     subs: "87 x 300s"
     integration: "7h 15m"
+objects:
+  - name: "M45"
+    wikidata: "Q13423"
+    wikipedia: "https://en.wikipedia.org/wiki/Pleiades"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Pleiades"
 ---
 Questa immagine cattura M45, le Pleiadi, note anche come le Sette Sorelle, uno degli ammassi stellari aperti più vicini e riconoscibili del cielo. Situato a circa 440 anni luce di distanza nella costellazione del Toro, questo gruppo di stelle blu, calde e giovani si è formato solo circa 100 milioni di anni fa, il che lo rende un vero neonato su scala cosmica.
 

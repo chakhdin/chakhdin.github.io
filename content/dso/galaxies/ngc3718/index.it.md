@@ -18,6 +18,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "49 x 600s"
     integration: "8h 10m"
+objects:
+  - name: "NGC 3718"
+    wikidata: "Q1106087"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_3718"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_3718"
 ---
 Questa profonda esposizione presenta NGC 3718 (Arp 214), una galassia a spirale altamente peculiare situata nella costellazione dell'Orsa Maggiore. La sua caratteristica più sorprendente è la spessa e scura banda di polvere che si torce violentemente attraverso il suo luminoso nucleo centrale, risultato di forti interazioni gravitazionali. Queste stesse forze di marea hanno estratto deboli e ampie code gassose che conferiscono alla galassia la sua distinta forma a "S". 
 

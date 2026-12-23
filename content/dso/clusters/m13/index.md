@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-Pro)"
     subs: "3 x 120s"
     integration: "6m"
+objects:
+  - name: "M13"
+    wikidata: "Q11312"
+    wikipedia: "https://en.wikipedia.org/wiki/Messier_13"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Messier_13"
 ---
 This image captures M13, the Great Globular Cluster in Hercules, one of the brightest and best-known globular clusters visible from the northern hemisphere. Lying roughly 22,000 light-years away, this tightly bound sphere of several hundred thousand stars spans about 145 light-years and is among the oldest structures in our galaxy, with an age of over 11 billion years.
 

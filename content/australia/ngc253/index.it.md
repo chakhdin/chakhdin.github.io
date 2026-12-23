@@ -27,6 +27,13 @@ filters:
   - name: "Ha"
     subs: "8 x 1200s"
     integration: "2h 40m"
+objects:
+  - name: "NGC 253 (Sculptor Galaxy)"
+    wikidata: "Q487221"
+    wikipedia: "https://en.wikipedia.org/wiki/Sculptor_Galaxy"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Sculptor_Galaxy"
 ---
 NGC 253, la Galassia dello Scultore, è nota anche come Moneta d'Argento ed è catalogata come Caldwell 65. È la galassia più luminosa del Gruppo dello Scultore, a circa 11 milioni di anni luce, con un diametro di circa 120.000 anni luce misurato all'isofota D27. Fu scoperta da Caroline Herschel nel 1783 durante una ricerca di comete. La vediamo fortemente inclinata, e per questo le sue bande di polvere risaltano contro il disco luminoso.
 

@@ -29,6 +29,19 @@ filters:
   - name: "B"
     subs: "22 x 300s"
     integration: "1h 50m"
+objects:
+  - name: "NGC 1291"
+    wikidata: "Q579530"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_1291"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_1291"
+  - name: "NASA (GALEX)"
+    url: "https://science.nasa.gov/photojournal/ngc-1291/"
+  - name: "NASA (Spitzer)"
+    url: "https://science.nasa.gov/photojournal/ring-of-stellar-fire/"
+  - name: "de Vaucouleurs Atlas of Galaxies"
+    url: "https://kudzu.astr.ua.edu/devatlas/NGC_1291______B___________.html"
 ---
 NGC 1291 — линзовидная галактика с перемычкой, тип (R₁)SB(l)0/a, в созвездии Эридан. По данным NASA и Википедии, расстояние до неё около 33 миллионов световых лет; оценки, собранные в SIMBAD, — примерно от 28 до 37 миллионов. Её открыл Джеймс Данлоп в 1826 году. Джон Гершель в 1836 году внёс её в каталог повторно, не заметив, что это тот же объект, поэтому у неё есть и второй номер — NGC 1269.
 

@@ -24,6 +24,19 @@ filters:
   - name: "B"
     subs: "10 x 120s"
     integration: "20m"
+objects:
+  - name: "NGC 346"
+    wikidata: "Q1036219"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_346"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_346"
+  - name: "NASA (Webb image)"
+    url: "https://science.nasa.gov/missions/webb/nasas-webb-captures-an-ethereal-view-of-ngc-346/"
+  - name: "NASA (Webb disks)"
+    url: "https://science.nasa.gov/missions/webb/nasas-webb-finds-planet-forming-disks-lived-longer-in-early-universe/"
+  - name: "Geist et al. 2022"
+    url: "https://arxiv.org/abs/2205.05147"
 ---
 NGC 346 è un giovane ammasso aperto con una nebulosa associata, nella costellazione del Tucano, a circa 200.000 anni luce. Si trova vicino al centro di N66, la regione H II più luminosa della Piccola Nube di Magellano, una galassia satellite della Via Lattea. Decine delle sue stelle sono stelle calde e massicce di tipo spettrale O (gli studi ne contano tra circa 20 e 50, secondo l'area considerata), e la loro radiazione ionizza l'idrogeno circostante. Fu scoperto da James Dunlop nel 1826.
 

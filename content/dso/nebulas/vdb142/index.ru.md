@@ -15,6 +15,13 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "32 x 600s"
     integration: "5h 20m"
+objects:
+  - name: "vdB 142 (Elephant's Trunk Nebula, IC 1396A)"
+    wikidata: "Q1050934"
+    wikipedia: "https://en.wikipedia.org/wiki/Elephant%27s_Trunk_Nebula"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Elephant%27s_Trunk_Nebula"
 ---
 На этом глубоком снимке запечатлена vdB 142, широко известная как туманность Слоновий Хобот, расположенная в созвездии Цефея. Это скопление плотного межзвёздного газа и пыли, погруженное в гораздо более обширную область ионизованного газа IC 1396. Тёмная, извилистая колонна является активной областью звездообразования, защищающей новорождённые звезды внутри от суровой окружающей среды. 
 

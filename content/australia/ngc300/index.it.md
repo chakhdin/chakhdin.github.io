@@ -27,6 +27,13 @@ filters:
   - name: "Ha"
     subs: "47 x 1200s"
     integration: "15h 40m"
+objects:
+  - name: "NGC 300"
+    wikidata: "Q490599"
+    wikipedia: "https://en.wikipedia.org/wiki/NGC_300"
+sources:
+  - name: "Wikipedia"
+    url: "https://en.wikipedia.org/wiki/NGC_300"
 ---
 NGC 300 è una galassia a spirale di tipo tardo (SA(s)d) nella costellazione dello Scultore, a circa 6 milioni di anni luce. È nota anche come Girandola dello Scultore ed è catalogata come Caldwell 70. Le sue dimensioni apparenti sono circa 22 per 15,5 primi d'arco e i suoi bracci sono poco avvolti. Fu scoperta da James Dunlop nel 1826.
 
