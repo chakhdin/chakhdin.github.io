@@ -16,7 +16,7 @@
 <a href="{{ $hero.RelPermalink }}" class="group relative block -mx-4 md:mx-0 mb-10 md:mb-14 md:rounded-3xl overflow-hidden border-y md:border border-gray-800 shadow-2xl bg-black">
     <picture>
         <source media="(min-width: 768px)" srcset="{{ $wide.RelPermalink }}" width="{{ $wide.Width }}" height="{{ $wide.Height }}">
-        <img src="{{ $narrow.RelPermalink }}" srcset="{{ $narrow.RelPermalink }} 800w, {{ $narrow2x.RelPermalink }} 1200w" sizes="100vw" width="{{ $narrow.Width }}" height="{{ $narrow.Height }}" alt="{{ $hero.Title }}" fetchpriority="high" class="w-full aspect-[4/3] md:aspect-[5/2] object-cover group-hover:scale-[1.02] transition duration-700 ease-out">
+        <img src="{{ $narrow.RelPermalink }}" srcset="{{ $narrow.RelPermalink }} 800w, {{ $narrow2x.RelPermalink }} 1200w" sizes="100vw" width="{{ $narrow.Width }}" height="{{ $narrow.Height }}" alt="{{ $hero.Title }}" style="background-color: {{ partial "average-colour.html" $narrow }};" fetchpriority="high" class="w-full aspect-[4/3] md:aspect-[5/2] object-cover group-hover:scale-[1.02] transition duration-700 ease-out">
     </picture>
     <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent px-5 pt-16 pb-5 md:px-8 md:pb-7">
         <div class="text-xs md:text-sm text-blue-300 uppercase tracking-widest font-semibold">{{ i18n "hero_latest" }}</div>
@@ -57,7 +57,7 @@
             {{ $image := .Resources.GetMatch .Params.featured_image }}
             {{ if $image }}
                 {{ $thumb := $image.Fill "800x500 Center webp q80" }}
-                <img src="{{ $thumb.RelPermalink }}" alt="{{ .Title }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" class="w-full h-56 md:h-48 lg:h-64 object-cover">
+                <img src="{{ $thumb.RelPermalink }}" alt="{{ .Title }}" style="background-color: {{ partial "average-colour.html" $thumb }};" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" class="w-full h-56 md:h-48 lg:h-64 object-cover">
             {{ else if hugo.IsProduction }}
                 <div class="w-full h-80 bg-gray-700"></div>
             {{ else }}
@@ -87,7 +87,7 @@
                     {{ $image := .Resources.GetMatch .Params.featured_image }}
                     {{ if $image }}
                         {{ $thumb := $image.Fill "800x500 Center webp q80" }}
-                        <img src="{{ $thumb.RelPermalink }}" alt="" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-700 ease-out">
+                        <img src="{{ $thumb.RelPermalink }}" alt="" style="background-color: {{ partial "average-colour.html" $thumb }};" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition duration-700 ease-out">
                     {{ end }}
                 </div>
                 <div class="p-4">

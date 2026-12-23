@@ -149,7 +149,7 @@
                 {{ $zoom := "" }}
                 {{ with index (hugo.Data.full_images | default dict) (printf "%s/%s" (replace $.File.Dir "\\" "/" | strings.TrimSuffix "/") ($v.data.image | default $.Params.featured_image)) }}{{ $zoom = printf "%s/%s" site.Params.videoBaseURL . }}{{ end }}
                 {{ with $v.image }}
-                <img id="hero-{{ $v.id }}" {{ with $zoom }}data-zoom="{{ . }}"{{ end }} class="hero-image w-auto min-w-0 object-contain" tabindex="0" role="button" aria-haspopup="dialog" {{ if $multi }}data-version="{{ $v.id }}"{{ end }} {{ if $i }}hidden loading="lazy"{{ else }}fetchpriority="high"{{ end }} src="{{ .RelPermalink }}" {{ with $v.srcset }}srcset="{{ . }}" sizes="(min-width: 1200px) 1120px, 100vw"{{ end }} width="{{ .Width }}" height="{{ .Height }}" alt="{{ $alt }}{{ with $v.label }} ({{ . }}){{ end }}" style="aspect-ratio: {{ .Width }} / {{ .Height }}; max-width: {{ .Width }}px; max-height: min(85vh, {{ .Height }}px);">
+                <img id="hero-{{ $v.id }}" {{ with $zoom }}data-zoom="{{ . }}"{{ end }} class="hero-image w-auto min-w-0 object-contain" tabindex="0" role="button" aria-haspopup="dialog" {{ if $multi }}data-version="{{ $v.id }}"{{ end }} {{ if $i }}hidden loading="lazy"{{ else }}fetchpriority="high"{{ end }} src="{{ .RelPermalink }}" {{ with $v.srcset }}srcset="{{ . }}" sizes="(min-width: 1200px) 1120px, 100vw"{{ end }} width="{{ .Width }}" height="{{ .Height }}" alt="{{ $alt }}{{ with $v.label }} ({{ . }}){{ end }}" style="aspect-ratio: {{ .Width }} / {{ .Height }}; max-width: {{ .Width }}px; max-height: min(85vh, {{ .Height }}px); background-color: {{ partial "average-colour.html" . }};">
                 {{ end }}
             {{ end }}
             {{ end }}
@@ -293,7 +293,7 @@
                 <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
                     {{ range . }}
                     <figure class="m-0">
-                        <img class="detail-image w-full aspect-square object-cover rounded-xl border border-gray-800 hover:border-blue-500/60 transition cursor-zoom-in" tabindex="0" role="button" aria-haspopup="dialog" loading="lazy" src="{{ .thumb.RelPermalink }}" width="{{ .thumb.Width }}" height="{{ .thumb.Height }}" data-full="{{ .full.RelPermalink }}" {{ with .zoom }}data-zoom="{{ . }}"{{ end }} {{ with .caption }}data-caption="{{ . }}"{{ end }} alt="{{ $.Title }}{{ with .caption }}: {{ . }}{{ end }}">
+                        <img class="detail-image w-full aspect-square object-cover rounded-xl border border-gray-800 hover:border-blue-500/60 transition cursor-zoom-in" tabindex="0" role="button" aria-haspopup="dialog" loading="lazy" src="{{ .thumb.RelPermalink }}" style="background-color: {{ partial "average-colour.html" .thumb }};" width="{{ .thumb.Width }}" height="{{ .thumb.Height }}" data-full="{{ .full.RelPermalink }}" {{ with .zoom }}data-zoom="{{ . }}"{{ end }} {{ with .caption }}data-caption="{{ . }}"{{ end }} alt="{{ $.Title }}{{ with .caption }}: {{ . }}{{ end }}">
                         {{ with .caption }}<figcaption class="mt-2 text-sm text-gray-300 leading-snug">{{ . }}</figcaption>{{ end }}
                     </figure>
                     {{ end }}
@@ -346,7 +346,7 @@
                     {{ with .Resources.GetMatch .Params.featured_image }}
                     {{ $thumb := .Fill "800x500 Center webp q80" }}
                     {{ $small := .Fill "480x300 Center webp q80" }}
-                    <img src="{{ $thumb.RelPermalink }}" srcset="{{ $small.RelPermalink }} 480w, {{ $thumb.RelPermalink }} 800w" sizes="(min-width: 1024px) 270px, 50vw" alt="" loading="lazy" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" class="w-full h-full object-cover group-hover:scale-105 transition duration-700 ease-out">
+                    <img src="{{ $thumb.RelPermalink }}" srcset="{{ $small.RelPermalink }} 480w, {{ $thumb.RelPermalink }} 800w" sizes="(min-width: 1024px) 270px, 50vw" alt="" style="background-color: {{ partial "average-colour.html" $thumb }};" loading="lazy" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" class="w-full h-full object-cover group-hover:scale-105 transition duration-700 ease-out">
                     {{ end }}
                 </div>
                 <div class="p-3 md:p-4">

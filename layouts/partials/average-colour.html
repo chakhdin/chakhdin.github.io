@@ -1,0 +1,2 @@
+{{/* Average colour of an image (its 1x1 px resize), shown as the background while the image loads. */}}
+{{ return index (.Resize "1x1 png").Colors 0 }}

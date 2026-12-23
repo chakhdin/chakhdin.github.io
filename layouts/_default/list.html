@@ -86,7 +86,7 @@
                         {{ $anchor = "Bottom" }}
                     {{ end }}
                     {{ $thumb := $src.Fill (printf "800x500 %s webp q80" $anchor) }}
-                    <img src="{{ $thumb.RelPermalink }}" alt="" loading="{{ if lt $i 3 }}eager{{ else }}lazy{{ end }}" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    <img src="{{ $thumb.RelPermalink }}" alt="" style="background-color: {{ partial "average-colour.html" $thumb }};" loading="{{ if lt $i 3 }}eager{{ else }}lazy{{ end }}" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
                 {{ end }}
             </div>
             <div class="p-4 sm:p-6">
