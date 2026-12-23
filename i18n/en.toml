@@ -134,3 +134,8 @@ other = "astrophotography gallery"
 other = "astrophotography gear"
 [seo_facts]
 other = "{{ .Obj }} astrophoto: {{ with .Exposure }}{{ . }} with {{ else }}taken with {{ end }}{{ .Scope }}{{ with .Camera }} and {{ . }}{{ end }}."
+[nights]
+one = "{{ .Count }} night"
+other = "{{ .Count }} nights"
+[all_dates]
+other = "All dates"

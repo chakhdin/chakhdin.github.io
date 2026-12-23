@@ -164,3 +164,10 @@ other = "галерея астрофото"
 other = "оборудование для астрофото"
 [seo_facts]
 other = "{{ .Obj }}, астрофото: {{ with .Exposure }}{{ . }}, {{ end }}{{ .Scope }}{{ with .Camera }} и {{ . }}{{ end }}."
+[nights]
+one = "{{ .Count }} ночь"
+few = "{{ .Count }} ночи"
+many = "{{ .Count }} ночей"
+other = "{{ .Count }} ночи"
+[all_dates]
+other = "Все даты"

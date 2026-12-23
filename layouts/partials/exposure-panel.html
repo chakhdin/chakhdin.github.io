@@ -1,37 +1,43 @@
 {{/* Technical details for one capture: a page's own params, or one entry of its "versions" list. */}}
+{{ if or .total_exposure .mosaic_panels .focal_length }}
+<div class="grid grid-cols-[repeat(auto-fit,minmax(9rem,1fr))] lg:grid-cols-1 gap-4">
 {{ with .total_exposure }}
-<div class="bg-blue-900/20 rounded-2xl p-6 border border-blue-500/30">
+<div class="bg-blue-900/20 rounded-2xl p-4 sm:p-6 border border-blue-500/30{{ if gt (len (string .)) 12 }} col-span-full{{ end }}">
     <div class="text-xs text-blue-400 uppercase tracking-widest mb-1">
         {{ i18n "total_exposure" }}
     </div>
-    <div class="text-3xl font-mono font-bold text-white">{{ . }}</div>
+    <div class="text-2xl sm:text-3xl font-mono font-bold text-white">{{ . }}</div>
 </div>
 {{ end }}
 
 {{ with .mosaic_panels }}
-<div class="bg-blue-900/20 rounded-2xl p-6 border border-blue-500/30">
+<div class="bg-blue-900/20 rounded-2xl p-4 sm:p-6 border border-blue-500/30{{ if gt (len (string .)) 12 }} col-span-full{{ end }}">
     <div class="text-xs text-blue-400 uppercase tracking-widest mb-1">
         {{ i18n "mosaic_panels" }}
     </div>
-    <div class="text-3xl font-mono font-bold text-white">{{ . }}</div>
+    <div class="text-2xl sm:text-3xl font-mono font-bold text-white">{{ . }}</div>
 </div>
 {{ end }}
 
 {{ with .focal_length }}
-<div class="bg-blue-900/20 rounded-2xl p-6 border border-blue-500/30">
+{{/* "3660mm" in front matter, shown with the SI space: "3660 mm". */}}
+{{ $fl := replaceRE `(\d)\s*mm$` "$1 mm" (string .) }}
+<div class="bg-blue-900/20 rounded-2xl p-4 sm:p-6 border border-blue-500/30{{ if gt (len $fl) 12 }} col-span-full{{ end }}">
     <div class="text-xs text-blue-400 uppercase tracking-widest mb-1">
         {{ i18n "focal_length" }}
     </div>
-    <div class="text-3xl font-mono font-bold text-white">{{ . }}</div>
+    <div class="text-2xl sm:text-3xl font-mono font-bold text-white">{{ $fl }}</div>
+</div>
+{{ end }}
 </div>
 {{ end }}
 
 {{ with .equipment }}
 <div>
-    <h3 class="text-white font-bold mb-5 flex items-center uppercase text-sm tracking-widest">
+    <h2 class="text-white font-bold mb-5 flex items-center uppercase text-sm tracking-widest">
         <span class="w-8 h-px bg-blue-500 mr-3"></span>
         {{ i18n "equipment_deck" }}
-    </h3>
+    </h2>
     <div class="flex flex-wrap gap-3">
         {{ range . }}
         <a href="{{ printf "equipment/%s/" (. | urlize) | relLangURL }}" class="bg-gray-800 border border-gray-700 rounded-xl px-5 py-3 text-white font-bold text-sm hover:bg-gray-700 hover:border-blue-500/50 hover:text-blue-400 transition-all shadow-md">
@@ -44,10 +50,10 @@
 
 {{ with .filters }}
 <div>
-    <h3 class="text-white font-bold mb-5 flex items-center uppercase text-sm tracking-widest">
+    <h2 class="text-white font-bold mb-5 flex items-center uppercase text-sm tracking-widest">
         <span class="w-8 h-px bg-blue-500 mr-3"></span>
         {{ i18n "integration" }}
-    </h3>
+    </h2>
     <div class="overflow-hidden rounded-xl border border-gray-700">
         <table class="w-full text-left text-gray-400 text-sm">
             <thead class="bg-gray-800 text-gray-300">
@@ -71,14 +77,22 @@
 
 {{ with .locations }}
 <div>
-    <h3 class="text-white font-bold mb-5 flex items-center uppercase text-sm tracking-widest">
+    <h2 class="text-white font-bold mb-5 flex items-center uppercase text-sm tracking-widest">
         <span class="w-8 h-px bg-blue-500 mr-3"></span>
         {{ i18n "locations" }}
-    </h3>
+    </h2>
     {{ range . }}
     <div class="bg-gray-800/30 border border-gray-800 rounded-2xl p-4 mb-3 last:mb-0">
         <div class="text-gray-300 font-medium">{{ .name }}</div>
-        <div class="text-gray-400 text-xs font-mono mt-1">{{ with .bortle }}Bortle {{ . }} • {{ end }}{{ $dates := slice }}{{ range .dates }}{{ $dates = $dates | append (time.AsTime . | time.Format ":date_medium") }}{{ end }}{{ delimit $dates ", " }}</div>
+        {{ $dates := slice }}{{ range sort .dates }}{{ $dates = $dates | append (time.AsTime . | time.Format ":date_medium") }}{{ end }}
+        {{/* Up to 3 nights: every date. More: count and range, with the full list folded below. */}}
+        <div class="text-gray-400 text-xs font-mono mt-1">{{ with .bortle }}Bortle {{ . }} • {{ end }}{{ if gt (len $dates) 3 }}{{ i18n "nights" (len $dates) }} • {{ index $dates 0 }} – {{ index $dates (sub (len $dates) 1) }}{{ else }}{{ delimit $dates ", " }}{{ end }}</div>
+        {{ if gt (len $dates) 3 }}
+        <details class="mt-2 text-gray-400 text-xs font-mono">
+            <summary class="cursor-pointer hover:text-white">{{ i18n "all_dates" }}</summary>
+            <div class="mt-1">{{ delimit $dates ", " }}</div>
+        </details>
+        {{ end }}
     </div>
     {{ end }}
 </div>
