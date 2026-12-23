@@ -108,6 +108,8 @@ other = "Эта страница вышла из кадра. Вернёмся к
 other = "Все права защищены. Создано на Hugo."
 [footer_privacy]
 other = "Конфиденциальность"
+[footer_links]
+other = "Ссылки"
 
 [quote_open]
 other = "«"

@@ -102,6 +102,8 @@ other = "This page has drifted out of frame. Let's get you back on target."
 other = "All rights reserved. Generated with Hugo."
 [footer_privacy]
 other = "Privacy"
+[footer_links]
+other = "Links"
 
 [quote_open]
 other = "“"

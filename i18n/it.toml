@@ -102,6 +102,8 @@ other = "Questa pagina è uscita dall'inquadratura. Torniamo a puntare l'obietti
 other = "Tutti i diritti riservati. Generato con Hugo."
 [footer_privacy]
 other = "Privacy"
+[footer_links]
+other = "Link"
 
 [quote_open]
 other = "«"
