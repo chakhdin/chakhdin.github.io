@@ -1,9 +1,13 @@
-{{/* Constellation and J2000 coordinates of the main object, from the page's "coordinates" params (decimal degrees). */}}
-{{ with .coordinates }}
+{{/* Constellation and J2000 coordinates of the main object, from the page's "coordinates" params (decimal degrees),
+     followed by the bundle's sky maps (skymap-wide.webp, skymap-close.webp) when present. */}}
+{{ $page := . }}
+{{ with .Params.coordinates }}
 {{ $ras := int (math.Round (div (mul (float .ra) 3600) 15)) }}
 {{ $ra := i18n "coord_ra_value" (dict "H" (printf "%02d" (div $ras 3600)) "M" (printf "%02d" (div (mod $ras 3600) 60)) "S" (printf "%02d" (mod $ras 60))) }}
 {{ $decs := int (math.Round (mul (math.Abs (float .dec)) 3600)) }}
 {{ $dec := printf "%s%02d° %02d′ %02d″" (cond (lt (float .dec) 0) "−" "+") (div $decs 3600) (div (mod $decs 3600) 60) (mod $decs 60) }}
+{{ $obj := $page.Title }}{{ with $page.Params.objects }}{{ $obj = (index . 0).name }}{{ end }}
+{{ $alt := i18n "skymap_alt" (dict "Obj" $obj "Con" .constellation) }}
 <div>
     <h2 class="text-white font-bold mb-5 flex items-center uppercase text-sm tracking-widest">
         <span class="w-8 h-px bg-blue-500 mr-3"></span>
@@ -13,5 +17,13 @@
         <div class="text-gray-300 font-medium">{{ .constellation }}</div>
         <div class="text-gray-400 text-xs font-mono mt-1">{{ i18n "coord_ra" }} {{ $ra }} • {{ i18n "coord_dec" }} {{ $dec }} (J2000)</div>
     </div>
+    {{ range $m := slice (dict "file" "skymap-wide.webp" "caption" "skymap_wide") (dict "file" "skymap-close.webp" "caption" "skymap_close") }}
+    {{ with $page.Resources.GetMatch $m.file }}
+    <figure class="mt-4 mb-0">
+        <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $alt }}" loading="lazy" class="w-full h-auto rounded-xl border border-gray-800">
+        <figcaption class="mt-2 text-xs text-gray-400">{{ i18n $m.caption }}</figcaption>
+    </figure>
+    {{ end }}
+    {{ end }}
 </div>
 {{ end }}

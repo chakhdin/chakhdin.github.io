@@ -147,5 +147,11 @@ other = "RA"
 other = "Dec"
 [coord_ra_value]
 other = "{{ .H }}h {{ .M }}m {{ .S }}s"
+[skymap_wide]
+other = "Wide field, 20° across"
+[skymap_close]
+other = "Close-up: the red frame is this image"
+[skymap_alt]
+other = "Position of {{ .Obj }} in {{ .Con }}"
 [sources]
 other = "Sources"

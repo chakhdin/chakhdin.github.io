@@ -147,5 +147,11 @@ other = "AR"
 other = "Dec"
 [coord_ra_value]
 other = "{{ .H }}h {{ .M }}m {{ .S }}s"
+[skymap_wide]
+other = "Campo largo, 20°"
+[skymap_close]
+other = "Dettaglio: il riquadro rosso è questa immagine"
+[skymap_alt]
+other = "Posizione di {{ .Obj }} nel cielo (costellazione: {{ .Con }})"
 [sources]
 other = "Fonti"

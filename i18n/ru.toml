@@ -179,5 +179,11 @@ other = "α"
 other = "δ"
 [coord_ra_value]
 other = "{{ .H }}ч {{ .M }}м {{ .S }}с"
+[skymap_wide]
+other = "Широкое поле, 20°"
+[skymap_close]
+other = "Крупный план: красная рамка — этот снимок"
+[skymap_alt]
+other = "Положение {{ .Obj }} на небе (созвездие {{ .Con }})"
 [sources]
 other = "Источники"
