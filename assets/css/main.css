@@ -11,3 +11,12 @@
 .no-focus-ring:focus-visible {
     outline: none;
 }
+
+/* "Reduce motion" in the OS: no hover zoom or lift on cards and thumbnails. */
+@media (prefers-reduced-motion: reduce) {
+    [class*="hover:scale-"],
+    [class*="hover:-translate-"] {
+        scale: none !important;
+        translate: none !important;
+    }
+}

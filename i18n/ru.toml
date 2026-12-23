@@ -12,6 +12,8 @@ other = "Мои сетапы"
 other = "Новое"
 [nav_menu]
 other = "Меню"
+[skip_to_content]
+other = "Перейти к содержимому"
 [nav_about]
 other = "Обо мне"
 

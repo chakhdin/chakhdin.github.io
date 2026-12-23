@@ -64,11 +64,11 @@ function initMedia() {
         // Same keys as a native button: Enter on keydown, Space on keyup (so the
         // keyup does not land on the close button and shut the viewer at once).
         img.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter') { e.preventDefault(); openFullscreen(img); }
+            if (e.key === 'Enter') { e.preventDefault(); openFullscreen(img, true); }
             else if (e.key === ' ') e.preventDefault();
         });
         img.addEventListener('keyup', (e) => {
-            if (e.key === ' ') openFullscreen(img);
+            if (e.key === ' ') openFullscreen(img, true);
         });
     });
     const closeBtn = document.getElementById('fullscreen-close');
@@ -91,6 +91,8 @@ function initMedia() {
 }
 
 let fullscreenOpener = null;
+// True when the viewer was opened with Enter or Space, not a click or tap.
+let fullscreenOpenedByKey = false;
 
 // The images the viewer steps through: the visible hero and the details strip.
 function viewerItems() {
@@ -128,8 +130,9 @@ function stepFullscreen(dir) {
     return true;
 }
 
-function openFullscreen(img) {
+function openFullscreen(img, byKey = false) {
     const overlay = document.getElementById('fullscreen-overlay');
+    fullscreenOpenedByKey = byKey;
     showInViewer(img);
     overlay.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
@@ -145,10 +148,12 @@ function closeFullscreen() {
     resetZoom();
     const opener = fullscreenOpener;
     if (opener && opener.isConnected) {
-        // Focus goes back to the image for keyboard users, but without the ring
-        // (Esc counts as keyboard use); it shows again once focus moves on.
-        opener.classList.add('no-focus-ring');
-        opener.addEventListener('blur', () => opener.classList.remove('no-focus-ring'), { once: true });
+        // Focus goes back to the image. Opened by click or tap: no ring (Esc
+        // counts as keyboard use); it shows again once focus moves on.
+        if (!fullscreenOpenedByKey) {
+            opener.classList.add('no-focus-ring');
+            opener.addEventListener('blur', () => opener.classList.remove('no-focus-ring'), { once: true });
+        }
         opener.focus({ preventScroll: true });
     }
     fullscreenOpener = null;

@@ -135,6 +135,7 @@
     {{ end }}
 </head>
 <body class="bg-gray-900 text-gray-100 font-sans min-h-screen flex flex-col">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-blue-600 focus:text-white focus:font-semibold">{{ i18n "skip_to_content" }}</a>
     {{/* Menu entries: URL and i18n key, shown inline from md up and in a drop-down on phones. */}}
     {{ $nav := slice (slice "latest/" "nav_latest") (slice "dso/" "nav_dso") (slice "sso/" "nav_sso") (slice "australia/" "nav_australia") (slice "rigs/" "nav_rigs") (slice "equipment/" "nav_equipment") (slice "about/" "nav_about") }}
     <header class="relative py-3 md:py-6 bg-gray-800 shadow-lg border-b border-gray-700">
@@ -143,13 +144,14 @@
 
             <div class="flex items-center gap-x-3 md:w-full md:justify-end md:gap-x-8 md:ml-auto">
                 <nav class="hidden md:flex flex-wrap justify-center lg:flex-nowrap gap-x-6 gap-y-1 font-medium">
-                    {{ range $nav }}<a href="{{ relLangURL (index . 0) }}" class="hover:text-white transition whitespace-nowrap">{{ i18n (index . 1) }}</a>
+                    {{ range $nav }}<a href="{{ relLangURL (index . 0) }}" {{ if hasPrefix $.RelPermalink (relLangURL (index . 0)) }}aria-current="page" {{ end }}class="hover:text-white transition whitespace-nowrap">{{ i18n (index . 1) }}</a>
                     {{ end }}
                 </nav>
 
                 <div class="flex space-x-2 sm:space-x-3 md:border-l md:border-gray-600 md:pl-6">
+                    {{ $langNames := dict "en" "English" "it" "Italiano" "ru" "Русский" }}
                     {{ range .AllTranslations }}
-                    <a href="{{ .Permalink }}" data-keep-hash class="py-1 -my-1 text-sm font-bold uppercase transition-colors {{ if eq .Language.Lang $.Site.Language.Lang }}text-blue-400{{ else }}text-gray-400 hover:text-white{{ end }}">
+                    <a href="{{ .Permalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}" aria-label="{{ index $langNames .Language.Lang }}" data-keep-hash class="min-w-6 text-center py-1 -my-1 text-sm font-bold uppercase transition-colors {{ if eq .Language.Lang $.Site.Language.Lang }}text-blue-400{{ else }}text-gray-400 hover:text-white{{ end }}">
                         {{ .Language.Label }}
                     </a>
                     {{ end }}
@@ -161,7 +163,7 @@
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
                     </summary>
                     <nav class="absolute left-0 right-0 top-full z-50 bg-gray-800 border-b border-gray-700 shadow-lg px-4 py-2 flex flex-col font-medium">
-                        {{ range $nav }}<a href="{{ relLangURL (index . 0) }}" class="py-2.5 border-b border-gray-700/60 last:border-0 hover:text-white transition">{{ i18n (index . 1) }}</a>
+                        {{ range $nav }}<a href="{{ relLangURL (index . 0) }}" {{ if hasPrefix $.RelPermalink (relLangURL (index . 0)) }}aria-current="page" {{ end }}class="py-2.5 border-b border-gray-700/60 last:border-0 hover:text-white transition">{{ i18n (index . 1) }}</a>
                         {{ end }}
                     </nav>
                 </details>
@@ -169,7 +171,7 @@
         </div>
     </header>
 
-    <main class="flex-grow max-w-6xl mx-auto px-4 md:px-6 py-6 md:py-12 w-full">
+    <main id="main-content" tabindex="-1" class="outline-none flex-grow max-w-6xl mx-auto px-4 md:px-6 py-6 md:py-12 w-full">
         {{ block "main" . }}{{ end }}
     </main>
 

@@ -12,6 +12,8 @@ other = "I miei setup"
 other = "Ultime"
 [nav_menu]
 other = "Menu"
+[skip_to_content]
+other = "Vai al contenuto"
 [nav_about]
 other = "Chi sono"
 
