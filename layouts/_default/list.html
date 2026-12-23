@@ -56,9 +56,25 @@
         <p class="text-gray-400 max-w-md">{{ i18n "wip_message" }}</p>
     </div>
     {{ else }}
+    {{/* Text filter for lists of 8 or more images (not lists of sections). */}}
+    {{ $filter := ge (len (where .Pages "Kind" "page")) 8 }}
+    {{ if $filter }}
+    <div class="mb-8 max-w-xl">
+        <label for="gallery-filter" class="block text-sm font-semibold text-gray-300 mb-2">{{ i18n "filter_label" }}</label>
+        <input type="search" id="gallery-filter" autocomplete="off" spellcheck="false" placeholder="{{ i18n "filter_placeholder" }}" aria-describedby="gallery-filter-status" class="w-full bg-gray-900 border border-gray-700 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/40">
+        <p id="gallery-filter-status" class="mt-2 text-xs font-mono text-gray-400 min-h-4" aria-live="polite" data-template="{{ i18n "filter_count" }}"></p>
+    </div>
+    <p id="gallery-filter-empty" class="text-gray-400 mb-8" hidden>{{ i18n "filter_none" }}</p>
+    {{ end }}
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {{ range $i, $_ := .Pages }}
-        <a href="{{ .RelPermalink }}" class="group bg-gray-900 rounded-3xl overflow-hidden border border-gray-800 hover:border-blue-500/50 transition-all duration-500 hover:shadow-[0_0_40px_rgba(37,99,235,0.15)]">
+        {{ $text := slice .Title (.Params.description | default "") }}
+        {{ if $filter }}
+            {{ range .Params.objects }}{{ $text = $text | append .name }}{{ end }}
+            {{ with .Params.coordinates }}{{ $text = $text | append .constellation }}{{ end }}
+            {{ range .Params.categories }}{{ $text = $text | append . }}{{ end }}
+        {{ end }}
+        <a href="{{ .RelPermalink }}" {{ if $filter }}data-filter="{{ delimit $text " " }}" {{ end }}class="group bg-gray-900 rounded-3xl overflow-hidden border border-gray-800 hover:border-blue-500/50 transition-all duration-500 hover:shadow-[0_0_40px_rgba(37,99,235,0.15)]">
             <div class="aspect-video overflow-hidden bg-black">
                 {{ $image := .Resources.GetMatch .Params.featured_image }}
                 {{ if $image }}

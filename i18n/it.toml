@@ -153,5 +153,13 @@ other = "Campo largo, 20°"
 other = "Dettaglio: il riquadro rosso è questa immagine"
 [skymap_alt]
 other = "Posizione di {{ .Obj }} nel cielo (costellazione: {{ .Con }})"
+[filter_label]
+other = "Filtra"
+[filter_placeholder]
+other = "Nome, numero di catalogo o costellazione"
+[filter_count]
+other = "{n} di {total}"
+[filter_none]
+other = "Nessuna immagine corrisponde."
 [sources]
 other = "Fonti"

@@ -52,6 +52,8 @@ function initMedia() {
         if (window.matchMedia('(pointer: fine)').matches) setTimeout(prefetch, 1000);
     });
 
+    initFilter();
+
     const overlay = document.getElementById('fullscreen-overlay');
     const fullscreenImg = document.getElementById('fullscreen-image');
     if (!overlay || !fullscreenImg) return;
@@ -88,6 +90,38 @@ function initMedia() {
         const next = e.shiftKey ? (i <= 0 ? buttons.length - 1 : i - 1) : (i + 1) % buttons.length;
         buttons[next].focus();
     });
+}
+
+// Text filter on gallery lists: every word typed must appear in the card's
+// title, description, object names, constellation or category. Accents and
+// case are ignored, and "ngc7793" also matches "NGC 7793".
+function initFilter() {
+    const input = document.getElementById('gallery-filter');
+    if (!input) return;
+    const status = document.getElementById('gallery-filter-status');
+    const empty = document.getElementById('gallery-filter-empty');
+    const cards = [...document.querySelectorAll('[data-filter]')];
+    const norm = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const texts = cards.map((card) => {
+        const t = norm(card.dataset.filter);
+        return t + ' ' + t.replace(/[\s-]+/g, '');
+    });
+    const apply = () => {
+        const words = norm(input.value).split(/\s+/).filter(Boolean);
+        let shown = 0;
+        cards.forEach((card, i) => {
+            const match = words.every((w) => texts[i].includes(w));
+            card.hidden = !match;
+            if (match) shown++;
+        });
+        status.textContent = words.length
+            ? status.dataset.template.replace('{n}', shown).replace('{total}', cards.length)
+            : '';
+        empty.hidden = shown > 0;
+    };
+    input.addEventListener('input', apply);
+    // A value the browser restored on Back.
+    if (input.value) apply();
 }
 
 let fullscreenOpener = null;

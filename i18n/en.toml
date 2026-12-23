@@ -153,5 +153,13 @@ other = "Wide field, 20° across"
 other = "Close-up: the red frame is this image"
 [skymap_alt]
 other = "Position of {{ .Obj }} in {{ .Con }}"
+[filter_label]
+other = "Filter"
+[filter_placeholder]
+other = "Name, catalogue number or constellation"
+[filter_count]
+other = "{n} of {total}"
+[filter_none]
+other = "No images match."
 [sources]
 other = "Sources"

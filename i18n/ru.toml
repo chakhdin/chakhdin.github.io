@@ -185,5 +185,13 @@ other = "Широкое поле, 20°"
 other = "Крупный план: красная рамка — этот снимок"
 [skymap_alt]
 other = "Положение {{ .Obj }} на небе (созвездие {{ .Con }})"
+[filter_label]
+other = "Фильтр"
+[filter_placeholder]
+other = "Название, номер по каталогу или созвездие"
+[filter_count]
+other = "{n} из {total}"
+[filter_none]
+other = "Нет подходящих снимков."
 [sources]
 other = "Источники"
