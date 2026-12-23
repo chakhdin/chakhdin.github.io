@@ -110,6 +110,8 @@ other = "Все права защищены. Создано на Hugo."
 other = "Конфиденциальность"
 [footer_links]
 other = "Ссылки"
+[footer_screen_check]
+other = "Проверка экрана"
 
 [quote_open]
 other = "«"

@@ -1,0 +1,11 @@
+{{/* Row of grey squares for the screen-check page: start, step and count are sRGB levels (0-255).
+     Each square shows its level in a mid grey that reads on both strips. */}}
+{{ $start := int (.Get "start") }}
+{{ $step := int (.Get "step") }}
+{{ $count := int (.Get "count") }}
+<div class="not-prose my-6 grid grid-cols-8 overflow-hidden rounded-xl border border-gray-700" role="img" aria-label="{{ .Get "label" }}">
+    {{ range seq 0 (sub $count 1) }}
+    {{ $v := add $start (mul . $step) }}
+    <div class="aspect-square flex items-end justify-center pb-1 text-[10px] sm:text-xs font-mono" style="background-color: rgb({{ $v }}, {{ $v }}, {{ $v }}); color: rgb(115, 115, 115);" aria-hidden="true">{{ $v }}</div>
+    {{ end }}
+</div>

@@ -104,6 +104,8 @@ other = "All rights reserved. Generated with Hugo."
 other = "Privacy"
 [footer_links]
 other = "Links"
+[footer_screen_check]
+other = "Screen check"
 
 [quote_open]
 other = "“"
