@@ -70,7 +70,7 @@
         {{ range $i, $_ := .Pages }}
         {{ $text := slice .Title (.Params.description | default "") }}
         {{ if $filter }}
-            {{ range .Params.objects }}{{ $text = $text | append .name }}{{ end }}
+            {{ range .Params.objects }}{{ $text = $text | append .name }}{{ range index hugo.Data.catalogue_aliases .name }}{{ $text = $text | append . }}{{ end }}{{ end }}
             {{ with .Params.coordinates }}{{ $text = $text | append .constellation }}{{ end }}
             {{ range .Params.categories }}{{ $text = $text | append . }}{{ end }}
         {{ end }}

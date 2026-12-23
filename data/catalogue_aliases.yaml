@@ -1,0 +1,13 @@
+# Other catalogue numbers of objects named in the pages' "objects" lists, keyed by that name.
+# Each pair checked 23/12/2026 in Wikidata (P528) and NED (both names resolve to the same object).
+# M51: NED treats M51 as the interacting pair and NGC 5194 (M51a) as its main galaxy.
+# M16: only NGC 6611; NED keeps IC 4703 (the nebula) as a separate object. M45 has no NGC number.
+"M13": ["NGC 6205"]
+"M22": ["NGC 6656"]
+"M5": ["NGC 5904"]
+"M106": ["NGC 4258"]
+"M31": ["NGC 224"]
+"M51": ["NGC 5194"]
+"M81": ["NGC 3031"]
+"M82": ["NGC 3034"]
+"M16 (Eagle Nebula)": ["NGC 6611"]

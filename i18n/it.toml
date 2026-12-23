@@ -178,3 +178,23 @@ other = "Condividi"
 other = "Copia link"
 [share_copied]
 other = "Link copiato"
+[catalogue_messier]
+other = "{{ .N }} oggetti di Messier su {{ .Total }}"
+[catalogue_m]
+other = "Messier"
+[catalogue_ngc]
+other = "New General Catalogue (NGC)"
+[catalogue_ic]
+other = "Index Catalogue (IC)"
+[catalogue_sh2]
+other = "Sharpless (Sh2)"
+[catalogue_ldn]
+other = "Nebulose oscure di Lynds (LDN)"
+[catalogue_lbn]
+other = "Nebulose brillanti di Lynds (LBN)"
+[catalogue_eso]
+other = "ESO"
+[catalogue_pk]
+other = "Perek–Kohoutek (PK)"
+[footer_catalogue]
+other = "Indice per catalogo"

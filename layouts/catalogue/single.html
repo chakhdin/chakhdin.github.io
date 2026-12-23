@@ -1,0 +1,62 @@
+{{ define "main" }}
+{{/* Catalogue index: every object named in the DSO and Australia pages, under its catalogue,
+     plus its other numbers from data/catalogue_aliases.yaml. The catalogue number is the
+     object's name without the part in brackets, or the part in brackets when only that is one. */}}
+{{ $catalogues := slice "M" "NGC" "IC" "Sh2" "LDN" "LBN" "ESO" "PK" }}
+{{ $re := `^(M|NGC|IC|Sh2|LDN|LBN|ESO|PK)[ -]?(\d+)` }}
+{{ $entries := slice }}
+{{ range where site.RegularPages "Section" "in" (slice "dso" "australia") }}
+    {{ $page := . }}
+    {{ range .Params.objects }}
+        {{ $main := trim (index (split .name " (") 0) " " }}
+        {{ $id := $main }}
+        {{ if and (not (findRE $re $main)) (strings.Contains .name "(") }}
+            {{ $id = trim (index (split (index (split .name "(") 1) ")") 0) " " }}
+        {{ end }}
+        {{ $ids := slice (dict "id" $id "alias" "") }}
+        {{ range index hugo.Data.catalogue_aliases .name }}{{ $ids = $ids | append (dict "id" . "alias" $id) }}{{ end }}
+        {{ range $x := $ids }}
+            {{ with findRESubmatch $re $x.id 1 }}
+                {{ $m := index . 0 }}
+                {{ $entries = $entries | append (dict "cat" (index $m 1) "num" (int (index $m 2)) "id" $x.id "alias" $x.alias "page" $page) }}
+            {{ end }}
+        {{ end }}
+    {{ end }}
+{{ end }}
+{{ $mnums := slice }}
+{{ range where $entries "cat" "M" }}{{ $mnums = $mnums | append .num }}{{ end }}
+{{ $messier := len (uniq $mnums) }}
+<div class="max-w-3xl mx-auto md:px-4 py-4 md:py-8">
+    <header class="mb-8 md:mb-12">
+        <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold text-white mb-4 break-words">{{ .Title }}</h1>
+        {{ with .Description }}<p class="text-lg md:text-xl text-gray-400">{{ . }}</p>{{ end }}
+    </header>
+    <div class="mb-10 rounded-2xl border border-gray-800 bg-gray-900 p-5">
+        <p class="text-sm font-semibold text-gray-300">{{ i18n "catalogue_messier" (dict "N" $messier "Total" 110) }}</p>
+        <div class="mt-3 h-2 rounded-full bg-gray-800 overflow-hidden" role="img" aria-label="{{ i18n "catalogue_messier" (dict "N" $messier "Total" 110) }}">
+            <div class="h-full bg-blue-500" style="width: {{ div (mul $messier 100.0) 110 }}%;"></div>
+        </div>
+    </div>
+    {{ range $c := $catalogues }}
+    {{ with sort (where $entries "cat" $c) "num" }}
+    <section class="mb-10">
+        <h2 class="text-white font-bold mb-4 flex items-center uppercase text-sm tracking-widest">
+            <span class="w-8 h-px bg-blue-500 mr-3"></span>
+            {{ i18n (printf "catalogue_%s" (lower $c)) }}
+        </h2>
+        <ul class="divide-y divide-gray-800 border-y border-gray-800">
+            {{ range . }}
+            <li class="flex items-baseline gap-4 py-3">
+                <span class="w-24 sm:w-28 shrink-0 font-mono text-blue-300">{{ .id }}</span>
+                <div class="min-w-0">
+                    <a href="{{ .page.RelPermalink }}" class="text-gray-200 hover:text-blue-400 underline decoration-gray-600 hover:decoration-blue-400">{{ .page.Title }}</a>
+                    {{ with .alias }}<span class="block text-sm text-gray-400">= {{ . }}</span>{{ end }}
+                </div>
+            </li>
+            {{ end }}
+        </ul>
+    </section>
+    {{ end }}
+    {{ end }}
+</div>
+{{ end }}

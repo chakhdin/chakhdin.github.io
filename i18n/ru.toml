@@ -212,3 +212,23 @@ other = "Поделиться"
 other = "Скопировать ссылку"
 [share_copied]
 other = "Ссылка скопирована"
+[catalogue_messier]
+other = "Объекты Мессье: {{ .N }} из {{ .Total }}"
+[catalogue_m]
+other = "Мессье"
+[catalogue_ngc]
+other = "Новый общий каталог (NGC)"
+[catalogue_ic]
+other = "Индекс-каталог (IC)"
+[catalogue_sh2]
+other = "Каталог Шарплесса (Sh2)"
+[catalogue_ldn]
+other = "Тёмные туманности Линдс (LDN)"
+[catalogue_lbn]
+other = "Светлые туманности Линдс (LBN)"
+[catalogue_eso]
+other = "ESO"
+[catalogue_pk]
+other = "Перек — Когоутек (PK)"
+[footer_catalogue]
+other = "Указатель по каталогам"
