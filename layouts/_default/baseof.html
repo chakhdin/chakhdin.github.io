@@ -44,7 +44,8 @@
     {{ $description = $description | plainify | htmlUnescape | strings.TrimSpace }}
     {{/* Share previews show the page's own description, without the search facts below. */}}
     {{ $shareDescription := $description | truncate 160 }}
-    {{/* Image pages: the facts people search for (exposure, telescope, camera) come first.
+    {{/* Image pages: the description comes first, then the facts people search for
+         (exposure, telescope, camera), added only when they fit in the 160 characters.
          Object = the planet's section for Sun/Moon/planets, else the title before the colon.
          Solar-system exposure figures are video captures, so they are left out. */}}
     {{ if and $isImagePage .Params.equipment }}
@@ -58,7 +59,8 @@
     {{/* Pages with several versions: the top-level figure covers only the first one. */}}
     {{ if and (ne .Section "sso") (not .Params.versions) }}{{ $exposure = .Params.total_exposure }}{{ end }}
     {{ $facts := i18n "seo_facts" (dict "Obj" (strings.TrimSpace $obj) "Exposure" $exposure "Scope" (index .Params.equipment 0) "Camera" $camera) }}
-    {{ $description = printf "%s %s" $facts $description }}
+    {{ $withFacts := printf "%s %s" $description $facts }}
+    {{ if le (strings.RuneCount $withFacts) 160 }}{{ $description = $withFacts }}{{ end }}
     {{ end }}
     {{ $description = $description | truncate 160 }}
     {{ if $description }}<meta name="description" content="{{ $description }}">{{ end }}
