@@ -232,3 +232,9 @@ other = "ESO"
 other = "Перек — Когоутек (PK)"
 [footer_catalogue]
 other = "Указатель по каталогам"
+[allsky_label]
+other = "Карта всего неба с отснятыми объектами; каждая точка ведёт на свою страницу"
+[allsky_italy]
+other = "Сняты в Италии"
+[allsky_australia]
+other = "Сняты в Суон-Рич, Южная Австралия"

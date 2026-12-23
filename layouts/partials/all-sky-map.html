@@ -1,0 +1,58 @@
+{{/* All-sky map of the imaged targets: Hammer projection of each DSO/Australia page's "coordinates",
+     centred on RA 20h (the edges at 8h fall in a gap with no targets), RA increasing to the left as
+     on the sky. Graticule every 2h in RA and 30° in Dec; one linked dot per page, amber for Swan Reach. */}}
+{{ $s := 100.0 }}
+{{ $centre := 300.0 }}
+{{/* Projects (ra, dec) in degrees to SVG "x,y"; returns a string. */}}
+{{ define "partials/hammer.html" }}
+    {{ $l := sub .centre .ra }}
+    {{ if gt $l 180.0 }}{{ $l = sub $l 360.0 }}{{ end }}
+    {{ if lt $l -180.0 }}{{ $l = add $l 360.0 }}{{ end }}
+    {{ $lr := math.ToRadians $l }}
+    {{ $pr := math.ToRadians .dec }}
+    {{ $d := math.Sqrt (add 1.0 (mul (math.Cos $pr) (math.Cos (div $lr 2.0)))) }}
+    {{ $x := div (mul 2.8284271 (math.Cos $pr) (math.Sin (div $lr 2.0))) $d }}
+    {{ $y := div (mul 1.4142136 (math.Sin $pr)) $d }}
+    {{ return printf "%.1f,%.1f" (mul $x .s) (mul $y .s -1.0) }}
+{{ end }}
+{{ $pages := where (where site.RegularPages "Section" "in" (slice "dso" "australia")) "Params.coordinates" "!=" nil }}
+<figure class="not-prose mb-10">
+<svg viewBox="-290 -148 580 296" class="w-full h-auto" role="group" aria-label="{{ i18n "allsky_label" }}">
+    <ellipse cx="0" cy="0" rx="282.8" ry="141.4" fill="rgb(3 7 18)" stroke="rgb(55 65 81)" stroke-width="1"/>
+    {{/* Meridians every 2h (the 8h one is the outline). */}}
+    {{ range $h := seq 0 2 22 }}
+        {{ if ne $h 8 }}
+        {{ $pts := slice }}
+        {{ range $dec := seq -90 5 90 }}{{ $pts = $pts | append (partial "hammer.html" (dict "ra" (mul (float $h) 15.0) "dec" (float $dec) "centre" $centre "s" $s)) }}{{ end }}
+        <polyline points="{{ delimit $pts " " }}" fill="none" stroke="rgb(31 41 55)" stroke-width="0.8"/>
+        {{ end }}
+    {{ end }}
+    {{/* Parallels every 30°; the celestial equator brighter. Sampled from just past the edge at 8h. */}}
+    {{ range $dec := slice -60 -30 0 30 60 }}
+        {{ $pts := slice }}
+        {{ range $i := seq 0 72 }}{{ $pts = $pts | append (partial "hammer.html" (dict "ra" (add 120.01 (mul (float $i) 4.9997)) "dec" (float $dec) "centre" $centre "s" $s)) }}{{ end }}
+        <polyline points="{{ delimit $pts " " }}" fill="none" stroke="{{ if eq $dec 0 }}rgb(75 85 99){{ else }}rgb(31 41 55){{ end }}" stroke-width="0.8"/>
+    {{ end }}
+    {{/* RA labels on the equator, Dec labels on the central meridian. */}}
+    {{ range $h := slice 12 16 20 0 4 }}
+        {{ $p := split (partial "hammer.html" (dict "ra" (mul (float $h) 15.0) "dec" 0.0 "centre" $centre "s" $s)) "," }}
+        <text x="{{ index $p 0 }}" y="{{ add (float (index $p 1)) 11 }}" text-anchor="middle" font-size="9" fill="rgb(107 114 128)" font-family="ui-monospace, monospace">{{ $h }}h</text>
+    {{ end }}
+    {{ range $dec := slice -60 -30 30 60 }}
+        {{ $p := split (partial "hammer.html" (dict "ra" $centre "dec" (float $dec) "centre" $centre "s" $s)) "," }}
+        <text x="{{ add (float (index $p 0)) 3 }}" y="{{ sub (float (index $p 1)) 3 }}" font-size="9" fill="rgb(107 114 128)" font-family="ui-monospace, monospace">{{ cond (gt $dec 0) "+" "−" }}{{ math.Abs $dec }}°</text>
+    {{ end }}
+    {{ range $pages }}
+        {{ $p := split (partial "hammer.html" (dict "ra" (float .Params.coordinates.ra) "dec" (float .Params.coordinates.dec) "centre" $centre "s" $s)) "," }}
+        <a href="{{ .RelPermalink }}">
+            <title>{{ .Title }}</title>
+            <circle cx="{{ index $p 0 }}" cy="{{ index $p 1 }}" r="9" fill="transparent"/>
+            <circle cx="{{ index $p 0 }}" cy="{{ index $p 1 }}" r="3.5" fill="{{ if eq .Section "australia" }}rgb(251 191 36){{ else }}rgb(96 165 250){{ end }}" stroke="rgb(3 7 18)" stroke-width="1"/>
+        </a>
+    {{ end }}
+</svg>
+<figcaption class="mt-3 flex flex-wrap justify-center gap-x-6 gap-y-1 text-sm text-gray-400">
+    <span><span class="inline-block w-2.5 h-2.5 rounded-full bg-blue-400 mr-2"></span>{{ i18n "allsky_italy" }}</span>
+    <span><span class="inline-block w-2.5 h-2.5 rounded-full bg-amber-400 mr-2"></span>{{ i18n "allsky_australia" }}</span>
+</figcaption>
+</figure>

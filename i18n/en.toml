@@ -198,3 +198,9 @@ other = "ESO"
 other = "Perek–Kohoutek (PK)"
 [footer_catalogue]
 other = "Catalogue index"
+[allsky_label]
+other = "Map of the whole sky with the imaged objects; each dot links to its page"
+[allsky_italy]
+other = "Imaged from Italy"
+[allsky_australia]
+other = "Imaged from Swan Reach, South Australia"

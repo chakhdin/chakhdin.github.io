@@ -31,6 +31,7 @@
         <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold text-white mb-4 break-words">{{ .Title }}</h1>
         {{ with .Description }}<p class="text-lg md:text-xl text-gray-400">{{ . }}</p>{{ end }}
     </header>
+    {{ partial "all-sky-map.html" . }}
     <div class="mb-10 rounded-2xl border border-gray-800 bg-gray-900 p-5">
         <p class="text-sm font-semibold text-gray-300">{{ i18n "catalogue_messier" (dict "N" $messier "Total" 110) }}</p>
         <div class="mt-3 h-2 rounded-full bg-gray-800 overflow-hidden" role="img" aria-label="{{ i18n "catalogue_messier" (dict "N" $messier "Total" 110) }}">
