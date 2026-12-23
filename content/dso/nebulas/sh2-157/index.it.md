@@ -24,6 +24,10 @@ filters:
   - name: "B"
     subs: "9 x 180s"
     integration: "27m"
+coordinates:
+  ra: 349.03060
+  dec: 60.04200
+  constellation: "Cassiopea"
 objects:
   - name: "Sh2-157"
     wikidata: "Q3958773"

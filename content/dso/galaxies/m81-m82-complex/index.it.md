@@ -30,6 +30,10 @@ filters:
   - name: "Ha (3nm)"
     subs: "33 x 600s"
     integration: "5h 30m"
+coordinates:
+  ra: 148.88822
+  dec: 69.06530
+  constellation: "Orsa Maggiore"
 objects:
   - name: "M81"
     wikidata: "Q81102410"

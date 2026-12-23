@@ -24,6 +24,10 @@ filters:
   - name: "B"
     subs: "10 x 300s"
     integration: "50m"
+coordinates:
+  ra: 314.30420
+  dec: 77.59670
+  constellation: "Цефей"
 objects:
   - name: "LDN 1228"
     wikidata: "Q77868910"

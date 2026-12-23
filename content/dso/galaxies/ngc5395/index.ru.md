@@ -19,6 +19,10 @@ filters:
     subs: "—"
     integration: "4h 00m"
 
+coordinates:
+  ra: 209.65818
+  dec: 37.42450
+  constellation: "Гончие Псы"
 objects:
   - name: "NGC 5395"
     wikidata: "Q6588432"

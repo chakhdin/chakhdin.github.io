@@ -27,6 +27,10 @@ filters:
   - name: "Ha"
     subs: "12 x 1200s"
     integration: "4h 00m"
+coordinates:
+  ra: 41.57941
+  dec: -30.27491
+  constellation: "Fornace"
 objects:
   - name: "NGC 1097"
     wikidata: "Q493569"

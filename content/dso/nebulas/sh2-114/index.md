@@ -27,6 +27,10 @@ filters:
   - name: "B"
     subs: "10 x 180s"
     integration: "30m"
+coordinates:
+  ra: 320.29520
+  dec: 38.70850
+  constellation: "Cygnus"
 objects:
   - name: "Sh2-114"
     wikidata: "Q3958756"

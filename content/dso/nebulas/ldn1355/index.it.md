@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "50 x 600s"
     integration: "8h 20m"
+coordinates:
+  ra: 43.17500
+  dec: 69.03300
+  constellation: "Cassiopea"
 objects:
   - name: "LDN 1355"
     wikidata: "Q90638513"

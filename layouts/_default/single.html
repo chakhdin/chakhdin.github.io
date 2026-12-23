@@ -264,6 +264,7 @@
                 {{ range $i, $v := $versions }}
                 <div id="specs-{{ $v.id }}" class="space-y-10" {{ if $multi }}data-version="{{ $v.id }}" role="tabpanel" aria-labelledby="tab-{{ $v.id }}"{{ end }} {{ if $i }}hidden{{ end }}>
                     {{ partial "exposure-panel.html" $v.data }}
+                    {{ partial "sky-position.html" $.Params }}
                 </div>
                 {{ end }}
             </div>

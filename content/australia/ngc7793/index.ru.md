@@ -30,6 +30,10 @@ filters:
   - name: "Ha"
     subs: "19 x 1200s"
     integration: "6h 20m"
+coordinates:
+  ra: 359.45731
+  dec: -32.59103
+  constellation: "Скульптор"
 objects:
   - name: "NGC 7793"
     wikidata: "Q176211"

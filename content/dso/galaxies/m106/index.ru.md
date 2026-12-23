@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "39 x 600s"
     integration: "6h 30m"
+coordinates:
+  ra: 184.74008
+  dec: 47.30372
+  constellation: "Гончие Псы"
 objects:
   - name: "M106"
     wikidata: "Q4658"

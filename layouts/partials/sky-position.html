@@ -1,0 +1,17 @@
+{{/* Constellation and J2000 coordinates of the main object, from the page's "coordinates" params (decimal degrees). */}}
+{{ with .coordinates }}
+{{ $ras := int (math.Round (div (mul (float .ra) 3600) 15)) }}
+{{ $ra := i18n "coord_ra_value" (dict "H" (printf "%02d" (div $ras 3600)) "M" (printf "%02d" (div (mod $ras 3600) 60)) "S" (printf "%02d" (mod $ras 60))) }}
+{{ $decs := int (math.Round (mul (math.Abs (float .dec)) 3600)) }}
+{{ $dec := printf "%s%02d° %02d′ %02d″" (cond (lt (float .dec) 0) "−" "+") (div $decs 3600) (div (mod $decs 3600) 60) (mod $decs 60) }}
+<div>
+    <h2 class="text-white font-bold mb-5 flex items-center uppercase text-sm tracking-widest">
+        <span class="w-8 h-px bg-blue-500 mr-3"></span>
+        {{ i18n "sky_position" }}
+    </h2>
+    <div class="bg-gray-800/30 border border-gray-800 rounded-2xl p-4">
+        <div class="text-gray-300 font-medium">{{ .constellation }}</div>
+        <div class="text-gray-400 text-xs font-mono mt-1">{{ i18n "coord_ra" }} {{ $ra }} • {{ i18n "coord_dec" }} {{ $dec }} (J2000)</div>
+    </div>
+</div>
+{{ end }}

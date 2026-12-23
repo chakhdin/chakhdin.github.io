@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "34 x 600s"
     integration: "5h 40m"
+coordinates:
+  ra: 350.20125
+  dec: 61.20167
+  constellation: "Cassiopea"
 objects:
   - name: "NGC 7635 (Bubble Nebula)"
     wikidata: "Q725471"

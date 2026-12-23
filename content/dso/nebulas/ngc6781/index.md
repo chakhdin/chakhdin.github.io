@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "25 x 600s"
     integration: "4h 10m"
+coordinates:
+  ra: 289.61702
+  dec: 6.53869
+  constellation: "Aquila"
 objects:
   - name: "NGC 6781"
     wikidata: "Q949322"

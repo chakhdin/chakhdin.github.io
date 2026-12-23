@@ -27,6 +27,10 @@ filters:
   - name: "Ha"
     subs: "8 x 1200s"
     integration: "2h 40m"
+coordinates:
+  ra: 11.88806
+  dec: -25.28880
+  constellation: "Скульптор"
 objects:
   - name: "NGC 253 (Sculptor Galaxy)"
     wikidata: "Q487221"

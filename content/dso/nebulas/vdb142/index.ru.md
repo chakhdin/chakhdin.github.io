@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "32 x 600s"
     integration: "5h 20m"
+coordinates:
+  ra: 324.17100
+  dec: 57.50230
+  constellation: "Цефей"
 objects:
   - name: "Elephant's Trunk Nebula (IC 1396A)"
     wikidata: "Q1050934"

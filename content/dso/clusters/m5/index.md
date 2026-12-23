@@ -57,6 +57,10 @@ versions:
       - name: "B"
         subs: "31 x 300s"
         integration: "2h 35m"
+coordinates:
+  ra: 229.63842
+  dec: 2.08103
+  constellation: "Serpens"
 objects:
   - name: "M5"
     wikidata: "Q11217"

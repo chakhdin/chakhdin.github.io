@@ -77,6 +77,10 @@ versions:
       - name: "B"
         subs: "20 x 300s"
         integration: "1h 40m"
+coordinates:
+  ra: 9.42128
+  dec: -33.71633
+  constellation: "Scultore"
 objects:
   - name: "ESO 350-40 (Cartwheel Galaxy)"
     wikidata: "Q1208155"

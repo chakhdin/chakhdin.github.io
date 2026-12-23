@@ -139,5 +139,13 @@ one = "{{ .Count }} notte"
 other = "{{ .Count }} notti"
 [all_dates]
 other = "Tutte le date"
+[sky_position]
+other = "Posizione in cielo"
+[coord_ra]
+other = "AR"
+[coord_dec]
+other = "Dec"
+[coord_ra_value]
+other = "{{ .H }}h {{ .M }}m {{ .S }}s"
 [sources]
 other = "Fonti"

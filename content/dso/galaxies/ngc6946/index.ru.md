@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "22 x 600s"
     integration: "3h 40m"
+coordinates:
+  ra: 308.71805
+  dec: 60.15368
+  constellation: "Цефей"
 objects:
   - name: "NGC 6946"
     wikidata: "Q671210"

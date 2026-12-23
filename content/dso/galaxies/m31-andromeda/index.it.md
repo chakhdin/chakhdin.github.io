@@ -30,6 +30,10 @@ filters:
   - name: "Ha (7nm)"
     subs: "34 x 600s"
     integration: "5h 40m"
+coordinates:
+  ra: 10.68471
+  dec: 41.26875
+  constellation: "Andromeda"
 objects:
   - name: "M31"
     wikidata: "Q2469"

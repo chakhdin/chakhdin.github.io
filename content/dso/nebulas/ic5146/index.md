@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "32 x 600s"
     integration: "5h 20m"
+coordinates:
+  ra: 328.35000
+  dec: 47.26670
+  constellation: "Cygnus"
 objects:
   - name: "IC 5146"
     wikidata: "Q261879"

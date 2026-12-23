@@ -24,6 +24,10 @@ filters:
   - name: "B"
     subs: "10 x 120s"
     integration: "20m"
+coordinates:
+  ra: 14.77121
+  dec: -72.17590
+  constellation: "Tucano"
 objects:
   - name: "NGC 346"
     wikidata: "Q1036219"

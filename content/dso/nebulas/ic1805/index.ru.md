@@ -33,6 +33,10 @@ filters:
   - name: "B"
     subs: "9 x 300s"
     integration: "45m"
+coordinates:
+  ra: 38.17500
+  dec: 61.45000
+  constellation: "Кассиопея"
 objects:
   - name: "IC 1805 (Heart Nebula)"
     wikidata: "Q33586"

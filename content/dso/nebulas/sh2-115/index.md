@@ -24,6 +24,10 @@ filters:
   - name: "B"
     subs: "10 x 180s"
     integration: "30m"
+coordinates:
+  ra: 308.75830
+  dec: 47.04000
+  constellation: "Cygnus"
 objects:
   - name: "Sh2-115"
     wikidata: "Q3958757"

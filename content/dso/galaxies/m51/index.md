@@ -20,6 +20,10 @@ filters:
     subs: "29 x 600s"
     integration: "4h 50m"
 
+coordinates:
+  ra: 202.46957
+  dec: 47.19526
+  constellation: "Canes Venatici"
 objects:
   - name: "M51"
     wikidata: "Q13957"

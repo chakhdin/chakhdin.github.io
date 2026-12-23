@@ -18,6 +18,10 @@ filters:
   - name: "L-eXtreme"
     subs: "33 x 900s"
     integration: "8h 15m"
+coordinates:
+  ra: 333.27500
+  dec: 70.75000
+  constellation: "Cepheus"
 objects:
   - name: "LDN 1217"
     wikidata: "Q87191137"

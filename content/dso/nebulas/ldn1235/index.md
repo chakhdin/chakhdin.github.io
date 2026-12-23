@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "57 x 600s"
     integration: "9h 30m"
+coordinates:
+  ra: 333.72920
+  dec: 73.41670
+  constellation: "Cepheus"
 objects:
   - name: "LDN 1235"
     wikidata: "Q89211500"

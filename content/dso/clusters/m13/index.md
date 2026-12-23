@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-Pro)"
     subs: "3 x 120s"
     integration: "6m"
+coordinates:
+  ra: 250.42347
+  dec: 36.46132
+  constellation: "Hercules"
 objects:
   - name: "M13"
     wikidata: "Q11312"

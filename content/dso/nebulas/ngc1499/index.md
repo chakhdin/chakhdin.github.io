@@ -30,6 +30,10 @@ filters:
   - name: "B"
     subs: "36 x 180s"
     integration: "1h 48m"
+coordinates:
+  ra: 60.82500
+  dec: 36.42170
+  constellation: "Perseus"
 objects:
   - name: "NGC 1499 (California Nebula)"
     wikidata: "Q494019"

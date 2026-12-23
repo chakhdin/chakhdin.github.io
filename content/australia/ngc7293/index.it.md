@@ -27,6 +27,10 @@ filters:
   - name: "B"
     subs: "10 x 120s"
     integration: "0h 20m"
+coordinates:
+  ra: 337.40830
+  dec: -20.83722
+  constellation: "Aquario"
 objects:
   - name: "NGC 7293 (Helix Nebula)"
     wikidata: "Q97017154"

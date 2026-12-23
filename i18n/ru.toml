@@ -171,5 +171,13 @@ many = "{{ .Count }} ночей"
 other = "{{ .Count }} ночи"
 [all_dates]
 other = "Все даты"
+[sky_position]
+other = "Положение на небе"
+[coord_ra]
+other = "α"
+[coord_dec]
+other = "δ"
+[coord_ra_value]
+other = "{{ .H }}ч {{ .M }}м {{ .S }}с"
 [sources]
 other = "Источники"

@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "28 x 600s"
     integration: "4h 40m"
+coordinates:
+  ra: 274.70000
+  dec: -13.80670
+  constellation: "Serpente"
 objects:
   - name: "M16 (Eagle Nebula)"
     wikidata: "Q11349"

@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-Pro)"
     subs: "74 x 300s"
     integration: "6h 10m"
+coordinates:
+  ra: 279.09975
+  dec: -23.90475
+  constellation: "Sagittarius"
 objects:
   - name: "M22"
     wikidata: "Q11392"

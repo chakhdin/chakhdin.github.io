@@ -27,6 +27,10 @@ filters:
   - name: "Ha"
     subs: "29 x 1200s"
     integration: "9h 40m"
+coordinates:
+  ra: 287.44208
+  dec: -63.85754
+  constellation: "Pavo"
 objects:
   - name: "NGC 6744"
     wikidata: "Q279134"

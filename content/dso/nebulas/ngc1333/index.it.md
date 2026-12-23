@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "97 x 300s"
     integration: "8h 05m"
+coordinates:
+  ra: 52.23000
+  dec: 31.37000
+  constellation: "Perseo"
 objects:
   - name: "NGC 1333"
     wikidata: "Q726723"

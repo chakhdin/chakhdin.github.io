@@ -24,6 +24,10 @@ filters:
   - name: "B"
     subs: "9 x 300s"
     integration: "45m"
+coordinates:
+  ra: 42.77700
+  dec: 60.41000
+  constellation: "Кассиопея"
 objects:
   - name: "IC 1848 (Soul Nebula)"
     wikidata: "Q1196507"

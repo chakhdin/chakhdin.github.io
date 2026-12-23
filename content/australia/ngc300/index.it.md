@@ -27,6 +27,10 @@ filters:
   - name: "Ha"
     subs: "47 x 1200s"
     integration: "15h 40m"
+coordinates:
+  ra: 13.72269
+  dec: -37.68422
+  constellation: "Scultore"
 objects:
   - name: "NGC 300"
     wikidata: "Q490599"

@@ -15,6 +15,10 @@ filters:
   - name: "OSC (L-Pro)"
     subs: "87 x 300s"
     integration: "7h 15m"
+coordinates:
+  ra: 56.75000
+  dec: 24.11670
+  constellation: "Toro"
 objects:
   - name: "M45"
     wikidata: "Q13423"

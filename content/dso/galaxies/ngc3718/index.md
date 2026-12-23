@@ -18,6 +18,10 @@ filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "49 x 600s"
     integration: "8h 10m"
+coordinates:
+  ra: 173.14522
+  dec: 53.06792
+  constellation: "Ursa Major"
 objects:
   - name: "NGC 3718"
     wikidata: "Q1106087"

@@ -24,6 +24,10 @@ filters:
   - name: "B"
     subs: "18 x 180s"
     integration: "54m"
+coordinates:
+  ra: 11.20850
+  dec: 52.44000
+  constellation: "Кассиопея"
 objects:
   - name: "LDN 1295"
     wikidata: "Q74152276"

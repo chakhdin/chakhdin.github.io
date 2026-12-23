@@ -21,6 +21,10 @@ filters:
   - name: "B"
     subs: "10 x 180s"
     integration: "30m"
+coordinates:
+  ra: 78.52793
+  dec: -40.04678
+  constellation: "Colomba"
 objects:
   - name: "NGC 1851"
     wikidata: "Q85781211"

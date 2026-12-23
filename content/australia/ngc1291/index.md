@@ -29,6 +29,10 @@ filters:
   - name: "B"
     subs: "22 x 300s"
     integration: "1h 50m"
+coordinates:
+  ra: 49.32750
+  dec: -41.10807
+  constellation: "Eridanus"
 objects:
   - name: "NGC 1291"
     wikidata: "Q579530"
