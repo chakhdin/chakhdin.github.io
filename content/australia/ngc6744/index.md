@@ -34,4 +34,4 @@ ESO describes it as close to what our own galaxy would look like from outside, w
 
 The outer arms are faint and need a long integration to show.
 
-The data was captured remotely from Swan Reach, South Australia, over eleven nights, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at Swan Reach Imaging (https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. Stacked and processed in PixInsight.
+The data was captured remotely from Swan Reach, South Australia, over eleven nights, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at [Swan Reach Imaging](https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. Stacked and processed in PixInsight.

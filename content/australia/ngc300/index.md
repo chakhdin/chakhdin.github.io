@@ -34,4 +34,4 @@ Its distance has been measured from Cepheid variable stars. NGC 300 was traditio
 
 Blue knots of young stars and pink star-forming regions are scattered along the arms. The outer regions of the disc are faint, which is why a long luminance integration was used to bring them out.
 
-The data was captured remotely from Swan Reach, South Australia, over fourteen nights, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at Swan Reach Imaging (https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. Stacked and processed in PixInsight.
+The data was captured remotely from Swan Reach, South Australia, over fourteen nights, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at [Swan Reach Imaging](https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. Stacked and processed in PixInsight.

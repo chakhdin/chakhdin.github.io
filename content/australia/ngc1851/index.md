@@ -28,4 +28,4 @@ Its stars do not all share the same history: the subgiant branch splits into two
 
 Only red, green and blue data was used, so the colours of the stars come directly from the three filters.
 
-The data was captured remotely from Swan Reach, South Australia, in a single night, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at Swan Reach Imaging (https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. Stacked and processed in PixInsight.
+The data was captured remotely from Swan Reach, South Australia, in a single night, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at [Swan Reach Imaging](https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. Stacked and processed in PixInsight.

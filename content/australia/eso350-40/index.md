@@ -84,4 +84,4 @@ Its shape comes from a collision: a smaller galaxy passed through its centre, an
 
 At 1.1 arcminutes the galaxy covers only about 300 pixels of the 6,056-pixel-wide frame, so the page shows a close-up crop next to the full frame.
 
-The data was captured remotely from Swan Reach, South Australia, over eight nights, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at Swan Reach Imaging (https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. Stacked and processed in PixInsight.
+The data was captured remotely from Swan Reach, South Australia, over eight nights, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at [Swan Reach Imaging](https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. Stacked and processed in PixInsight.

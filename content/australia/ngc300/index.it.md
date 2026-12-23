@@ -34,4 +34,4 @@ La sua distanza è stata misurata attraverso le stelle variabili Cefeidi. NGC 30
 
 Lungo i bracci sono sparsi addensamenti blu di stelle giovani e regioni rosate di formazione stellare. Le regioni esterne del disco sono deboli, per questo è stata usata una lunga integrazione in luminanza per farle emergere.
 
-I dati sono stati ripresi in remoto da Swan Reach, Australia Meridionale, nell'arco di quattordici notti, in collaborazione con Paride Gabini, Rino Morra, Federico Palaia e Alessio Carmine Scipione, con un telescopio gestito tramite NINA presso Swan Reach Imaging (https://swanreachimaging.com.au). Le pose sono state raccolte congiuntamente dal gruppo che condivide il telescopio. Sommato ed elaborato in PixInsight.
+I dati sono stati ripresi in remoto da Swan Reach, Australia Meridionale, nell'arco di quattordici notti, in collaborazione con Paride Gabini, Rino Morra, Federico Palaia e Alessio Carmine Scipione, con un telescopio gestito tramite NINA presso [Swan Reach Imaging](https://swanreachimaging.com.au). Le pose sono state raccolte congiuntamente dal gruppo che condivide il telescopio. Sommato ed elaborato in PixInsight.

@@ -34,4 +34,4 @@ Around its nucleus is a bright ring of star-forming regions, about 5,000 light-y
 
 The frame covers about 21 by 14 arcminutes; the galaxy itself spans about 9.3 by 6.3 arcminutes.
 
-The data was captured remotely from Swan Reach, South Australia, over fifteen nights, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at Swan Reach Imaging (https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. The luminance was taken at full resolution, the colour frames binned 2×2, and the Ha in 20-minute subs. Stacked and processed in PixInsight.
+The data was captured remotely from Swan Reach, South Australia, over fifteen nights, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at [Swan Reach Imaging](https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. The luminance was taken at full resolution, the colour frames binned 2×2, and the Ha in 20-minute subs. Stacked and processed in PixInsight.

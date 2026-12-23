@@ -34,4 +34,4 @@ L'ESO la descrive come molto simile a come apparirebbe la nostra galassia vista 
 
 I bracci esterni sono deboli e richiedono una lunga integrazione per emergere.
 
-I dati sono stati ripresi in remoto da Swan Reach, Australia Meridionale, nell'arco di undici notti, in collaborazione con Paride Gabini, Rino Morra, Federico Palaia e Alessio Carmine Scipione, con un telescopio gestito tramite NINA presso Swan Reach Imaging (https://swanreachimaging.com.au). Le pose sono state raccolte congiuntamente dal gruppo che condivide il telescopio. Sommato ed elaborato in PixInsight.
+I dati sono stati ripresi in remoto da Swan Reach, Australia Meridionale, nell'arco di undici notti, in collaborazione con Paride Gabini, Rino Morra, Federico Palaia e Alessio Carmine Scipione, con un telescopio gestito tramite NINA presso [Swan Reach Imaging](https://swanreachimaging.com.au). Le pose sono state raccolte congiuntamente dal gruppo che condivide il telescopio. Sommato ed elaborato in PixInsight.

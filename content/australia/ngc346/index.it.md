@@ -31,4 +31,4 @@ La Piccola Nube di Magellano contiene concentrazioni di elementi più pesanti di
 
 I dati in H-alfa mostrano la struttura della nebulosa, mentre le pose in rosso, verde e blu aggiungono il colore delle stelle. L'oggetto è troppo a sud per essere osservato dall'Italia.
 
-I dati sono stati ripresi in remoto da Swan Reach, Australia Meridionale, in una sola notte, in collaborazione con Paride Gabini, Rino Morra, Federico Palaia e Alessio Carmine Scipione, con un telescopio gestito tramite NINA presso Swan Reach Imaging (https://swanreachimaging.com.au). Le pose sono state raccolte congiuntamente dal gruppo che condivide il telescopio. Sommato ed elaborato in PixInsight.
+I dati sono stati ripresi in remoto da Swan Reach, Australia Meridionale, in una sola notte, in collaborazione con Paride Gabini, Rino Morra, Federico Palaia e Alessio Carmine Scipione, con un telescopio gestito tramite NINA presso [Swan Reach Imaging](https://swanreachimaging.com.au). Le pose sono state raccolte congiuntamente dal gruppo che condivide il telescopio. Sommato ed elaborato in PixInsight.

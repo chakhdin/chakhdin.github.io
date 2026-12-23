@@ -31,4 +31,4 @@ The Small Magellanic Cloud contains lower concentrations of elements heavier tha
 
 The H-alpha data shows the structure of the nebula, and the red, green and blue frames add the colour of the stars. The target lies too far south to be observed from Italy.
 
-The data was captured remotely from Swan Reach, South Australia, in a single night, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at Swan Reach Imaging (https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. Stacked and processed in PixInsight.
+The data was captured remotely from Swan Reach, South Australia, in a single night, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at [Swan Reach Imaging](https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. Stacked and processed in PixInsight.

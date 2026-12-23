@@ -36,4 +36,4 @@ The bright central lens holds two bars: a primary bar, barely distinguishable ag
 
 The frame covers about 21 by 14 arcminutes; the galaxy itself spans about 9.8 by 8.1 arcminutes (Wikipedia; SIMBAD gives 10.5 by 8.1).
 
-The data was captured remotely from Swan Reach, South Australia, over seven nights, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at Swan Reach Imaging (https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. The luminance was taken at full resolution and the colour frames binned 2×2. Stacked and processed in PixInsight.
+The data was captured remotely from Swan Reach, South Australia, over seven nights, in collaboration with Paride Gabini, Rino Morra, Federico Palaia and Alessio Carmine Scipione, on a rig operated with NINA at [Swan Reach Imaging](https://swanreachimaging.com.au). The frames were collected jointly by the group sharing the rig. The luminance was taken at full resolution and the colour frames binned 2×2. Stacked and processed in PixInsight.

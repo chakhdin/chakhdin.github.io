@@ -28,4 +28,4 @@ Le sue stelle non hanno tutte la stessa storia: il ramo delle subgiganti si divi
 
 Sono stati usati solo dati in rosso, verde e blu, quindi i colori delle stelle derivano direttamente dai tre filtri.
 
-I dati sono stati ripresi in remoto da Swan Reach, Australia Meridionale, in una sola notte, in collaborazione con Paride Gabini, Rino Morra, Federico Palaia e Alessio Carmine Scipione, con un telescopio gestito tramite NINA presso Swan Reach Imaging (https://swanreachimaging.com.au). Le pose sono state raccolte congiuntamente dal gruppo che condivide il telescopio. Sommato ed elaborato in PixInsight.
+I dati sono stati ripresi in remoto da Swan Reach, Australia Meridionale, in una sola notte, in collaborazione con Paride Gabini, Rino Morra, Federico Palaia e Alessio Carmine Scipione, con un telescopio gestito tramite NINA presso [Swan Reach Imaging](https://swanreachimaging.com.au). Le pose sono state raccolte congiuntamente dal gruppo che condivide il telescopio. Sommato ed elaborato in PixInsight.
