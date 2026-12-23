@@ -15,6 +15,8 @@ function selectVersion(id, updateHash) {
         el.hidden = el.dataset.version !== id;
     });
 
+    updateAnnotation();
+
     if (updateHash) {
         const url = id === first ? location.pathname + location.search : '#' + encodeURIComponent(id);
         history.replaceState(history.state, '', url);
@@ -23,6 +25,7 @@ function selectVersion(id, updateHash) {
 
 function initMedia() {
     document.body.style.overflow = '';
+    annotationOn = false;
 
     const tabs = [...document.querySelectorAll('[data-version-tab]')];
     tabs.forEach((tab, i) => {
@@ -54,6 +57,7 @@ function initMedia() {
 
     initFilter();
     initShare();
+    initAnnotation();
 
     const overlay = document.getElementById('fullscreen-overlay');
     const fullscreenImg = document.getElementById('fullscreen-image');
@@ -157,6 +161,39 @@ function initShare() {
             status.textContent = '';
         }, 2000);
     });
+}
+
+// Labels toggle: shows the annotation overlay (loaded on first use) over the
+// hero image. On pages with versions it applies only to the annotated one.
+let annotationOn = false;
+
+function annotatedVersionShown() {
+    const overlay = document.getElementById('annotation-overlay');
+    if (!overlay) return false;
+    const hero = document.getElementById('hero-' + overlay.dataset.annotVersion);
+    return !!hero && !hero.hidden;
+}
+
+function updateAnnotation() {
+    const overlay = document.getElementById('annotation-overlay');
+    const button = document.getElementById('annotation-toggle');
+    if (!overlay || !button) return;
+    const shown = annotatedVersionShown();
+    button.hidden = !shown;
+    if (annotationOn && shown && !overlay.src) overlay.src = overlay.dataset.src;
+    overlay.hidden = !(annotationOn && shown);
+    button.setAttribute('aria-pressed', String(annotationOn));
+    document.getElementById('annotation-label').textContent = annotationOn ? button.dataset.hide : button.dataset.show;
+}
+
+function initAnnotation() {
+    const button = document.getElementById('annotation-toggle');
+    if (!button) return;
+    button.addEventListener('click', () => {
+        annotationOn = !annotationOn;
+        updateAnnotation();
+    });
+    updateAnnotation();
 }
 
 let fullscreenOpener = null;

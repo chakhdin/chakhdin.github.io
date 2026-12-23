@@ -110,6 +110,10 @@
         {{ $versions = slice (dict "id" "main" "label" "" "image" $hero "srcset" $srcset "data" .Params) }}
     {{ end }}
     {{ $multi := gt (len $versions) 1 }}
+    {{/* The overlay belongs to the version showing the featured image. */}}
+    {{ $annotation := .Resources.GetMatch "annotated.svg" }}
+    {{ $annotVersion := "main" }}
+    {{ range $versions }}{{ if eq .data.image $.Params.featured_image }}{{ $annotVersion = .id }}{{ end }}{{ end }}
     {{/* Tighter crops of regions of the image (a "details" list: image, caption, optional
          version id). Shown as a strip of thumbnails that open in the fullscreen viewer. */}}
     {{ $details := slice }}
@@ -152,6 +156,12 @@
                 <img id="hero-{{ $v.id }}" {{ with $zoom }}data-zoom="{{ . }}"{{ end }} class="hero-image w-auto min-w-0 object-contain" tabindex="0" role="button" aria-haspopup="dialog" {{ if $multi }}data-version="{{ $v.id }}"{{ end }} {{ if $i }}hidden loading="lazy"{{ else }}fetchpriority="high"{{ end }} src="{{ .RelPermalink }}" {{ with $v.srcset }}srcset="{{ . }}" sizes="(min-width: 1200px) 1120px, 100vw"{{ end }} width="{{ .Width }}" height="{{ .Height }}" alt="{{ $alt }}{{ with $v.label }} ({{ . }}){{ end }}" style="aspect-ratio: {{ .Width }} / {{ .Height }}; max-width: {{ .Width }}px; max-height: min(85vh, {{ .Height }}px); background-color: {{ partial "average-colour.html" . }};">
                 {{ end }}
             {{ end }}
+            {{ end }}
+
+            {{/* Annotation overlay (annotated.svg from PixInsight AnnotateImage, same framing as the
+                 featured image): loaded and shown by the "Show labels" button (not on phones, where the labels are too small to read); clicks pass through. */}}
+            {{ with $annotation }}
+            <img id="annotation-overlay" hidden alt="" aria-hidden="true" data-src="{{ .RelPermalink }}" data-annot-version="{{ $annotVersion }}" class="absolute inset-0 w-full h-full pointer-events-none [filter:drop-shadow(0_0_2px_black)]">
             {{ end }}
 
             {{/* Lateral hover bands over the media itself, stopping short of the
@@ -238,6 +248,14 @@
                     <span id="share-label" data-share="{{ i18n "share_share" }}" data-copy="{{ i18n "share_copy" }}">{{ i18n "share_copy" }}</span>
                 </button>
                 <span id="share-status" class="sr-only" aria-live="polite"></span>
+                {{ if $annotation }}
+                <button type="button" id="annotation-toggle" hidden aria-pressed="false" data-show="{{ i18n "labels_show" }}" data-hide="{{ i18n "labels_hide" }}" class="mt-5 ml-2 max-sm:hidden inline-flex items-center gap-2 rounded-lg border border-gray-700 bg-gray-800 px-4 py-2 text-sm font-semibold text-gray-200 hover:border-blue-500 hover:text-blue-300 aria-pressed:border-blue-500 aria-pressed:text-blue-300 transition cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+                    </svg>
+                    <span id="annotation-label">{{ i18n "labels_show" }}</span>
+                </button>
+                {{ end }}
             </header>
 
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12">

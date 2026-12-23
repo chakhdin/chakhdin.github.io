@@ -204,3 +204,7 @@ other = "Mappa di tutto il cielo con gli oggetti ripresi; ogni punto porta alla 
 other = "Ripresi dall'Italia"
 [allsky_australia]
 other = "Ripresi da Swan Reach, Australia Meridionale"
+[labels_show]
+other = "Mostra etichette"
+[labels_hide]
+other = "Nascondi etichette"

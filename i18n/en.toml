@@ -204,3 +204,7 @@ other = "Map of the whole sky with the imaged objects; each dot links to its pag
 other = "Imaged from Italy"
 [allsky_australia]
 other = "Imaged from Swan Reach, South Australia"
+[labels_show]
+other = "Show labels"
+[labels_hide]
+other = "Hide labels"
