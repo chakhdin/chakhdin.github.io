@@ -163,3 +163,8 @@ other = "{n} di {total}"
 other = "Nessuna immagine corrisponde."
 [sources]
 other = "Fonti"
+[stats_hours]
+one = "{{ .Count }} ora di posa"
+other = "{{ .Count }} ore di posa"
+[stats_since]
+other = "in cielo dal {{ .Year }}"

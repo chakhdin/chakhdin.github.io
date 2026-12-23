@@ -195,3 +195,10 @@ other = "{n} из {total}"
 other = "Нет подходящих снимков."
 [sources]
 other = "Источники"
+[stats_hours]
+one = "{{ .Count }} час экспозиции"
+few = "{{ .Count }} часа экспозиции"
+many = "{{ .Count }} часов экспозиции"
+other = "{{ .Count }} часа экспозиции"
+[stats_since]
+other = "снимаю с {{ .Year }} года"

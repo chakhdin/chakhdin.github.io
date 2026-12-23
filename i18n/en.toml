@@ -163,3 +163,8 @@ other = "{n} of {total}"
 other = "No images match."
 [sources]
 other = "Sources"
+[stats_hours]
+one = "{{ .Count }} hour of exposure"
+other = "{{ .Count }} hours of exposure"
+[stats_since]
+other = "imaging since {{ .Year }}"
