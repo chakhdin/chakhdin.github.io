@@ -230,6 +230,14 @@
                 {{ end }}
                 <p class="mt-3 text-sm text-gray-400">{{ i18n "captured" (dict "Period" $period) }}</p>
                 {{ end }}
+                {{/* Share on phones (Web Share API), copy the link elsewhere; site.js shows it only when one of them works. */}}
+                <button type="button" id="share-button" hidden data-url="{{ .Permalink }}" data-title="{{ .Title }}" data-copied="{{ i18n "share_copied" }}" class="mt-5 inline-flex items-center gap-2 rounded-lg border border-gray-700 bg-gray-800 px-4 py-2 text-sm font-semibold text-gray-200 hover:border-blue-500 hover:text-blue-300 transition cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+                    </svg>
+                    <span id="share-label" data-share="{{ i18n "share_share" }}" data-copy="{{ i18n "share_copy" }}">{{ i18n "share_copy" }}</span>
+                </button>
+                <span id="share-status" class="sr-only" aria-live="polite"></span>
             </header>
 
             <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12">

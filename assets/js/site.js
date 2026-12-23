@@ -53,6 +53,7 @@ function initMedia() {
     });
 
     initFilter();
+    initShare();
 
     const overlay = document.getElementById('fullscreen-overlay');
     const fullscreenImg = document.getElementById('fullscreen-image');
@@ -122,6 +123,40 @@ function initFilter() {
     input.addEventListener('input', apply);
     // A value the browser restored on Back.
     if (input.value) apply();
+}
+
+// Share button on image pages: the system share sheet on touch devices that
+// have one, otherwise copy the link (with the version hash) to the clipboard.
+function initShare() {
+    const button = document.getElementById('share-button');
+    if (!button) return;
+    const label = document.getElementById('share-label');
+    const status = document.getElementById('share-status');
+    const useShare = !!navigator.share && window.matchMedia('(pointer: coarse)').matches;
+    if (!useShare && !(navigator.clipboard && window.isSecureContext)) return;
+    label.textContent = useShare ? label.dataset.share : label.dataset.copy;
+    button.hidden = false;
+    let timer = null;
+    button.addEventListener('click', async () => {
+        const url = button.dataset.url + location.hash;
+        if (useShare) {
+            // A cancelled share sheet rejects; nothing to report.
+            try { await navigator.share({ title: button.dataset.title, url }); } catch (e) {}
+            return;
+        }
+        try {
+            await navigator.clipboard.writeText(url);
+        } catch (e) {
+            return;
+        }
+        label.textContent = button.dataset.copied;
+        status.textContent = button.dataset.copied;
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+            label.textContent = label.dataset.copy;
+            status.textContent = '';
+        }, 2000);
+    });
 }
 
 let fullscreenOpener = null;

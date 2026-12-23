@@ -170,3 +170,9 @@ one = "{{ .Count }} hour of exposure"
 other = "{{ .Count }} hours of exposure"
 [stats_since]
 other = "imaging since {{ .Year }}"
+[share_share]
+other = "Share"
+[share_copy]
+other = "Copy link"
+[share_copied]
+other = "Link copied"

@@ -170,3 +170,9 @@ one = "{{ .Count }} ora di posa"
 other = "{{ .Count }} ore di posa"
 [stats_since]
 other = "in cielo dal {{ .Year }}"
+[share_share]
+other = "Condividi"
+[share_copy]
+other = "Copia link"
+[share_copied]
+other = "Link copiato"

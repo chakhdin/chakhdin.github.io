@@ -204,3 +204,9 @@ many = "{{ .Count }} часов экспозиции"
 other = "{{ .Count }} часа экспозиции"
 [stats_since]
 other = "снимаю с {{ .Year }} года"
+[share_share]
+other = "Поделиться"
+[share_copy]
+other = "Скопировать ссылку"
+[share_copied]
+other = "Ссылка скопирована"
