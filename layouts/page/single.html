@@ -1,3 +1,11 @@
+{{ define "head-extra" }}
+{{/* About page: the same Person as the home page's WebSite markup, described here as a profile. */}}
+{{ if eq .File.ContentBaseName "about" }}
+{{ $person := dict "@type" "Person" "@id" (printf "%s#person" hugo.Sites.Default.Home.Permalink) "name" site.Params.author "url" .Permalink "image" ("images/about/sergey.webp" | absURL) "memberOf" (dict "@type" "Organization" "name" "Gruppo Astrofili Rozzano" "url" "https://www.astrofilirozzano.it") "sameAs" (slice "https://app.astrobin.com/u/podumal" "https://www.instagram.com/sleepytelescope/" "https://www.facebook.com/sleepytelescope" "https://www.pinterest.com/sleepytelescope/") }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ProfilePage" "url" .Permalink "name" .Title "inLanguage" site.Language.Lang "mainEntity" $person | jsonify | safeJS }}</script>
+{{ end }}
+{{ end }}
+
 {{ define "main" }}
 <div class="max-w-3xl mx-auto md:px-4 py-4 md:py-8">
     <header class="mb-8 md:mb-12">

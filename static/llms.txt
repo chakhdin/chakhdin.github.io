@@ -1,0 +1,20 @@
+# Sleepy Telescope
+
+> Astrophotography by Sergey Shakhdinarov: nebulae, galaxies, star clusters, planets, the Moon, the Sun and comets, imaged from northern Italy and with a shared remote telescope (RCOS 16) at Swan Reach, South Australia. Every image page lists the telescope, camera, filters, sub-exposures, total exposure, capture dates and site, plus a short text about the object.
+
+The site is in English (default), Italian (/it/) and Russian (/ru/). Images are © Sergey Shakhdinarov; the Swan Reach images are shared with the Swan Reach group credited on each page.
+
+## Sections
+
+- [Latest](https://sleepytelescope.com/latest/): the most recent images
+- [Deep Sky](https://sleepytelescope.com/dso/): nebulae, galaxies and star clusters imaged from Italy
+- [Solar System](https://sleepytelescope.com/sso/): Sun, Moon, planets and comets
+- [Australia](https://sleepytelescope.com/australia/): southern-sky images from the Swan Reach remote rig
+- [My Rigs](https://sleepytelescope.com/rigs/): the imaging setups
+- [By Equipment](https://sleepytelescope.com/equipment/): images grouped by telescope, camera, mount and filters
+- [About](https://sleepytelescope.com/about/): who takes the pictures, where and how
+
+## Feeds
+
+- [RSS](https://sleepytelescope.com/index.xml)
+- [Sitemap](https://sleepytelescope.com/sitemap.xml)

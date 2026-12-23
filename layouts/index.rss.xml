@@ -63,7 +63,11 @@
 				<pubDate>{{ .PublishDate.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
 				{{- with $authorEmail }}<author>{{ . }}{{ with $authorName }} ({{ . }}){{ end }}</author>{{ end }}
 				<guid>{{ .Permalink }}</guid>
-				<description>{{ .Summary | transform.XMLEscape | safeHTML }}</description>
+				{{- /* Feed readers show the image above the summary. */}}
+				{{- $p := . }}
+				{{- $img := "" }}
+				{{- with .Params.featured_image }}{{ with $p.Resources.GetMatch . }}{{/* The 1280 px variant the page srcset already has. */}}{{ $r := partial "hero-resize.html" . }}{{ if gt $r.Width 1280 }}{{ $r = $r.Resize "1280x webp q82" }}{{ end }}{{ $img = printf "<p><img src=\"%s\" width=\"%d\" height=\"%d\" alt=\"%s\"></p>" $r.Permalink $r.Width $r.Height ($p.Title | htmlEscape) }}{{ end }}{{ end }}
+				<description>{{ printf "%s%s" $img .Summary | transform.XMLEscape | safeHTML }}</description>
 			</item>
 		{{- end }}
 	</channel>
