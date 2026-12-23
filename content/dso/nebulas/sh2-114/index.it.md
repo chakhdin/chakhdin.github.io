@@ -38,11 +38,21 @@ objects:
 sources:
   - name: "Wikipedia"
     url: "https://en.wikipedia.org/wiki/Sh_2-114"
+  - name: "Sharpless 1959 (VizieR VII/20)"
+    url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/20/catalog&Sh2=114&-out.all"
+  - name: "Wikipedia (Sh 2-113)"
+    url: "https://en.wikipedia.org/wiki/Sh_2-113"
+  - name: "Wikipedia (Sigma Cygni)"
+    url: "https://en.wikipedia.org/wiki/Sigma_Cygni"
+  - name: "Guerrero et al. 2013 (arXiv)"
+    url: "https://arxiv.org/abs/1301.3149"
 ---
 Sh2-114, popolarmente conosciuta come la Nebulosa Drago Volante (Flying Dragon Nebula), è una debole e complessa nebulosa a emissione situata nella costellazione del Cigno. Presenta delicati e sottili filamenti di gas idrogeno incandescente che si estendono attraverso un ricco campo stellare di fondo, creando l'inconfondibile sagoma di un drago mitologico in volo nel cosmo.
 
 Le intricate strutture a nastro di questa nebulosa sono piuttosto insolite. Questa immagine combina dati profondi in H-alfa per rivelare i dettagli strutturali, fusi con dati RGB per i colori naturali delle stelle.
 
-Sh2-114 è catalogata anche come LBN 347 e si trova a circa quattro gradi a est-nordest di Sigma Cygni. La sua distanza è indicata in circa 1.180 parsec, circa 3.800 anni luce. La piccola nebulosa planetaria bipolare Kronberger 26, al suo margine nordorientale, non è collegata e appare lì solo per allineamento prospettico.
+Sh2-114 è catalogata anche come LBN 347 e si trova a circa un grado a sud-est della supergigante blu Sigma Cygni. La sua distanza è indicata in circa 1.180 parsec, circa 3.800 anni luce. La piccola nebulosa planetaria bipolare Kronberger 26, al suo margine nordorientale, non è collegata e appare lì solo per allineamento prospettico.
+
+Nel catalogo delle regioni H II di Sharpless del 1959 è classificata come irregolare e filamentosa, di luminosità media, senza stelle associate e con un diametro di soli 9 primi d'arco, molto meno dei filamenti che rivela un'immagine ampia come questa. La vicina Sh2-113 (LBN 333), in alto a sinistra in questo campo, condivide il soprannome di "Drago Volante": somiglia a un resto di supernova, ma non ci sono prove che lo sia. Kronberger 26 si è rivelata una nebulosa planetaria quadripolare, con due coppie di lobi bipolari espulsi solo circa 1.000-1.300 anni fa; è stata scoperta nel 2006 e confermata come vera nebulosa planetaria nel 2011.
 
 Sommato ed elaborato in PixInsight.
