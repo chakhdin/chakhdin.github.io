@@ -208,6 +208,10 @@ other = "ESO"
 other = "Perek–Kohoutek (PK)"
 [footer_catalogue]
 other = "Catalogue index"
+[catalogue_cta]
+other = "Every deep-sky object on a sky map and by catalogue number"
+[screen_check_cta]
+other = "Image too dark? Check your screen"
 [allsky_label]
 other = "Map of the whole sky with the imaged objects; each dot links to its page"
 [allsky_italy]

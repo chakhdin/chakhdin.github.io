@@ -29,4 +29,4 @@ type: page
 
 ## Где ещё
 
-Мои снимки есть также на [AstroBin](https://app.astrobin.com/u/podumal), в [Instagram](https://www.instagram.com/sleepytelescope/), на [Facebook](https://www.facebook.com/sleepytelescope) и в [Pinterest](https://www.pinterest.com/sleepytelescope/).
+Мои снимки есть также на [AstroBin](https://app.astrobin.com/u/podumal), в [Instagram](https://www.instagram.com/sleepytelescope/), на [Facebook](https://www.facebook.com/sleepytelescope) и в [Pinterest](https://www.pinterest.com/sleepytelescope/). Сайты об астрономии, которые я рекомендую, собраны на странице [Ссылки](/ru/links/).

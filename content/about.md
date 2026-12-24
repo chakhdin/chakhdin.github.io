@@ -29,4 +29,4 @@ I'm a father of three, plus a dog. In my spare time I play Battlefield on PS5 an
 
 ## Elsewhere
 
-You can also find my images on [AstroBin](https://app.astrobin.com/u/podumal), [Instagram](https://www.instagram.com/sleepytelescope/), [Facebook](https://www.facebook.com/sleepytelescope) and [Pinterest](https://www.pinterest.com/sleepytelescope/).
+You can also find my images on [AstroBin](https://app.astrobin.com/u/podumal), [Instagram](https://www.instagram.com/sleepytelescope/), [Facebook](https://www.facebook.com/sleepytelescope) and [Pinterest](https://www.pinterest.com/sleepytelescope/). The astronomy sites I recommend are on the [Links](/links/) page.

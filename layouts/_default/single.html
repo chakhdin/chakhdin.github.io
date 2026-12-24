@@ -89,8 +89,11 @@
             </svg>
             {{ i18n "back_to" (dict "Title" .Parent.Title) }}
         </a>
-        {{/* Toolbar above the image on the right, off the picture: copy link (share on phones) and the labels toggle. */}}
+        {{/* Toolbar above the image on the right, off the picture: screen-check hint (deep sky), copy link (share on phones) and the labels toggle. */}}
         <div class="ml-auto flex flex-wrap justify-end items-center gap-3">
+            {{ if in (slice "dso" "australia") .Section }}
+            <a href="{{ relLangURL "screen-check/" }}" class="text-sm text-gray-400 underline underline-offset-2 hover:text-blue-300 transition">{{ i18n "screen_check_cta" }}</a>
+            {{ end }}
             {{/* Share on phones (Web Share API), copy the link elsewhere; site.js shows it only when one of them works. */}}
             <button type="button" id="share-button" hidden data-url="{{ .Permalink }}" data-title="{{ .Title }}" data-copied="{{ i18n "share_copied" }}" class="inline-flex items-center gap-2 rounded-lg border border-gray-700 bg-gray-800 px-4 py-2 text-sm font-semibold text-gray-200 hover:border-blue-500 hover:text-blue-300 transition cursor-pointer">
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">

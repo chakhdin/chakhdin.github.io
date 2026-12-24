@@ -29,4 +29,4 @@ Sono padre di tre figli e di un cane. Nel tempo libero gioco a Battlefield su PS
 
 ## Altrove
 
-Le mie immagini sono anche su [AstroBin](https://app.astrobin.com/u/podumal), [Instagram](https://www.instagram.com/sleepytelescope/), [Facebook](https://www.facebook.com/sleepytelescope) e [Pinterest](https://www.pinterest.com/sleepytelescope/).
+Le mie immagini sono anche su [AstroBin](https://app.astrobin.com/u/podumal), [Instagram](https://www.instagram.com/sleepytelescope/), [Facebook](https://www.facebook.com/sleepytelescope) e [Pinterest](https://www.pinterest.com/sleepytelescope/). I siti di astronomia che consiglio sono nella pagina [Link](/it/links/).

@@ -66,6 +66,18 @@
     </div>
     <p id="gallery-filter-empty" class="text-gray-400 mb-8" hidden>{{ i18n "filter_none" }}</p>
     {{ end }}
+    {{ if in (slice "dso" "australia") .Section }}
+    <div class="mb-8 max-w-xl">
+        <a href="{{ relLangURL "catalogue/" }}" class="group flex items-center gap-4 rounded-2xl border border-gray-700 bg-gray-800/60 px-5 py-4 hover:border-blue-500 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 shrink-0 text-blue-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z" /></svg>
+            <span class="text-left">
+                <span class="block font-semibold text-blue-300 group-hover:text-blue-200">{{ i18n "footer_catalogue" }}</span>
+                <span class="block text-sm text-gray-400">{{ i18n "catalogue_cta" }}</span>
+            </span>
+            <span aria-hidden="true" class="ml-auto inline-block text-gray-500 group-hover:text-blue-300 group-hover:translate-x-1 transition">&rarr;</span>
+        </a>
+    </div>
+    {{ end }}
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         {{ range $i, $_ := .Pages }}
         {{ $text := slice .Title (.Params.description | default "") }}
