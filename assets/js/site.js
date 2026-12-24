@@ -710,8 +710,10 @@ document.addEventListener('keydown', (e) => {
     }
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
     // L toggles the labels, like the "Show labels" button (only while it is shown):
-    // the viewer's own button while the viewer is open.
-    if ((e.key === 'l' || e.key === 'L') && !(e.target instanceof Element && e.target.closest(OWNS_ARROW_KEYS))) {
+    // the viewer's own button while the viewer is open. On a non-Latin layout
+    // (e.g. Russian, where that key types "д") the physical L key counts too.
+    const isL = e.key === 'l' || e.key === 'L' || (e.code === 'KeyL' && !/^[a-z]$/i.test(e.key));
+    if (isL && !(e.target instanceof Element && e.target.closest(OWNS_ARROW_KEYS))) {
         const viewerOpen = overlay && !overlay.classList.contains('hidden');
         const labelsBtn = document.getElementById(viewerOpen ? 'viewer-annotation-toggle' : 'annotation-toggle');
         if (labelsBtn && !labelsBtn.hidden && labelsBtn.offsetParent) {
