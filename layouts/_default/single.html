@@ -209,6 +209,31 @@
         </div>
         {{ end }}
 
+        {{/* One strip for the details of every version, plus one per version for those tied to it,
+             so a version without details shows no empty heading. */}}
+        {{ $groups := slice "" }}
+        {{ if $multi }}{{ range $versions }}{{ $groups = $groups | append .id }}{{ end }}{{ end }}
+        {{ range $g := $groups }}
+        {{ $items := slice }}
+        {{ range $details }}{{ if eq (.version | default "" | string) (cond $multi $g "") }}{{ $items = $items | append . }}{{ else if and (eq $g "") (not $multi) }}{{ $items = $items | append . }}{{ end }}{{ end }}
+        {{ with $items }}
+        <section class="px-5 sm:px-8 md:px-12 pt-6 md:pt-8" aria-labelledby="details-heading{{ with $g }}-{{ . }}{{ end }}" {{ with $g }}data-version="{{ . }}"{{ end }}>
+            <h2 id="details-heading{{ with $g }}-{{ . }}{{ end }}" class="text-white font-bold mb-4 flex items-center uppercase text-sm tracking-widest">
+                <span class="w-8 h-px bg-blue-500 mr-3"></span>
+                {{ i18n "details_heading" }}
+            </h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
+                {{ range . }}
+                <figure class="m-0">
+                    <img class="detail-image w-full aspect-square object-cover rounded-xl border border-gray-800 hover:border-blue-500/60 transition cursor-zoom-in" tabindex="0" role="button" aria-haspopup="dialog" loading="lazy" src="{{ .thumb.RelPermalink }}" style="background-color: {{ partial "average-colour.html" .thumb }};" width="{{ .thumb.Width }}" height="{{ .thumb.Height }}" data-full="{{ .full.RelPermalink }}" {{ with .zoom }}data-zoom="{{ . }}"{{ end }} {{ with .caption }}data-caption="{{ . }}"{{ end }} alt="{{ $.Title }}{{ with .caption }}: {{ . }}{{ end }}">
+                    {{ with .caption }}<figcaption class="mt-2 text-sm text-gray-300 leading-snug">{{ . }}</figcaption>{{ end }}
+                </figure>
+                {{ end }}
+            </div>
+        </section>
+        {{ end }}
+        {{ end }}
+
         <div id="fullscreen-overlay" class="fixed inset-0 z-[100] hidden bg-black/95 flex items-center justify-center p-4 cursor-zoom-out overflow-hidden touch-none select-none" role="dialog" aria-modal="true" aria-label="{{ i18n "fullscreen_view" }}">
             {{/* No src until opened (site.js sets it), so the hidden overlay downloads nothing. */}}
             <img id="fullscreen-image" alt="" draggable="false" class="max-w-full max-h-full object-contain">
@@ -312,30 +337,6 @@
                 {{ end }}
             </div>
 
-            {{/* One strip for the details of every version, plus one per version for those tied to it,
-                 so a version without details shows no empty heading. */}}
-            {{ $groups := slice "" }}
-            {{ if $multi }}{{ range $versions }}{{ $groups = $groups | append .id }}{{ end }}{{ end }}
-            {{ range $g := $groups }}
-            {{ $items := slice }}
-            {{ range $details }}{{ if eq (.version | default "" | string) (cond $multi $g "") }}{{ $items = $items | append . }}{{ else if and (eq $g "") (not $multi) }}{{ $items = $items | append . }}{{ end }}{{ end }}
-            {{ with $items }}
-            <section class="mt-10 md:mt-12" aria-labelledby="details-heading{{ with $g }}-{{ . }}{{ end }}" {{ with $g }}data-version="{{ . }}"{{ end }}>
-                <h2 id="details-heading{{ with $g }}-{{ . }}{{ end }}" class="text-white font-bold mb-4 flex items-center uppercase text-sm tracking-widest">
-                    <span class="w-8 h-px bg-blue-500 mr-3"></span>
-                    {{ i18n "details_heading" }}
-                </h2>
-                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4">
-                    {{ range . }}
-                    <figure class="m-0">
-                        <img class="detail-image w-full aspect-square object-cover rounded-xl border border-gray-800 hover:border-blue-500/60 transition cursor-zoom-in" tabindex="0" role="button" aria-haspopup="dialog" loading="lazy" src="{{ .thumb.RelPermalink }}" style="background-color: {{ partial "average-colour.html" .thumb }};" width="{{ .thumb.Width }}" height="{{ .thumb.Height }}" data-full="{{ .full.RelPermalink }}" {{ with .zoom }}data-zoom="{{ . }}"{{ end }} {{ with .caption }}data-caption="{{ . }}"{{ end }} alt="{{ $.Title }}{{ with .caption }}: {{ . }}{{ end }}">
-                        {{ with .caption }}<figcaption class="mt-2 text-sm text-gray-300 leading-snug">{{ . }}</figcaption>{{ end }}
-                    </figure>
-                    {{ end }}
-                </div>
-            </section>
-            {{ end }}
-            {{ end }}
         </div>
     </article>
 
