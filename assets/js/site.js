@@ -184,14 +184,49 @@ function updateAnnotation() {
     overlay.hidden = !(annotationOn && shown);
     button.setAttribute('aria-pressed', String(annotationOn));
     document.getElementById('annotation-label').textContent = annotationOn ? button.dataset.hide : button.dataset.show;
+    updateViewerAnnotation();
+}
+
+// Width of annotated.svg; annotated-full.svg has the full-size image's width.
+const ANNOTATION_WIDTH = 1600;
+
+// Labels in the viewer, for the annotated hero only, sharing the page's on/off state.
+// The overlay follows the image's box; once the image is drawn wider than the
+// geometric mean of the two overlay widths, the full-size overlay replaces the
+// 1600 px one, so labels never get more than about twice too big or too small.
+function updateViewerAnnotation() {
+    const layer = document.getElementById('viewer-annotation');
+    const button = document.getElementById('viewer-annotation-toggle');
+    const pageLayer = document.getElementById('annotation-overlay');
+    const overlay = document.getElementById('fullscreen-overlay');
+    if (!layer || !button || !pageLayer || !overlay) return;
+    const annotated = !overlay.classList.contains('hidden') && !!fullscreenOpener
+        && fullscreenOpener.id === 'hero-' + pageLayer.dataset.annotVersion;
+    button.hidden = !annotated;
+    button.setAttribute('aria-pressed', String(annotationOn));
+    document.getElementById('viewer-annotation-label').textContent = annotationOn ? button.dataset.hide : button.dataset.show;
+    const img = zoomImage();
+    layer.hidden = !(annotated && annotationOn && img.naturalWidth > 0);
+    if (layer.hidden) return;
+    const rect = img.getBoundingClientRect();
+    const box = overlay.getBoundingClientRect();
+    const full = layer.dataset.srcFull;
+    const src = full && rect.width > Math.sqrt(ANNOTATION_WIDTH * Number(layer.dataset.fullWidth)) ? full : layer.dataset.src;
+    if (layer.getAttribute('src') !== src) layer.src = src;
+    Object.assign(layer.style, {
+        left: rect.left - box.left + 'px', top: rect.top - box.top + 'px',
+        width: rect.width + 'px', height: rect.height + 'px', maxWidth: 'none', maxHeight: 'none',
+    });
 }
 
 function initAnnotation() {
-    const button = document.getElementById('annotation-toggle');
-    if (!button) return;
-    button.addEventListener('click', () => {
+    const toggle = () => {
         annotationOn = !annotationOn;
         updateAnnotation();
+    };
+    ['annotation-toggle', 'viewer-annotation-toggle'].forEach((id) => {
+        const button = document.getElementById(id);
+        if (button) button.addEventListener('click', toggle);
     });
     updateAnnotation();
 }
@@ -225,6 +260,7 @@ function showInViewer(img) {
     });
     resetZoom();
     fullscreenOpener = img;
+    updateViewerAnnotation();
 }
 
 // Previous (-1) or next (+1) image in the viewer, wrapping around.
@@ -242,6 +278,7 @@ function openFullscreen(img, byKey = false) {
     showInViewer(img);
     overlay.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
+    updateViewerAnnotation();
     const closeBtn = document.getElementById('fullscreen-close');
     if (closeBtn) closeBtn.focus();
 }
@@ -304,6 +341,7 @@ function applyZoom() {
     if (zoom.scale === null) {
         img.removeAttribute('style');
         img.style.cursor = canZoom(img) ? 'zoom-in' : '';
+        updateViewerAnnotation();
         return;
     }
     const overlay = img.parentElement;
@@ -319,6 +357,7 @@ function applyZoom() {
         width: w + 'px', height: h + 'px', maxWidth: 'none', maxHeight: 'none',
         cursor: zoom.drag && zoom.drag.moved ? 'grabbing' : 'grab',
     });
+    updateViewerAnnotation();
 }
 
 function resetZoom() {
@@ -497,7 +536,7 @@ function initZoom(overlay, img) {
     }, { passive: false });
 }
 
-window.addEventListener('resize', () => { if (zoom.scale !== null) applyZoom(); });
+window.addEventListener('resize', () => { if (zoom.scale !== null) applyZoom(); else updateViewerAnnotation(); });
 
 async function fetchPage(url) {
     const cacheKey = url.split('#')[0];
@@ -670,10 +709,12 @@ document.addEventListener('keydown', (e) => {
         }
     }
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
-    // L toggles the labels, like the "Show labels" button (only while it is shown).
+    // L toggles the labels, like the "Show labels" button (only while it is shown):
+    // the viewer's own button while the viewer is open.
     if ((e.key === 'l' || e.key === 'L') && !(e.target instanceof Element && e.target.closest(OWNS_ARROW_KEYS))) {
-        const labelsBtn = document.getElementById('annotation-toggle');
-        if (labelsBtn && !labelsBtn.hidden && labelsBtn.offsetParent && (!overlay || overlay.classList.contains('hidden'))) {
+        const viewerOpen = overlay && !overlay.classList.contains('hidden');
+        const labelsBtn = document.getElementById(viewerOpen ? 'viewer-annotation-toggle' : 'annotation-toggle');
+        if (labelsBtn && !labelsBtn.hidden && labelsBtn.offsetParent) {
             e.preventDefault();
             labelsBtn.click();
         }
