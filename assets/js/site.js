@@ -670,6 +670,15 @@ document.addEventListener('keydown', (e) => {
         }
     }
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    // L toggles the labels, like the "Show labels" button (only while it is shown).
+    if ((e.key === 'l' || e.key === 'L') && !(e.target instanceof Element && e.target.closest(OWNS_ARROW_KEYS))) {
+        const labelsBtn = document.getElementById('annotation-toggle');
+        if (labelsBtn && !labelsBtn.hidden && labelsBtn.offsetParent && (!overlay || overlay.classList.contains('hidden'))) {
+            e.preventDefault();
+            labelsBtn.click();
+        }
+        return;
+    }
     // In the viewer, with details on the page, the arrows move between images.
     if (overlay && !overlay.classList.contains('hidden') && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')
         && stepFullscreen(e.key === 'ArrowRight' ? 1 : -1)) {
