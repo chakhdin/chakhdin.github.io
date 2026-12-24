@@ -43,12 +43,22 @@ sources:
     url: "https://en.wikipedia.org/wiki/California_Nebula"
   - name: "Lynds 1965 (VizieR VII/9)"
     url: "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII/9/catalog&Seq=756&-out.all"
+  - name: "Wikipedia (Xi Persei)"
+    url: "https://en.wikipedia.org/wiki/Xi_Persei"
+  - name: "NASA (WISE)"
+    url: "https://science.nasa.gov/photojournal/menkhib-and-the-california-nebula/"
+  - name: "Lada et al. 2009 (arXiv)"
+    url: "https://arxiv.org/abs/0908.0646"
+  - name: "NED (IC 2005)"
+    url: "https://ned.ipac.caltech.edu/byname?objname=IC+2005"
 ---
 NGC 1499, la Nebulosa California, è una nebulosa a emissione nella costellazione di Perseo. Il nome deriva dalla somiglianza, nelle fotografie a lunga posa, con il profilo dello Stato americano della California. Si estende per quasi 2,5° in cielo ed è catalogata anche come Sh2-220 e LBN 756.
 
-L'idrogeno risplende grazie alla radiazione di Xi Persei (Menkib), la luminosa stella blu sotto la nebulosa in questa inquadratura. Le distanze pubblicate vanno da circa 1.000 a 1.500 anni luce; un valore basato sui dati di Gaia DR3 è di circa 1.300 anni luce. La nebulosa fu scoperta da Edward Emerson Barnard; le fonti indicano come anno il 1884 o il 1885.
+L'idrogeno risplende grazie alla radiazione di Xi Persei (Menkib), la luminosa stella blu sotto la nebulosa in questa inquadratura. Le distanze pubblicate vanno da circa 1.000 a 1.800 anni luce; un valore basato sui dati di Gaia DR3 è di circa 1.300 anni luce. La nebulosa fu scoperta da Edward Emerson Barnard; le fonti indicano come anno il 1884 o il 1885.
 
 L'angolo in alto a sinistra dell'inquadratura contiene alcune galassie molto più lontane, viste attraverso le polveri della Via Lattea. La catena di tre galassie nel dettaglio è formata da UGC 2967, UGC 2971 e PGC 213272; le loro velocità di recessione, da circa 5.900 a 6.500 km/s, le collocano a circa 260-310 milioni di anni luce.
+
+Xi Persei è una stella fuggitiva: non è nata nella nube della nebulosa ma è stata espulsa dall'associazione Perseus OB2, oltre 100 parsec più vicina a noi. È una gigante di tipo spettrale O7.5 con una temperatura superficiale di circa 35.000–37.000 K, e il suo vento veloce accumula davanti a sé un'onda d'urto visibile solo nelle immagini infrarosse. La nebulosa si trova sul bordo meridionale della Nube Molecolare della California, che a circa 450 parsec si estende per circa 80 parsec e contiene circa 100.000 masse solari, rivaleggiando con la nube di Orione A, ma ha oltre dieci volte meno stelle giovani. All'interno della parte luminosa in alto a destra della nebulosa, un piccolo bagliore ovale è la galassia ellittica IC 2005, a circa 270–280 milioni di anni luce, molto più lontana.
 
 Sei ore di dati Ha tracciano l'idrogeno luminoso e la sua struttura fine, mentre i dati di luminanza e RGB aggiungono le deboli regioni circostanti e i colori naturali delle stelle. I dati sono stati raccolti in due notti da Saint Barthélemy.
 

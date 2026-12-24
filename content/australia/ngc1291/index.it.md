@@ -48,10 +48,22 @@ sources:
     url: "https://kudzu.astr.ua.edu/devatlas/NGC_1291______B___________.html"
   - name: "NED"
     url: "https://ned.ipac.caltech.edu/cgi-bin/nDistance?name=NGC+1291"
+  - name: "Hinz et al. 2012 (arXiv)"
+    url: "https://arxiv.org/abs/1207.2777"
+  - name: "Irwin et al. 2002 (arXiv)"
+    url: "https://arxiv.org/abs/astro-ph/0107493"
+  - name: "Luo et al. 2012"
+    url: "https://iopscience.iop.org/article/10.1088/0004-637X/749/2/130"
+  - name: "Méndez-Abreu et al. (arXiv)"
+    url: "https://arxiv.org/abs/1811.03855"
+  - name: "Globular clusters of NGC 1291, 2022 (arXiv)"
+    url: "https://arxiv.org/abs/2205.14047"
 ---
 NGC 1291 è una galassia lenticolare barrata, classificata (R₁)SB(l)0/a, nella costellazione dell'Eridano. La NASA e Wikipedia ne indicano la distanza in circa 33 milioni di anni luce; alcune stime pubblicate sono più basse, circa 28-30 milioni. James Dunlop la scoprì nel 1826. John Herschel la catalogò di nuovo nel 1836 senza accorgersi che si trattava dello stesso oggetto, per cui porta anche il numero NGC 1269.
 
 La luminosa lente centrale contiene due barre: una barra primaria, appena distinguibile sulla lente, e una barra interna più piccola al centro. Brevi archi di polvere si trovano vicino al nucleo, soprattutto da un lato (de Vaucouleurs Atlas of Galaxies). Attorno alla lente corre un grande e debole anello esterno. La NASA descrive la galassia come vecchia di circa 12 miliardi di anni e, dai dati infrarossi di Spitzer, il suo anello esterno come una struttura che sta appena iniziando ad accendersi di stelle.
+
+I dati dell'osservatorio spaziale Herschel mostrano che l'anello esterno contiene almeno il 70 per cento della polvere della galassia, a circa 19,5 K, più fredda di quella della galassia interna (circa 25,7 K). Anche l'idrogeno atomico è concentrato nell'anello e lascia al centro un ampio vuoto, che Chandra ha trovato riempito di gas caldo che emette raggi X. Chandra ha rilevato anche 169 sorgenti X puntiformi, 75 nel bulge e 71 nell'anello, per lo più binarie X; quelle dell'anello appartengono a una popolazione stellare più giovane. La sorgente fortemente assorbita nel nucleo somiglia a un nucleo attivo di bassa luminosità. La barra interna ha una struttura a scatola/arachide (box/peanut), la prima trovata in una barra interna, ed è ritenuta di lunga durata. Un catalogo del 2022 elenca 81 antichi ammassi globulari. Lungo il bordo esterno dell'anello corre una sottile cresta bluastra di formazione stellare.
 
 Il campo copre circa 21 × 14 primi d'arco; la galassia da sola si estende per circa 9,8 × 8,1 primi d'arco (Wikipedia).
 
