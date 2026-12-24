@@ -203,13 +203,23 @@ other = "{n} из {total}"
 other = "Нет подходящих снимков."
 [sources]
 other = "Источники"
+[stats_images]
+one = "изображение"
+few = "изображения"
+many = "изображений"
+other = "изображения"
+[stats_videos]
+one = "видео"
+few = "видео"
+many = "видео"
+other = "видео"
 [stats_hours]
-one = "{{ .Count }} час экспозиции"
-few = "{{ .Count }} часа экспозиции"
-many = "{{ .Count }} часов экспозиции"
-other = "{{ .Count }} часа экспозиции"
+one = "час экспозиции"
+few = "часа экспозиции"
+many = "часов экспозиции"
+other = "часа экспозиции"
 [stats_since]
-other = "снимаю с {{ .Year }} года"
+other = "первый снимок"
 [share_share]
 other = "Поделиться"
 [share_copy]

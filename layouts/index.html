@@ -42,12 +42,22 @@
         {{ end }}
         {{ range .Params.locations }}{{ range .dates }}{{ $d := string . }}{{ if or (not $first) (lt $d $first) }}{{ $first = $d }}{{ end }}{{ end }}{{ end }}
     {{ end }}
-    {{ $stats := slice (i18n "image_count" (sub (len $gallery) $videos)) }}
-    {{ with $videos }}{{ $stats = $stats | append (i18n "video_count" .) }}{{ end }}
-    {{ $stats = $stats | append (i18n "stats_hours" (int (div $minutes 60))) }}
-    {{ with $first }}{{ $stats = $stats | append (i18n "stats_since" (dict "Year" (substr . 0 4))) }}{{ end }}
-    {{/* Each item stays on one line, so a narrow screen wraps only between items. */}}
-    <p class="mt-6 text-sm font-mono text-gray-400">{{ range $i, $s := $stats }}{{ if $i }} · {{ end }}<span class="whitespace-nowrap">{{ $s }}</span>{{ end }}</p>
+    {{ $images := sub (len $gallery) $videos }}
+    {{ $hours := int (div $minutes 60) }}
+    {{ $stats := slice (dict "value" $images "label" (i18n "stats_images" $images)) }}
+    {{ with $videos }}{{ $stats = $stats | append (dict "value" . "label" (i18n "stats_videos" .)) }}{{ end }}
+    {{ $stats = $stats | append (dict "value" $hours "label" (i18n "stats_hours" $hours)) }}
+    {{ with $first }}{{ $stats = $stats | append (dict "value" (substr . 0 4) "label" (i18n "stats_since")) }}{{ end }}
+    {{/* One tile per figure: two per row on phones, all in one row from sm up. dt comes first
+         in the markup and is shown under the number. */}}
+    <dl class="mt-8 max-w-3xl mx-auto grid grid-cols-2 {{ if eq (len $stats) 4 }}sm:grid-cols-4{{ else }}sm:grid-cols-3{{ end }} gap-3 md:gap-4">
+        {{ range $stats }}
+        <div class="flex flex-col-reverse rounded-2xl border border-gray-700 bg-gray-800/60 px-3 py-4 md:py-5">
+            <dt class="mt-1 text-sm text-gray-400">{{ .label }}</dt>
+            <dd class="text-3xl md:text-4xl font-bold text-white tabular-nums">{{ .value }}</dd>
+        </div>
+        {{ end }}
+    </dl>
 </div>
 
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">

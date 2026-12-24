@@ -171,11 +171,17 @@ other = "{n} of {total}"
 other = "No images match."
 [sources]
 other = "Sources"
+[stats_images]
+one = "image"
+other = "images"
+[stats_videos]
+one = "video"
+other = "videos"
 [stats_hours]
-one = "{{ .Count }} hour of exposure"
-other = "{{ .Count }} hours of exposure"
+one = "hour of exposure"
+other = "hours of exposure"
 [stats_since]
-other = "imaging since {{ .Year }}"
+other = "first capture"
 [share_share]
 other = "Share"
 [share_copy]

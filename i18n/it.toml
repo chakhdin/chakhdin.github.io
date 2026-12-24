@@ -171,11 +171,17 @@ other = "{n} di {total}"
 other = "Nessuna immagine corrisponde."
 [sources]
 other = "Fonti"
+[stats_images]
+one = "immagine"
+other = "immagini"
+[stats_videos]
+one = "video"
+other = "video"
 [stats_hours]
-one = "{{ .Count }} ora di posa"
-other = "{{ .Count }} ore di posa"
+one = "ora di posa"
+other = "ore di posa"
 [stats_since]
-other = "in cielo dal {{ .Year }}"
+other = "primo scatto"
 [share_share]
 other = "Condividi"
 [share_copy]
