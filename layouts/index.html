@@ -28,10 +28,11 @@
 <div class="text-center mb-10 md:mb-16">
     <h1 class="text-4xl sm:text-5xl font-bold mb-6 text-white">{{ .Title }}</h1>
     <div class="max-w-2xl mx-auto text-lg text-gray-400">{{ .Content }}</div>
-    {{/* Gallery stats, computed at build time: images and videos (a page with a video is a video),
+    {{/* Gallery stats without the Swan Reach pages, computed at build time: images and videos (a page with a video is a video),
          hours of exposure (sum of the "Xh Ym" total_exposure values; video and mosaic captures
-         have none) and the year of the first capture date. */}}
-    {{ $gallery := where site.RegularPages "Section" "in" (slice "dso" "sso" "australia") }}
+         have none), the distinct capture dates in Italy (from the English pages, whose location
+         names end in "Italy", versions included) and the year of the first capture date. */}}
+    {{ $gallery := where site.RegularPages "Section" "in" (slice "dso" "sso") }}
     {{ $videos := 0 }}
     {{ $minutes := 0 }}
     {{ $first := "" }}
@@ -42,17 +43,26 @@
         {{ end }}
         {{ range .Params.locations }}{{ range .dates }}{{ $d := string . }}{{ if or (not $first) (lt $d $first) }}{{ $first = $d }}{{ end }}{{ end }}{{ end }}
     {{ end }}
+    {{ $italy := slice }}
+    {{ range where hugo.Sites.Default.RegularPages "Section" "in" (slice "dso" "sso") }}
+        {{ $locations := .Params.locations | default slice }}
+        {{ range .Params.versions }}{{ range .locations }}{{ $locations = $locations | append . }}{{ end }}{{ end }}
+        {{ range $locations }}{{ if strings.HasSuffix .name "Italy" }}{{ range .dates }}{{ $italy = $italy | append (string .) }}{{ end }}{{ end }}{{ end }}
+    {{ end }}
+    {{ $dates := len (uniq $italy) }}
     {{ $images := sub (len $gallery) $videos }}
     {{ $hours := int (div $minutes 60) }}
     {{ $stats := slice (dict "value" $images "label" (i18n "stats_images" $images)) }}
     {{ with $videos }}{{ $stats = $stats | append (dict "value" . "label" (i18n "stats_videos" .)) }}{{ end }}
     {{ $stats = $stats | append (dict "value" $hours "label" (i18n "stats_hours" $hours)) }}
+    {{ with $dates }}{{ $stats = $stats | append (dict "value" . "label" (i18n "stats_dates_italy" .)) }}{{ end }}
     {{ with $first }}{{ $stats = $stats | append (dict "value" (substr . 0 4) "label" (i18n "stats_since")) }}{{ end }}
-    {{/* One tile per figure: two per row on phones, all in one row from sm up. dt comes first
+    {{/* One tile per figure: two per row on phones (an odd last one takes the full row), all in
+         one row from sm up. dt comes first
          in the markup and is shown under the number. */}}
-    <dl class="mt-8 max-w-3xl mx-auto grid grid-cols-2 {{ if eq (len $stats) 4 }}sm:grid-cols-4{{ else }}sm:grid-cols-3{{ end }} gap-3 md:gap-4">
+    <dl class="mt-8 max-w-3xl mx-auto grid grid-cols-2 {{ if eq (len $stats) 4 }}sm:grid-cols-4{{ else if eq (len $stats) 5 }}sm:grid-cols-5{{ else }}sm:grid-cols-3{{ end }} gap-3 md:gap-4">
         {{ range $stats }}
-        <div class="flex flex-col-reverse rounded-2xl border border-gray-700 bg-gray-800/60 px-3 py-4 md:py-5">
+        <div class="flex flex-col-reverse justify-end odd:last:col-span-2 sm:odd:last:col-span-1 rounded-2xl border border-gray-700 bg-gray-800/60 px-3 py-4 md:py-5">
             <dt class="mt-1 text-sm text-gray-400">{{ .label }}</dt>
             <dd class="text-3xl md:text-4xl font-bold text-white tabular-nums">{{ .value }}</dd>
         </div>

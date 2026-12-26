@@ -180,6 +180,9 @@ other = "videos"
 [stats_hours]
 one = "hour of exposure"
 other = "hours of exposure"
+[stats_dates_italy]
+one = "imaging date in Italy"
+other = "imaging dates in Italy"
 [stats_since]
 other = "first capture"
 [share_share]
