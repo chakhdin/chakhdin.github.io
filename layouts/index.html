@@ -30,8 +30,10 @@
     <div class="max-w-2xl mx-auto text-lg text-gray-400">{{ .Content }}</div>
     {{/* Gallery stats without the Swan Reach pages, computed at build time: images and videos (a page with a video is a video),
          hours of exposure (sum of the "Xh Ym" total_exposure values; video and mosaic captures
-         have none), the distinct capture dates in Italy (from the English pages, whose location
-         names end in "Italy", versions included) and the year of the first capture date. */}}
+         have none), the distinct imaging nights (versions included, daytime Sun sessions not; a
+         Solar System capture made before noon UTC belongs to the night of the day before,
+         unless its time is 00:00, i.e. not known)
+         and the year of the first capture date. */}}
     {{ $gallery := where site.RegularPages "Section" "in" (slice "dso" "sso") }}
     {{ $videos := 0 }}
     {{ $minutes := 0 }}
@@ -43,19 +45,25 @@
         {{ end }}
         {{ range .Params.locations }}{{ range .dates }}{{ $d := string . }}{{ if or (not $first) (lt $d $first) }}{{ $first = $d }}{{ end }}{{ end }}{{ end }}
     {{ end }}
-    {{ $italy := slice }}
-    {{ range where hugo.Sites.Default.RegularPages "Section" "in" (slice "dso" "sso") }}
+    {{ $nights := slice }}
+    {{ range where $gallery "Parent.Path" "ne" "/sso/sun" }}
+        {{ $captured := .Date.UTC }}
+        {{ $morning := and (eq .Section "sso") (lt $captured.Hour 12) (ne ($captured.Format "15:04") "00:00") }}
         {{ $locations := .Params.locations | default slice }}
         {{ range .Params.versions }}{{ range .locations }}{{ $locations = $locations | append . }}{{ end }}{{ end }}
-        {{ range $locations }}{{ if strings.HasSuffix .name "Italy" }}{{ range .dates }}{{ $italy = $italy | append (string .) }}{{ end }}{{ end }}{{ end }}
+        {{ range $locations }}{{ range .dates }}
+            {{ $d := string . }}
+            {{ if and $morning (eq $d ($captured.Format "2006-01-02")) }}{{ $d = ($captured.AddDate 0 0 -1).Format "2006-01-02" }}{{ end }}
+            {{ $nights = $nights | append $d }}
+        {{ end }}{{ end }}
     {{ end }}
-    {{ $dates := len (uniq $italy) }}
+    {{ $nightCount := len (uniq $nights) }}
     {{ $images := sub (len $gallery) $videos }}
     {{ $hours := int (div $minutes 60) }}
     {{ $stats := slice (dict "value" $images "label" (i18n "stats_images" $images)) }}
     {{ with $videos }}{{ $stats = $stats | append (dict "value" . "label" (i18n "stats_videos" .)) }}{{ end }}
     {{ $stats = $stats | append (dict "value" $hours "label" (i18n "stats_hours" $hours)) }}
-    {{ with $dates }}{{ $stats = $stats | append (dict "value" . "label" (i18n "stats_dates_italy" .)) }}{{ end }}
+    {{ with $nightCount }}{{ $stats = $stats | append (dict "value" . "label" (i18n "stats_nights" .)) }}{{ end }}
     {{ with $first }}{{ $stats = $stats | append (dict "value" (substr . 0 4) "label" (i18n "stats_since")) }}{{ end }}
     {{/* One tile per figure: two per row on phones (an odd last one takes the full row), all in
          one row from sm up. dt comes first

@@ -180,9 +180,9 @@ other = "video"
 [stats_hours]
 one = "ora di posa"
 other = "ore di posa"
-[stats_dates_italy]
-one = "data di ripresa in Italia"
-other = "date di ripresa in Italia"
+[stats_nights]
+one = "notte di ripresa"
+other = "notti di ripresa"
 [stats_since]
 other = "primo scatto"
 [share_share]
