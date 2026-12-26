@@ -225,3 +225,25 @@ other = "Imaged from Swan Reach, South Australia"
 other = "Show labels"
 [labels_hide]
 other = "Hide labels"
+[numbers_targets]
+one = "target"
+other = "targets"
+[numbers_frames]
+one = "frame"
+other = "frames"
+[numbers_period]
+other = "Frames used in the finished images, taken from {{ .From }} to {{ .To }}. Updated with every new image."
+[numbers_by_target]
+other = "Exposure by target"
+[numbers_by_filter]
+other = "Exposure by filter"
+[numbers_weather]
+other = "Weather and seeing"
+[numbers_facts]
+other = "Fun facts"
+[numbers_as_of]
+other = "Weather and facts updated to the night of {{ .Date }}."
+[numbers_title]
+other = "Swan Reach in numbers"
+[numbers_cta]
+other = "Targets, hours, weather and fun facts"

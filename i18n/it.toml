@@ -225,3 +225,25 @@ other = "Ripresi da Swan Reach, Australia Meridionale"
 other = "Mostra etichette"
 [labels_hide]
 other = "Nascondi etichette"
+[numbers_targets]
+one = "oggetto"
+other = "oggetti"
+[numbers_frames]
+one = "posa"
+other = "pose"
+[numbers_period]
+other = "Pose usate nelle immagini finite, dal {{ .From }} al {{ .To }}. Si aggiorna a ogni nuova immagine."
+[numbers_by_target]
+other = "Esposizione per oggetto"
+[numbers_by_filter]
+other = "Esposizione per filtro"
+[numbers_weather]
+other = "Meteo e seeing"
+[numbers_facts]
+other = "Curiosità"
+[numbers_as_of]
+other = "Meteo e curiosità aggiornati alla notte del {{ .Date }}."
+[numbers_title]
+other = "Swan Reach in numeri"
+[numbers_cta]
+other = "Oggetti, ore, meteo e curiosità"

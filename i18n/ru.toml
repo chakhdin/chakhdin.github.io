@@ -265,3 +265,29 @@ other = "Сняты в Суон-Рич, Южная Австралия"
 other = "Показать подписи"
 [labels_hide]
 other = "Скрыть подписи"
+[numbers_targets]
+one = "объект"
+few = "объекта"
+many = "объектов"
+other = "объекта"
+[numbers_frames]
+one = "кадр"
+few = "кадра"
+many = "кадров"
+other = "кадра"
+[numbers_period]
+other = "Обновляется с каждым новым снимком. Кадры, вошедшие в готовые снимки: с {{ .From }} по {{ .To }}"
+[numbers_by_target]
+other = "Экспозиция по объектам"
+[numbers_by_filter]
+other = "Экспозиция по фильтрам"
+[numbers_weather]
+other = "Погода и сиинг"
+[numbers_facts]
+other = "Любопытные факты"
+[numbers_as_of]
+other = "Погода и факты: по состоянию на ночь {{ .Date }}"
+[numbers_title]
+other = "Суон-Рич в цифрах"
+[numbers_cta]
+other = "Объекты, часы, погода и любопытные факты"
