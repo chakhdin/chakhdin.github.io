@@ -2,10 +2,10 @@
   "name": "astro-gallery-cat",
   "private": true,
   "devDependencies": {
-    "@aws-sdk/client-s3": "^3.1152.0",
-    "@tailwindcss/cli": "^4.3.3",
+    "@aws-sdk/client-s3": "^3.1197.0",
+    "@tailwindcss/cli": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
-    "tailwindcss": "^4.3.3"
+    "tailwindcss": "^4.3.5"
   },
   "overrides": {
     "postcss-selector-parser": "^6.1.6"
