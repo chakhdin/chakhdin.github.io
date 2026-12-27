@@ -225,6 +225,8 @@ many = "ночей съёмки"
 other = "ночи съёмки"
 [stats_since]
 other = "первый снимок"
+[stats_scope]
+other = "Объекты дальнего космоса и кометы, без Суон-Рич"
 [share_share]
 other = "Поделиться"
 [share_copy]

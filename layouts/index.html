@@ -28,13 +28,14 @@
 <div class="text-center mb-10 md:mb-16">
     <h1 class="text-4xl sm:text-5xl font-bold mb-6 text-white">{{ .Title }}</h1>
     <div class="max-w-2xl mx-auto text-lg text-gray-400">{{ .Content }}</div>
-    {{/* Gallery stats without the Swan Reach pages, computed at build time: images and videos (a page with a video is a video),
+    {{/* Gallery stats for the deep-sky and comet pages only, computed at build time: images and videos (a page with a video is a video),
          hours of exposure (sum of the "Xh Ym" total_exposure values; video and mosaic captures
-         have none), the distinct imaging nights (versions included, daytime Sun sessions not; a
-         Solar System capture made before noon UTC belongs to the night of the day before,
+         have none), the distinct imaging nights (versions included; a
+         comet capture made before noon UTC belongs to the night of the day before,
          unless its time is 00:00, i.e. not known)
          and the year of the first capture date. */}}
-    {{ $gallery := where site.RegularPages "Section" "in" (slice "dso" "sso") }}
+    {{ $gallery := where site.RegularPages "Section" "dso" }}
+    {{ with site.GetPage "/sso/comets" }}{{ $gallery = $gallery | append .RegularPages }}{{ end }}
     {{ $videos := 0 }}
     {{ $minutes := 0 }}
     {{ $first := "" }}
@@ -46,7 +47,7 @@
         {{ range .Params.locations }}{{ range .dates }}{{ $d := string . }}{{ if or (not $first) (lt $d $first) }}{{ $first = $d }}{{ end }}{{ end }}{{ end }}
     {{ end }}
     {{ $nights := slice }}
-    {{ range where $gallery "Parent.Path" "ne" "/sso/sun" }}
+    {{ range $gallery }}
         {{ $captured := .Date.UTC }}
         {{ $morning := and (eq .Section "sso") (lt $captured.Hour 12) (ne ($captured.Format "15:04") "00:00") }}
         {{ $locations := .Params.locations | default slice }}
@@ -76,6 +77,7 @@
         </div>
         {{ end }}
     </dl>
+    <p class="mt-3 text-sm text-gray-400">{{ i18n "stats_scope" }}</p>
 </div>
 
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">

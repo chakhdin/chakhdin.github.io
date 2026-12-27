@@ -185,6 +185,8 @@ one = "notte di ripresa"
 other = "notti di ripresa"
 [stats_since]
 other = "primo scatto"
+[stats_scope]
+other = "Oggetti del cielo profondo e comete, Swan Reach escluso"
 [share_share]
 other = "Condividi"
 [share_copy]

@@ -185,6 +185,8 @@ one = "imaging night"
 other = "imaging nights"
 [stats_since]
 other = "first capture"
+[stats_scope]
+other = "Deep-sky objects and comets, Swan Reach not included"
 [share_share]
 other = "Share"
 [share_copy]
