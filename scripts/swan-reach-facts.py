@@ -30,6 +30,7 @@ CONTENT = Path(__file__).resolve().parents[1] / "content" / "australia"
 ROOTS = [Path("C:/Astro/pixinsight"), Path("E:/Astro/pixinsight")]
 FOLDERS = {
     "eso350-40": "cartwheel", "ngc1097": "NGC 1097", "ngc1291": "NGC 1291", "ngc1851": "NGC 1851",
+    "ngc2440": "NGC 2440",
     "ngc253": "NGC 253", "ngc300": "NGC 300", "ngc346": "NGC 346", "ngc6744": "NGC 6744",
     "ngc7293": "Helix Nebula", "ngc7793": "NGC 7793",
 }
