@@ -14,6 +14,9 @@ locations:
     bortle: "Classe 4"
     dates: ["2026-04-24"]
 featured_image: "M81_M82_4.resample.jpg"
+details:
+  - image: "M81M82satellites.jpg"
+    caption: "Lo stesso campo con le scie dei satelliti lasciate visibili"
 filters:
   - name: "R"
     subs: "12 x 300s"
@@ -76,5 +79,7 @@ A riempire i vasti spazi tra e attorno a queste galassie lontane è la Nebulosa 
 Johann Elert Bode scoprì sia M81 sia M82 nel 1774. M81 dista circa 12 milioni di anni luce, misura circa 96.000 anni luce ed è la galassia più grande del Gruppo di M81. M82 misura circa 40.800 anni luce e al suo centro le stelle giovani si formano a un ritmo circa dieci volte superiore a quello dell'intera Via Lattea. Le interazioni gravitazionali tra M81, M82 e NGC 3077 hanno strappato gas di idrogeno a tutte e tre le galassie e si ritiene che lo starburst di M82 sia stato innescato dall'interazione con M81. Nel gennaio 2014 in M82 è apparsa la supernova SN 2014J.
 
 Al centro di M81 si trova un buco nero di circa 70 milioni di masse solari, che alimenta un nucleo attivo di bassa luminosità da cui parte un flusso di gas caldo. In M82 lo starburst soffia un superwind da entrambi i lati del disco: il gas in uscita accelera da circa 525 a 655 km/s ed è riscaldato a milioni di gradi. M82 ospita anche M82 X-2, una sorgente X ultraluminosa che NuSTAR ha rivelato essere una pulsar, cioè una stella di neutroni e non un buco nero. Nell'inquadratura ci sono diversi membri minori del Gruppo di M81: NGC 3077 in basso a sinistra, NGC 2976 in basso a destra e, subito a sinistra di M81, la debole nana bluastra Holmberg IX, che ha formato almeno il 20 per cento delle sue stelle negli ultimi 200 milioni di anni e potrebbe essere una galassia nana mareale. L'Arp's Loop, un debole arco vicino a M81 a lungo ritenuto una coda mareale, è oggi considerato almeno in parte polvere della nostra Via Lattea.
+
+Il dettaglio in bianco e nero mostra lo stesso campo con le scie dei satelliti lasciate visibili. Usa le stesse 140 pose di luminanza da cinque minuti, riprese in due notti (11 h 40 min in totale), sommate conservando il valore più luminoso raggiunto da ogni pixel in una qualsiasi delle pose: così ogni scia che ha attraversato il campo resta visibile. Nell'immagine principale quelle scie vengono eliminate durante lo stacking.
 
 Sommato ed elaborato in PixInsight.
