@@ -49,7 +49,7 @@ Questa immagine mostra NGC 1333, una nebulosa a riflessione nella costellazione 
 
 La nebulosa ospita un ammasso di stelle giovanissime, con un'età stimata fra circa 1 e 2 milioni di anni a seconda della fonte. Nel campo si trovano gli oggetti di Herbig-Haro HH 7–11, piccole chiazze di gas luminoso dove il materiale espulso dalle stelle neonate urta la nube circostante. Una debole polvere riempie il resto del campo, compresa parte della grande nube oscura LDN 1452.
 
-È la mia prima immagine dal sito buio del Pratone, ripresa in una sola notte con una camera a colori (OSC) e un filtro Astronomik L-2 UV-IR.
+È una delle mie prime due immagini dal sito buio del Pratone (l'altra è [M33](/it/dso/galaxies/m33/)), ripresa in una sola notte con una camera a colori (OSC) e un filtro Astronomik L-2 UV-IR.
 
 Due stelle di tipo B tardo illuminano la nebulosa; secondo l'osservatorio a raggi X Chandra della NASA, i loro raggi X provengono da compagne più fredde, troppo vicine per essere risolte. Chandra ha rilevato nel campo 127 sorgenti X, 95 delle quali membri noti dell'ammasso, e i dati infrarossi di Spitzer hanno identificato 137 membri giovani, 39 dei quali ancora protostelle. Le giovani stelle generano numerosi getti: le mappe radio mostrano 22 lobi di emissione nei soli 7 per 7 primi d'arco centrali, e HH 7–11 è alimentato dalla giovane stella multipla SVS 13. Nel 2024 una survey di JWST ha trovato nane brune fino a masse planetarie, tra cui sei nuove candidate da 5 a 15 masse gioviane. L'immagine per il 33º anniversario di Hubble, pubblicata nel 2023, ne mostra una parte. Alcuni studi la collocano più vicina dei valori indicati sopra, a circa 770–780 anni luce.
 
