@@ -10,7 +10,7 @@ locations:
   - name: "Cegni, Lombardy, Italy"
     bortle: "Class 4"
     dates: ["2024-05-11"]
-featured_image: "M101.jpg"
+featured_image: "M101_2.jpg"
 filters:
   - name: "OSC (L-2 UV-IR)"
     subs: "15 x 600s"
@@ -39,7 +39,7 @@ M101 (NGC 5457), the Pinwheel Galaxy, is a large spiral galaxy in Ursa Major tha
 
 Distance estimates range from about 21 to 25 million light-years. NASA gives a diameter of 170,000 light-years and an estimated one trillion stars or more. The galaxy is classed as SAB(rs)cd, an intermediate spiral with loosely wound arms and a small central bulge.
 
-The blue and pink knots along the arms are regions where new stars are forming. A 1990 study catalogued 1,264 such H II regions in M101, and several are bright enough to have their own NGC numbers. Three of them line the eastern side of the frame (north is up, east is left): NGC 5461 and NGC 5462 in the long arm to the left of the core, and NGC 5471, the isolated blue patch near the left edge.
+The blue and pink knots along the arms are regions where new stars are forming. A 1990 study catalogued 1,264 such H II regions in M101, and several are bright enough to have their own NGC numbers. Three of them line the eastern side of the frame (north is up, east is left): NGC 5461 and NGC 5462 in the long arm to the left of the core, and NGC 5471, the isolated blue patch farther out to the left.
 
 The arms are clearly lopsided, which is attributed to tidal interactions with companion galaxies. Very deep images trace the stellar disc out to about 50 kiloparsecs (some 160,000 light-years) from the centre, with a faint blue plume to the northeast, but show no long tidal tails of the kind a recent encounter with a massive companion might leave. Two bright supernovae have appeared in M101 in recent years: SN 2011fe, a Type Ia found in August 2011, and SN 2023ixf, a Type II found by Kōichi Itagaki on 19 May 2023 near NGC 5461, about a year before this image was taken.
 
